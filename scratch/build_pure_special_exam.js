@@ -583,29 +583,20 @@ clustersDef.forEach(cluster => {
 
 console.log(`Generated ${newSpecialQuestions.length} pure trick questions for Special Exam.`);
 
-// Update fe_questions.js
+// Update fe_questions.js safely preserving all other exams and footer functions
 let feJs = fs.readFileSync('js/fe_questions.js', 'utf8');
-
-const specialJson = JSON.stringify(newSpecialQuestions, null, 2)
-  .split('\n')
-  .map(line => '    ' + line)
-  .join('\n')
-  .trim();
-
-// Replace PMG201c_SPECIAL_TRICK_EXAM array
-const startMarker = '"PMG201c_SPECIAL_TRICK_EXAM":';
-const startIdx = feJs.lastIndexOf(startMarker);
-if (startIdx === -1) {
-  console.error('Could not find PMG201c_SPECIAL_TRICK_EXAM in fe_questions.js');
+allExams['PMG201c_SPECIAL_TRICK_EXAM'] = newSpecialQuestions;
+const headerEnd = feJs.indexOf('const FE_QUESTIONS_TEXT =');
+const footerStart = feJs.indexOf('\nfunction getFEQuestionText');
+if (headerEnd === -1 || footerStart === -1) {
+  console.error('Could not find header/footer markers in fe_questions.js');
   process.exit(1);
 }
-const endIdx = feJs.indexOf('\n};', startIdx);
-if (endIdx === -1) {
-  console.error('Could not find end of object in fe_questions.js');
-  process.exit(1);
-}
-
-feJs = feJs.substring(0, startIdx) + '"PMG201c_SPECIAL_TRICK_EXAM": ' + specialJson + feJs.substring(endIdx);
+feJs = feJs.slice(0, headerEnd) +
+  'const FE_QUESTIONS_TEXT = ' +
+  JSON.stringify(allExams, null, 2) +
+  ';\n' +
+  feJs.slice(footerStart);
 
 fs.writeFileSync('js/fe_questions.js', feJs, 'utf8');
 console.log('Updated js/fe_questions.js successfully.');
