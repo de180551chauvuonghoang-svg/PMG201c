@@ -428,6 +428,28 @@ const APP_DATA = {
       ]
     },
     {
+          "id": "PMG201c_ALL_FORMULAS",
+          "title": "📐 ĐỀ CÔNG THỨC: Toàn Bộ 14 Câu Công Thức EVM, PERT & CPM",
+          "folder": "FE",
+          "totalQuestions": 14,
+          "questions": [
+                "PMG201c_FA26_FE_228696/Cau_21.webp",
+                "PMG201c_SU26_FE_7251/Cau_50.webp",
+                "PMG201c_FA25_RE_5711/Cau_50.webp",
+                "PMG201c_SU26_RE_7305/Cau_50.webp",
+                "PMG201c_SP26_FE_6358/Cau_37.webp",
+                "PMG201c_FA26_FE_228696/Cau_13.webp",
+                "PMG201c_SU26_RE_7305/Cau_48.webp",
+                "PMG201c_FA26_FE_228696/Cau_35.webp",
+                "PMG201c_SP26_RE_6506/Cau_15.webp",
+                "PMG201c_FA25_FE_5632/Cau_16.webp",
+                "PMG201c_SU26_RE_7305/Cau_17.webp",
+                "PMG201c_SP26_FE_6358/Cau_19.webp",
+                "PMG201c_SU26_FE_7251/Cau_15.webp",
+                "PMG201c_SP2025_C2FE_3821/Cau_19.webp"
+          ]
+    },
+    {
       "id": "PMG201c_FA26_FE_228696",
       "title": "🆕 FA26 FE 228696 (Mới nhất)",
       "folder": "FE/PMG201c_FA26_FE_228696",
