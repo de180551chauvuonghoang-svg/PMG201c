@@ -1,5 +1,5 @@
-# BẢNG TỔNG HỢP MẸO NHỚ 19 CỤM CÂU HỎI FE DỄ NHẦM LẪN (PMG201c)
-> **Dành cho sinh viên ôn thi FE PMG201c**: Tổng hợp đầy đủ **19 Cụm câu hỏi** có **bộ đáp án giống nhau nhưng câu hỏi khác nhau thì đáp án sẽ khác nhau**. Toàn bộ 55 câu này đã được tích hợp thành **⭐ ĐỀ ĐẶC BIỆT: 55 Câu Mẹo Nhớ Cụm Dễ Nhầm** trên hệ thống thi thử (riêng Câu 23 đã được bỏ qua không tính điểm).
+# BẢNG TỔNG HỢP MẸO NHỚ 18 CỤM CÂU HỎI FE DỄ NHẦM LẪN (PMG201c)
+> **Dành cho sinh viên ôn thi FE PMG201c**: Tổng hợp đầy đủ **18 Cụm câu hỏi** có **bộ đáp án giống nhau nhưng câu hỏi khác nhau thì đáp án sẽ khác nhau**. Toàn bộ 53 câu này đã được tích hợp thành **⭐ ĐỀ ĐẶC BIỆT: 53 Câu Mẹo Nhớ Cụm Dễ Nhầm** trên hệ thống thi thử (riêng Câu 23 đã được bỏ qua không tính điểm).
 
 ---
 
@@ -509,27 +509,6 @@
 - **Vị trí tìm thấy:**
   * **Bộ đề ⭐ ĐỀ ĐẶC BIỆT** ➔ **Câu 53**
   * **Đề gốc `FA2024 FE 3127`** ➔ **Câu 20**
-
----
-
-## 📌 CỤM 19: Phân Biệt WBS vs WBS Dictionary
-**Bộ Options nhận diện chung:** `The WBS | The WBS dictionary | The scope statement | The project charter`
-
-### 1. Câu "A work package is a/an: (deliverable at the lowest level)" ➔ Đáp án: `D` (The WBS (C))
-- **Câu hỏi trong đề:** *"A work package is a/an:"*
-- **Từ khóa then chốt:** `A work package is a/an: (deliverable at the lowest level)`
-- **Mẹo nhớ siêu tốc:** Gói công việc (work package) là thành phần cấp thấp nhất của WBS ➔ Chọn The WBS (Đáp án C).
-- **Vị trí tìm thấy:**
-  * **Bộ đề ⭐ ĐỀ ĐẶC BIỆT** ➔ **Câu 54**
-  * **Đề gốc `FA25 RE 5711`** ➔ **Câu 12**
-
-### 2. Câu "clearly know what is included in each of the work packages" ➔ Đáp án: `C` (The WBS dictionary (B))
-- **Câu hỏi trong đề:** *"A project manager may use __________ to make sure the team members clearly know what is included in each of their work packages."*
-- **Từ khóa then chốt:** `clearly know what is included in each of the work packages`
-- **Mẹo nhớ siêu tốc:** Tài liệu mô tả chi tiết nội dung từng gói công việc cho team nắm rõ ➔ The WBS dictionary (Đáp án B).
-- **Vị trí tìm thấy:**
-  * **Bộ đề ⭐ ĐỀ ĐẶC BIỆT** ➔ **Câu 55**
-  * **Đề gốc `SP2025 FE 3814`** ➔ **Câu 15**
 
 ---
 

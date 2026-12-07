@@ -510,27 +510,6 @@ const clustersDef = [
         ansDesc: "14 (D)"
       }
     ]
-  },
-  {
-    clusterNum: 19,
-    title: "Phân Biệt WBS vs WBS Dictionary",
-    optionsOverview: "The WBS | The WBS dictionary | The scope statement | The project charter",
-    questions: [
-      {
-        exam: 'PMG201c_FA25_RE_5711',
-        num: 12,
-        trickKeyword: "A work package is a/an: (deliverable at the lowest level)",
-        trickTip: "Gói công việc (work package) là thành phần cấp thấp nhất của WBS ➔ Chọn The WBS (Đáp án C).",
-        ansDesc: "The WBS (C)"
-      },
-      {
-        exam: 'PMG201c_SP2025_FE_3814',
-        num: 15,
-        trickKeyword: "clearly know what is included in each of the work packages",
-        trickTip: "Tài liệu mô tả chi tiết nội dung từng gói công việc cho team nắm rõ ➔ The WBS dictionary (Đáp án B).",
-        ansDesc: "The WBS dictionary (B)"
-      }
-    ]
   }
 ];
 
@@ -602,8 +581,8 @@ fs.writeFileSync('js/fe_questions.js', feJs, 'utf8');
 console.log('Updated js/fe_questions.js successfully.');
 
 // Now generate meo_nho_cum_cau_hoi_fe.md
-let mdContent = `# BẢNG TỔNG HỢP MẸO NHỚ 19 CỤM CÂU HỎI FE DỄ NHẦM LẪN (PMG201c)
-> **Dành cho sinh viên ôn thi FE PMG201c**: Tổng hợp đầy đủ **19 Cụm câu hỏi** có **bộ đáp án giống nhau nhưng câu hỏi khác nhau thì đáp án sẽ khác nhau**. Toàn bộ 55 câu này đã được tích hợp thành **⭐ ĐỀ ĐẶC BIỆT: 55 Câu Mẹo Nhớ Cụm Dễ Nhầm** trên hệ thống thi thử (riêng Câu 23 đã được bỏ qua không tính điểm).
+let mdContent = `# BẢNG TỔNG HỢP MẸO NHỚ 18 CỤM CÂU HỎI FE DỄ NHẦM LẪN (PMG201c)
+> **Dành cho sinh viên ôn thi FE PMG201c**: Tổng hợp đầy đủ **18 Cụm câu hỏi** có **bộ đáp án giống nhau nhưng câu hỏi khác nhau thì đáp án sẽ khác nhau**. Toàn bộ 53 câu này đã được tích hợp thành **⭐ ĐỀ ĐẶC BIỆT: 53 Câu Mẹo Nhớ Cụm Dễ Nhầm** trên hệ thống thi thử (riêng Câu 23 đã được bỏ qua không tính điểm).
 
 ---
 

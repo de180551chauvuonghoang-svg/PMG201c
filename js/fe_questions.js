@@ -18885,44 +18885,6 @@ const FE_QUESTIONS_TEXT = {
       "imagePath": "PMG201c_FA2024_FE_3127/Cau_20.webp",
       "sourceExam": "PMG201c_FA2024_FE_3127",
       "sourceIndex": 20
-    },
-    {
-      "number": 54,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "A work package is a/an:",
-      "options": {
-        "A": "The project scope statement",
-        "B": "The product scope",
-        "C": "The WBS dictionary",
-        "D": "The WBS"
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 19: Phân Biệt WBS vs WBS Dictionary]:\n• Từ khóa nhận diện: \"A work package is a/an: (deliverable at the lowest level)\"\n• Bí quyết giải: Gói công việc (work package) là thành phần cấp thấp nhất của WBS ➔ Chọn The WBS (Đáp án C).\n• Đáp án chuẩn: [D] The WBS (C)\n• Nguồn đề gốc: Trích từ đề FA25 RE 5711 (Câu 12)",
-      "imagePath": "PMG201c_FA25_RE_5711/Cau_12.webp",
-      "sourceExam": "PMG201c_FA25_RE_5711",
-      "sourceIndex": 12
-    },
-    {
-      "number": 55,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "A project manager may use __________ to make sure the team members clearly know what is included in each of their work packages.",
-      "options": {
-        "A": "The project scope statement",
-        "B": "The product scope",
-        "C": "The WBS dictionary",
-        "D": "The WBS"
-      },
-      "answer": [
-        "C"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 19: Phân Biệt WBS vs WBS Dictionary]:\n• Từ khóa nhận diện: \"clearly know what is included in each of the work packages\"\n• Bí quyết giải: Tài liệu mô tả chi tiết nội dung từng gói công việc cho team nắm rõ ➔ The WBS dictionary (Đáp án B).\n• Đáp án chuẩn: [C] The WBS dictionary (B)\n• Nguồn đề gốc: Trích từ đề SP2025 FE 3814 (Câu 15)",
-      "imagePath": "PMG201c_SP2025_FE_3814/Cau_15.webp",
-      "sourceExam": "PMG201c_SP2025_FE_3814",
-      "sourceIndex": 15
     }
   ],
   "PMG201c_FA26_FE_228696": [
