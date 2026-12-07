@@ -19836,9 +19836,9 @@ const FE_QUESTIONS_TEXT = {
         "B": "True"
       },
       "answer": [
-        "B"
+        "A"
       ],
-      "explanation": "📊 [Tần suất: 6/22 đề] • Đáp án: TRUE\n✅ Kiến thức chuẩn PMBOK: Câu phát biểu đúng bản chất quản lý dự án ➔ TRUE.\n• Nguồn ảnh: FA26 FE 228696 (Câu 10)",
+      "explanation": "📊 [Tần suất: 6/22 đề] • Đáp án: FALSE (theo chuẩn PMBOK & SP26 RE / SU26 FEHCM)\n❌ Bẫy đảo QA/QC: \"implement the quality management plan... ensure employs standards\" là việc của Quality Assurance (QA), không phải Quality Control (QC) ➔ FALSE.\n• Nguồn ảnh: FA26 FE 228696 (Câu 10)",
       "imagePath": "PMG201c_FA26_FE_228696/Cau_10.webp",
       "sourceExam": "PMG201c_FA26_FE_228696",
       "sourceIndex": 10
@@ -20465,9 +20465,9 @@ const FE_QUESTIONS_TEXT = {
         "B": "False"
       },
       "answer": [
-        "A"
+        "B"
       ],
-      "explanation": "📊 [Tần suất: 3/22 đề] • Đáp án: TRUE\n✅ Bottom-up dùng khi cần độ chính xác cao và có đủ chi tiết ➔ TRUE.\n• Nguồn ảnh: SU26 FEHCM 7269 (Câu 25)",
+      "explanation": "📊 [Tần suất: 3/22 đề] • Đáp án: FALSE (theo chuẩn PMBOK & SP25 RE / FA23)\n❌ Bẫy Top-down/Bottom-up: Khi thông số còn bất định (uncertain) không dùng Bottom-up (phải dùng Top-down) ➔ FALSE.\n• Nguồn ảnh: SU26 FEHCM 7269 (Câu 25)",
       "imagePath": "PMG201c_SU26_FEHCM_7269/Cau_25.webp",
       "sourceExam": "PMG201c_SU26_FEHCM_7269",
       "sourceIndex": 25
@@ -22144,6 +22144,23 @@ const FE_QUESTIONS_TEXT = {
       "number": 39,
       "type": "single",
       "instruction": "(Choose 1 answer)",
+      "question": "True or False: Your role as the project manager during quality control is to implement the quality management plan using the appropriate tools and techniques, in order to ensure that work is being performed according to required quality standards.",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "🏷️ [Nhóm 3: Cụm keyword Đảo Vế (Quality)] • Keyword nhận diện: \"quality control + implement the quality management plan\"\n📊 [Tần suất: 6/22 đề] • Đáp án: FALSE (theo chuẩn PMBOK & SP26 RE / SU26 FEHCM)\n❌ Bẫy đảo QA/QC: \"implement the quality management plan... ensure employs standards\" là việc của Quality Assurance (QA), không phải Quality Control (QC) ➔ FALSE.\n• Nguồn ảnh: FA26 FE 228696 (Câu 10)",
+      "imagePath": "PMG201c_FA26_FE_228696/Cau_10.webp",
+      "sourceExam": "PMG201c_FA26_FE_228696",
+      "sourceIndex": 10
+    },
+    {
+      "number": 40,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
       "question": "True or False: The Forward Pass is used through the activities to determine the critical path & available float of a project.",
       "options": {
         "A": "True",
@@ -22158,7 +22175,7 @@ const FE_QUESTIONS_TEXT = {
       "sourceIndex": 2
     },
     {
-      "number": 40,
+      "number": 41,
       "type": "single",
       "instruction": "(Choose 1 answer)",
       "question": "True or False: The Backward Pass is used through the activities to determine the total duration of the project.",
@@ -22175,7 +22192,7 @@ const FE_QUESTIONS_TEXT = {
       "sourceIndex": 16
     },
     {
-      "number": 41,
+      "number": 42,
       "type": "single",
       "instruction": "(Choose 1 answer)",
       "question": "True or False: The Fast Tracking is the approach to add more resources (labor, overtime, etc.) into the activities to reduce their durations.",
@@ -22192,7 +22209,7 @@ const FE_QUESTIONS_TEXT = {
       "sourceIndex": 20
     },
     {
-      "number": 42,
+      "number": 43,
       "type": "single",
       "instruction": "(Choose 1 answer)",
       "question": "True or False: Your project might pay more in order to reduce the schedule when using Fast Tracking approach, but that is not often true if using Crashing approach.",
@@ -22209,7 +22226,7 @@ const FE_QUESTIONS_TEXT = {
       "sourceIndex": 22
     },
     {
-      "number": 43,
+      "number": 44,
       "type": "single",
       "instruction": "(Choose 1 answer)",
       "question": "True or False: The Cost Baseline is equal to the total of Activity Cost Estimates.",
@@ -22226,7 +22243,7 @@ const FE_QUESTIONS_TEXT = {
       "sourceIndex": 26
     },
     {
-      "number": 44,
+      "number": 45,
       "type": "single",
       "instruction": "(Choose 1 answer)",
       "question": "True or False: Using top-down estimating techniques when the detail is available and the accuracy is needed.",
@@ -22243,7 +22260,7 @@ const FE_QUESTIONS_TEXT = {
       "sourceIndex": 25
     },
     {
-      "number": 45,
+      "number": 46,
       "type": "single",
       "instruction": "(Choose 1 answer)",
       "question": "True or False: Using top-down estimating techniques when activity durations or resource quantities are uncertain.",
@@ -22260,7 +22277,24 @@ const FE_QUESTIONS_TEXT = {
       "sourceIndex": 26
     },
     {
-      "number": 46,
+      "number": 47,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Using bottom-up estimating techniques when activity durations or resource quantities are uncertain.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "🏷️ [Nhóm 3: Cụm keyword Đảo Vế (Ước tính)] • Keyword nhận diện: \"bottom-up estimating + uncertain\"\n📊 [Tần suất: 3/22 đề] • Đáp án: FALSE (theo chuẩn PMBOK & SP25 RE / FA23)\n❌ Bẫy Top-down/Bottom-up: Khi thông số còn bất định (uncertain) không dùng Bottom-up (phải dùng Top-down) ➔ FALSE.\n• Nguồn ảnh: SU26 FEHCM 7269 (Câu 25)",
+      "imagePath": "PMG201c_SU26_FEHCM_7269/Cau_25.webp",
+      "sourceExam": "PMG201c_SU26_FEHCM_7269",
+      "sourceIndex": 25
+    },
+    {
+      "number": 48,
       "type": "single",
       "instruction": "(Choose 1 answer)",
       "question": "True or False: The primary output from the identification of risks is the stakeholder register.",
@@ -22277,7 +22311,7 @@ const FE_QUESTIONS_TEXT = {
       "sourceIndex": 40
     },
     {
-      "number": 47,
+      "number": 49,
       "type": "single",
       "instruction": "(Choose 1 answer)",
       "question": "True or False: The primary input of the identification of risks is risk register and one important output is the stakeholder register.",
