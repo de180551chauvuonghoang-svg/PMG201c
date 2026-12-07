@@ -228,6 +228,13 @@ const clustersDef = [
         trickKeyword: "develop needs to FINISH before review can FINISH",
         trickTip: "Kết thúc cái này trước khi cái kia kết thúc ➔ Finish to Finish (FF - Đáp án D).",
         ansDesc: "Finish to finish (D)"
+      },
+      {
+        exam: 'PMG201c_FA25_RE_5711',
+        num: 14,
+        trickKeyword: "develop needs to BEGIN before review can BEGIN",
+        trickTip: "Bắt đầu cái này trước khi cái kia bắt đầu ➔ Start to Start (SS - Đáp án D).",
+        ansDesc: "Start to start (D)"
       }
     ]
   },
@@ -277,6 +284,13 @@ const clustersDef = [
         trickKeyword: "enhance a risk / opportunity",
         trickTip: "Nâng cao cơ hội (Enhance) = Làm tăng xác suất và/hoặc tác động tích cực (increase the probability and/or impact).",
         ansDesc: "Enhance (D)"
+      },
+      {
+        exam: 'PMG201c_FA26_FE_228696',
+        num: 37,
+        trickKeyword: "share a risk / opportunity",
+        trickTip: "Chia sẻ cơ hội (Share) = Thay đổi kế hoạch để bên thứ ba chịu một phần quyền sở hữu cơ hội (partial amount of ownership of the opportunity - Đáp án C).",
+        ansDesc: "Share (C)"
       }
     ]
   },
@@ -326,6 +340,13 @@ const clustersDef = [
         trickKeyword: "thêm 1 developer vì chậm tiến độ = 9 người",
         trickTip: "N = 9 người ➔ Công thức 9 * 8 / 2 = 36 kênh giao tiếp (Đáp án D).",
         ansDesc: "36 channels (D)"
+      },
+      {
+        exam: 'PMG201c_FA26_FE_228696',
+        num: 24,
+        trickKeyword: "How many communication channels INCREASED",
+        trickTip: "Đọc kỹ chữ INCREASED (tăng thêm): từ 8 người (28 kênh) lên 9 người (36 kênh) ➔ Tăng thêm 36 - 28 = 8 kênh (Đáp án A).",
+        ansDesc: "8 channels increased (A)"
       }
     ]
   },
@@ -487,6 +508,27 @@ const clustersDef = [
         trickKeyword: "Activity list critical path: A(2), B(4), C(6), D(3), E(7), F(2)",
         trickTip: "Bài toán Critical Path kinh điển: Các đường Start-End gồm: (1) A-C-D=11; (2) A-B-D=9; (3) E-B-D=14; (4) E-F=9. Đường dài nhất là 14 ngày (Start ➔ E ➔ B ➔ D ➔ End). Giá trị đường găng luôn luôn bằng 14!",
         ansDesc: "14 (D)"
+      }
+    ]
+  },
+  {
+    clusterNum: 19,
+    title: "Phân Biệt WBS vs WBS Dictionary",
+    optionsOverview: "The WBS | The WBS dictionary | The scope statement | The project charter",
+    questions: [
+      {
+        exam: 'PMG201c_FA25_RE_5711',
+        num: 12,
+        trickKeyword: "A work package is a/an: (deliverable at the lowest level)",
+        trickTip: "Gói công việc (work package) là thành phần cấp thấp nhất của WBS ➔ Chọn The WBS (Đáp án C).",
+        ansDesc: "The WBS (C)"
+      },
+      {
+        exam: 'PMG201c_SP2025_FE_3814',
+        num: 15,
+        trickKeyword: "clearly know what is included in each of the work packages",
+        trickTip: "Tài liệu mô tả chi tiết nội dung từng gói công việc cho team nắm rõ ➔ The WBS dictionary (Đáp án B).",
+        ansDesc: "The WBS dictionary (B)"
       }
     ]
   }
