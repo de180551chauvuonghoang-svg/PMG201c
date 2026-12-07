@@ -6484,15 +6484,15 @@ const FE_QUESTIONS_TEXT = {
       "number": 18,
       "type": "single",
       "instruction": "(Choose 1 answer)",
-      "question": "True or False: It should not to add extra cost to the estimates when you are concerned that your estimates might not be correct, especially if you think they are too low.",
+      "question": "True or False: When you are concerned that your estimates might not be correct, especially if you think they are too low, you should pad the estimate and add extra.",
       "options": {
         "A": "True",
-        "B": "False wo Ean"
+        "B": "False"
       },
       "answer": [
-        "A"
+        "B"
       ],
-      "explanation": "Estimates should not be arbitrarily padded; instead, uncertainty should be handled through documented contingency reserves based on risk analysis."
+      "explanation": "Estimates should not be arbitrarily padded (\"pad the estimate\"); instead, uncertainty should be handled through documented contingency reserves based on risk analysis. (False - B)"
     },
     {
       "number": 19,
