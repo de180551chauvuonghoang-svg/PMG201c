@@ -19614,5 +19614,1826 @@ const FE_QUESTIONS_TEXT = {
       ],
       "explanation": "Resources include people, equipment, materials, facilities, and funding—not just people."
     }
+  ],
+  "PMG201c_ALL_TRUE_FALSE": [
+    {
+      "number": 1,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Effective project communication management creates a bridge between stakeholders based on a shared understanding of the project and the ongoing sharing of information needed for its success.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 10/22 đề] • Đáp án: TRUE\n✅ Kiến thức chuẩn PMBOK: Câu phát biểu đúng bản chất quản lý dự án ➔ TRUE.\n• Nguồn ảnh: FA26 FE 228696 (Câu 26)",
+      "imagePath": "PMG201c_FA26_FE_228696/Cau_26.webp",
+      "sourceExam": "PMG201c_FA26_FE_228696",
+      "sourceIndex": 26
+    },
+    {
+      "number": 2,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Performing quality assurance within the context of a project involves applying the planned, systematic quality activities to ensure that the project correctly employs all processes needed to meet project objectives and product requirements.",
+      "options": {
+        "A": "False",
+        "B": "True Br i(EXaln"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 9/22 đề] • Đáp án: TRUE\n✅ QA (Quality Assurance) = đảm bảo tuân thủ quy trình (processes) ➔ TRUE.\n• Nguồn ảnh: FA26 FE 228696 (Câu 45)",
+      "imagePath": "PMG201c_FA26_FE_228696/Cau_45.webp",
+      "sourceExam": "PMG201c_FA26_FE_228696",
+      "sourceIndex": 45
+    },
+    {
+      "number": 3,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Project quality focuses on the project management processes used to meet project objectives.",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 8/22 đề] • Đáp án: TRUE\n✅ Cặp song sinh: Project quality = Processes (quy trình quản lý dự án) ➔ TRUE.\n• Nguồn ảnh: SU26 FE 7251 (Câu 23)",
+      "imagePath": "PMG201c_SU26_FE_7251/Cau_23.webp",
+      "sourceExam": "PMG201c_SU26_FE_7251",
+      "sourceIndex": 23
+    },
+    {
+      "number": 4,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "true or false, a project manager spend most of his/her time communicating.",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 8/22 đề] • Đáp án: TRUE\n✅ Kiến thức chuẩn PMBOK: Câu phát biểu đúng bản chất quản lý dự án ➔ TRUE.\n• Nguồn ảnh: SU26 FE 7251 (Câu 34)",
+      "imagePath": "PMG201c_SU26_FE_7251/Cau_34.webp",
+      "sourceExam": "PMG201c_SU26_FE_7251",
+      "sourceIndex": 34
+    },
+    {
+      "number": 5,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Project Human Resource Management includes the processes that define the tasks and assign them to suitable resources, and motivate project team to complete the tasks.",
+      "options": {
+        "A": "False",
+        "B": "True 5"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 7/22 đề] • Đáp án: TRUE\n✅ Kiến thức chuẩn PMBOK: Câu phát biểu đúng bản chất quản lý dự án ➔ TRUE.\n• Nguồn ảnh: SP26 RE 6506 (Câu 28)",
+      "imagePath": "PMG201c_SP26_RE_6506/Cau_28.webp",
+      "sourceExam": "PMG201c_SP26_RE_6506",
+      "sourceIndex": 28
+    },
+    {
+      "number": 6,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: The Project Manager is responsible for stakeholder expectations management.",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 7/22 đề] • Đáp án: TRUE\n✅ Project Manager là người chịu trách nhiệm quản lý kỳ vọng stakeholder ➔ TRUE.\n• Nguồn ảnh: SU26 FE 7251 (Câu 46)",
+      "imagePath": "PMG201c_SU26_FE_7251/Cau_46.webp",
+      "sourceExam": "PMG201c_SU26_FE_7251",
+      "sourceIndex": 46
+    },
+    {
+      "number": 7,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Performing quality control within the context of a project involves taking actions to eliminate causes of unsatisfactory project performance.",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 7/22 đề] • Đáp án: TRUE\n✅ QC (Quality Control) = kiểm tra & loại bỏ nguyên nhân gây lỗi (eliminate causes) ➔ TRUE.\n• Nguồn ảnh: SU26 RE 7305 (Câu 30)",
+      "imagePath": "PMG201c_SU26_RE_7305/Cau_30.webp",
+      "sourceExam": "PMG201c_SU26_RE_7305",
+      "sourceIndex": 30
+    },
+    {
+      "number": 8,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: The Process Improvement Plan is a component of the project management plan that details how project management and development processes are to be analyzed in order to identify how to reduce their value.",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 7/22 đề] • Đáp án: FALSE\n❌ Từ khóa bẫy \"reduce their value\": Kế hoạch cải tiến phải tăng giá trị, không phải giảm ➔ FALSE.\n• Nguồn ảnh: FA26 FE 228696 (Câu 17)",
+      "imagePath": "PMG201c_FA26_FE_228696/Cau_17.webp",
+      "sourceExam": "PMG201c_FA26_FE_228696",
+      "sourceIndex": 17
+    },
+    {
+      "number": 9,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: The Project Sponsor is responsible for stakeholder expectations management.",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 7/22 đề] • Đáp án: FALSE\n❌ Đầu câu bẫy \"Project Sponsor is responsible...\": Quản lý kỳ vọng stakeholder là việc của PM, không phải Sponsor ➔ FALSE.\n• Nguồn ảnh: SP26 RE 6506 (Câu 46)",
+      "imagePath": "PMG201c_SP26_RE_6506/Cau_46.webp",
+      "sourceExam": "PMG201c_SP26_RE_6506",
+      "sourceIndex": 46
+    },
+    {
+      "number": 10,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Your role as the project manager during quality control is to implement the quality management plan using the appropriate tools and techniques, in order to ensure that work is being performed according to required quality standards.",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 6/22 đề] • Đáp án: TRUE\n✅ Kiến thức chuẩn PMBOK: Câu phát biểu đúng bản chất quản lý dự án ➔ TRUE.\n• Nguồn ảnh: FA26 FE 228696 (Câu 10)",
+      "imagePath": "PMG201c_FA26_FE_228696/Cau_10.webp",
+      "sourceExam": "PMG201c_FA26_FE_228696",
+      "sourceIndex": 10
+    },
+    {
+      "number": 11,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Authority means you have the right to apply resources, make decisions and give approvals",
+      "options": {
+        "A": "False",
+        "B": "True wo Em"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 6/22 đề] • Đáp án: TRUE\n✅ Authority (Thẩm quyền) = quyền dùng nguồn lực, ra quyết định và phê duyệt ➔ TRUE.\n• Nguồn ảnh: FA26 FE 228696 (Câu 25)",
+      "imagePath": "PMG201c_FA26_FE_228696/Cau_25.webp",
+      "sourceExam": "PMG201c_FA26_FE_228696",
+      "sourceIndex": 25
+    },
+    {
+      "number": 12,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: A positive risk is an opportunity; a negative risk is a threat",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 6/22 đề] • Đáp án: TRUE\n✅ Positive risk = Opportunity (cơ hội); Negative risk = Threat (mối đe dọa) ➔ TRUE.\n• Nguồn ảnh: FA26 FE 228696 (Câu 41)",
+      "imagePath": "PMG201c_FA26_FE_228696/Cau_41.webp",
+      "sourceExam": "PMG201c_FA26_FE_228696",
+      "sourceIndex": 41
+    },
+    {
+      "number": 13,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: The Process Improvement Plan is a component of the project management plan that details how project management and development processes are to be analyzed in order to identify how to increase their value.",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 6/22 đề] • Đáp án: TRUE\n✅ Process Improvement Plan nhằm \"increase their value\" (tăng giá trị quy trình) ➔ TRUE.\n• Nguồn ảnh: SP26 RE 6506 (Câu 24)",
+      "imagePath": "PMG201c_SP26_RE_6506/Cau_24.webp",
+      "sourceExam": "PMG201c_SP26_RE_6506",
+      "sourceIndex": 24
+    },
+    {
+      "number": 14,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Project Human Resource Management includes the processes that organize, manage, and lead the project team.",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 6/22 đề] • Đáp án: TRUE\n✅ Kiến thức chuẩn PMBOK: Câu phát biểu đúng bản chất quản lý dự án ➔ TRUE.\n• Nguồn ảnh: SU26 FE 7251 (Câu 28)",
+      "imagePath": "PMG201c_SU26_FE_7251/Cau_28.webp",
+      "sourceExam": "PMG201c_SU26_FE_7251",
+      "sourceIndex": 28
+    },
+    {
+      "number": 15,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: The Backward Pass is used through the activities to determine the critical path & available float of the project.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 6/22 đề] • Đáp án: TRUE\n✅ Backward Pass xác định đường găng (critical path) & độ trễ cho phép (float) ➔ TRUE.\n• Nguồn ảnh: SU26 RE 7305 (Câu 19)",
+      "imagePath": "PMG201c_SU26_RE_7305/Cau_19.webp",
+      "sourceExam": "PMG201c_SU26_RE_7305",
+      "sourceIndex": 19
+    },
+    {
+      "number": 16,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: The term resources only refers to people, it does not include money or materials or equipment.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 6/22 đề] • Đáp án: FALSE\n❌ Từ khóa đỏ \"only\": Resources gồm cả con người, tiền bạc, vật tư, thiết bị ➔ FALSE.\n• Nguồn ảnh: FA26 FE 228696 (Câu 50)",
+      "imagePath": "PMG201c_FA26_FE_228696/Cau_50.webp",
+      "sourceExam": "PMG201c_FA26_FE_228696",
+      "sourceIndex": 50
+    },
+    {
+      "number": 17,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: A Work Breakdown Structure (WBS) is a deliverable-oriented hierarchical decomposition of the work to be executed just by the Project Manager.",
+      "options": {
+        "A": "False",
+        "B": "True 20 i 1B) Ei"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 6/22 đề] • Đáp án: FALSE\n❌ Từ khóa đỏ \"just / himself / only\": WBS và Quản lý chất lượng là việc của cả team, không chỉ riêng PM ➔ FALSE.\n• Nguồn ảnh: SP26 RE 6506 (Câu 11)",
+      "imagePath": "PMG201c_SP26_RE_6506/Cau_11.webp",
+      "sourceExam": "PMG201c_SP26_RE_6506",
+      "sourceIndex": 11
+    },
+    {
+      "number": 18,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Product quality focuses on the project management processes used to meet project objectives.",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 6/22 đề] • Đáp án: FALSE\n❌ Cặp song sinh bị tráo: Product quality mà ghi \"processes\" là sai (đó là Project quality) ➔ FALSE.\n• Nguồn ảnh: SU26 RE 7305 (Câu 28)",
+      "imagePath": "PMG201c_SU26_RE_7305/Cau_28.webp",
+      "sourceExam": "PMG201c_SU26_RE_7305",
+      "sourceIndex": 28
+    },
+    {
+      "number": 19,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Product quality focuses on the goods and services.",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 5/22 đề] • Đáp án: TRUE\n✅ Cặp song sinh: Product quality = Goods and services (sản phẩm/dịch vụ) ➔ TRUE.\n• Nguồn ảnh: FA26 FE 228696 (Câu 15)",
+      "imagePath": "PMG201c_FA26_FE_228696/Cau_15.webp",
+      "sourceExam": "PMG201c_FA26_FE_228696",
+      "sourceIndex": 15
+    },
+    {
+      "number": 20,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Your role as the project manager during quality control is to work with a representative of quality control department who will create a test plan and test cases which will be used to test the product you are creating in order to prevent defects from reaching your customer.",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 5/22 đề] • Đáp án: TRUE\n✅ QC (Quality Control) phối hợp lập test plan & test case để ngăn lỗi tới tay khách hàng ➔ TRUE.\n• Nguồn ảnh: SP26 FE 6358 (Câu 18)",
+      "imagePath": "PMG201c_SP26_FE_6358/Cau_18.webp",
+      "sourceExam": "PMG201c_SP26_FE_6358",
+      "sourceIndex": 18
+    },
+    {
+      "number": 21,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Conflict management is the process by which the project manager uses appropriate managerial techniques to deal with the inevitable disagreements that develop among those working toward project accomplishment.",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 5/22 đề] • Đáp án: TRUE\n✅ Kiến thức chuẩn PMBOK: Câu phát biểu đúng bản chất quản lý dự án ➔ TRUE.\n• Nguồn ảnh: SP26 FE 6358 (Câu 45)",
+      "imagePath": "PMG201c_SP26_FE_6358/Cau_45.webp",
+      "sourceExam": "PMG201c_SP26_FE_6358",
+      "sourceIndex": 45
+    },
+    {
+      "number": 22,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Project scope statement is better to define inclusions (in-scope items) than identify only exclusions (out of scope items).",
+      "options": {
+        "A": "False",
+        "B": "True 20 lexan"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 5/22 đề] • Đáp án: TRUE\n✅ Kiến thức chuẩn PMBOK: Câu phát biểu đúng bản chất quản lý dự án ➔ TRUE.\n• Nguồn ảnh: SP26 RE 6506 (Câu 10)",
+      "imagePath": "PMG201c_SP26_RE_6506/Cau_10.webp",
+      "sourceExam": "PMG201c_SP26_RE_6506",
+      "sourceIndex": 10
+    },
+    {
+      "number": 23,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Performing quality assurance within the context of a project involves taking actions to eliminate causes of unsatisfactory project performance.",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 5/22 đề] • Đáp án: TRUE\n❌ Bẫy đảo QA/QC: \"eliminate causes of unsatisfactory\" là việc của QC, không phải QA ➔ FALSE.\n• Nguồn ảnh: SU26 FE 7251 (Câu 25)",
+      "imagePath": "PMG201c_SU26_FE_7251/Cau_25.webp",
+      "sourceExam": "PMG201c_SU26_FE_7251",
+      "sourceIndex": 25
+    },
+    {
+      "number": 24,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Project Manager should consider using milestones for high level reporting",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 5/22 đề] • Đáp án: TRUE\n✅ Kiến thức chuẩn PMBOK: Câu phát biểu đúng bản chất quản lý dự án ➔ TRUE.\n• Nguồn ảnh: SP2025 C2FE 3821 (Câu 16)",
+      "imagePath": "PMG201c_SP2025_C2FE_3821/Cau_16.webp",
+      "sourceExam": "PMG201c_SP2025_C2FE_3821",
+      "sourceIndex": 16
+    },
+    {
+      "number": 25,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Influence means you have the right to apply resources, make decisions and give approvals.",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 5/22 đề] • Đáp án: FALSE\n❌ Đầu câu bẫy \"Influence means...\": Quyền ra quyết định/phê duyệt là Authority, không phải Influence ➔ FALSE.\n• Nguồn ảnh: SU26 FE 7251 (Câu 27)",
+      "imagePath": "PMG201c_SU26_FE_7251/Cau_27.webp",
+      "sourceExam": "PMG201c_SU26_FE_7251",
+      "sourceIndex": 27
+    },
+    {
+      "number": 26,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Performance reporting aims to inform stakeholders the good achievements of the project's objectives weekly or monthly.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 5/22 đề] • Đáp án: FALSE\n❌ Bẫy: Performance reporting không chỉ báo cáo \"good achievements weekly/monthly\" ➔ FALSE.\n• Nguồn ảnh: SU26 FE 7251 (Câu 38)",
+      "imagePath": "PMG201c_SU26_FE_7251/Cau_38.webp",
+      "sourceExam": "PMG201c_SU26_FE_7251",
+      "sourceIndex": 38
+    },
+    {
+      "number": 27,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: The primary goal of project risk management is to maximize the likelihood and impact of negative events or threats and to minimize the likelihood and impact of positive events or opportunities.",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 5/22 đề] • Đáp án: FALSE\n❌ Phát biểu sai bản chất / bẫy khái niệm PMBOK ➔ FALSE.\n• Nguồn ảnh: SU26 FE 7251 (Câu 39)",
+      "imagePath": "PMG201c_SU26_FE_7251/Cau_39.webp",
+      "sourceExam": "PMG201c_SU26_FE_7251",
+      "sourceIndex": 39
+    },
+    {
+      "number": 28,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: In the context of a project, change is always a bad thing",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 5/22 đề] • Đáp án: FALSE\n❌ Từ khóa tuyệt đối (\"always / never / one-time\") ➔ FALSE.\n• Nguồn ảnh: SP2025 C2FE 3821 (Câu 8)",
+      "imagePath": "PMG201c_SP2025_C2FE_3821/Cau_08.webp",
+      "sourceExam": "PMG201c_SP2025_C2FE_3821",
+      "sourceIndex": 8
+    },
+    {
+      "number": 29,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: If \"develop online modules\" must be 100% completed before \"review online modules” can begin, that is called a finish to start relationship.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 4/22 đề] • Đáp án: TRUE\n✅ Kiến thức chuẩn PMBOK: Câu phát biểu đúng bản chất quản lý dự án ➔ TRUE.\n• Nguồn ảnh: FA26 FE 228696 (Câu 29)",
+      "imagePath": "PMG201c_FA26_FE_228696/Cau_29.webp",
+      "sourceExam": "PMG201c_FA26_FE_228696",
+      "sourceIndex": 29
+    },
+    {
+      "number": 30,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: You should compare your project performance against the performance measurement baseline to look for potential changes in the project",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 4/22 đề] • Đáp án: TRUE\n✅ Kiến thức chuẩn PMBOK: Câu phát biểu đúng bản chất quản lý dự án ➔ TRUE.\n• Nguồn ảnh: SP26 FE 6358 (Câu 42)",
+      "imagePath": "PMG201c_SP26_FE_6358/Cau_42.webp",
+      "sourceExam": "PMG201c_SP26_FE_6358",
+      "sourceIndex": 42
+    },
+    {
+      "number": 31,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: It should not to add extra cost to the estimates when you are concerned that your estimates might not be correct, especially if you think they are too low.",
+      "options": {
+        "A": "True",
+        "B": "False wo Ean"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 4/22 đề] • Đáp án: TRUE\n✅ Kiến thức chuẩn PMBOK: Câu phát biểu đúng bản chất quản lý dự án ➔ TRUE.\n• Nguồn ảnh: SP26 RE 6506 (Câu 18)",
+      "imagePath": "PMG201c_SP26_RE_6506/Cau_18.webp",
+      "sourceExam": "PMG201c_SP26_RE_6506",
+      "sourceIndex": 18
+    },
+    {
+      "number": 32,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: If \"develop online modules\" needs to finish before \"review online modules\" can finish, that is called a finish to finish relationship.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 4/22 đề] • Đáp án: TRUE\n✅ Kiến thức chuẩn PMBOK: Câu phát biểu đúng bản chất quản lý dự án ➔ TRUE.\n• Nguồn ảnh: SU26 RE 7305 (Câu 16)",
+      "imagePath": "PMG201c_SU26_RE_7305/Cau_16.webp",
+      "sourceExam": "PMG201c_SU26_RE_7305",
+      "sourceIndex": 16
+    },
+    {
+      "number": 33,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: If you are not certain who your stakeholders are, asking who will use the product or service being created can be helpful.",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 4/22 đề] • Đáp án: TRUE\n✅ Kiến thức chuẩn PMBOK: Câu phát biểu đúng bản chất quản lý dự án ➔ TRUE.\n• Nguồn ảnh: SU26 RE 7305 (Câu 45)",
+      "imagePath": "PMG201c_SU26_RE_7305/Cau_45.webp",
+      "sourceExam": "PMG201c_SU26_RE_7305",
+      "sourceIndex": 45
+    },
+    {
+      "number": 34,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Performance reporting aims to inform stakeholders how resources are being used to achieve the project's objectives.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 4/22 đề] • Đáp án: TRUE\n✅ Performance reporting thông báo cách các nguồn lực đang được sử dụng ➔ TRUE.\n• Nguồn ảnh: SP2025 FE 3814 (Câu 42)",
+      "imagePath": "PMG201c_SP2025_FE_3814/Cau_42.webp",
+      "sourceExam": "PMG201c_SP2025_FE_3814",
+      "sourceIndex": 42
+    },
+    {
+      "number": 35,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: The S-Curve depicts the relationship between the cost baseline budget and the schedule because it shows the planned cost baseline budget across the planned project timeline.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 4/22 đề] • Đáp án: TRUE\n✅ Cost Baseline = Activity Cost Estimates + Contingency Reserves ➔ TRUE.\n• Nguồn ảnh: SP2025 C2FE 3821 (Câu 26)",
+      "imagePath": "PMG201c_SP2025_C2FE_3821/Cau_26.webp",
+      "sourceExam": "PMG201c_SP2025_C2FE_3821",
+      "sourceIndex": 26
+    },
+    {
+      "number": 36,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: The Forward Pass is used through the activities to determine the critical path & available float of a project.",
+      "options": {
+        "A": "True",
+        "B": "False 0/0 Em"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 4/22 đề] • Đáp án: FALSE\n❌ Bẫy Forward/Backward: Forward Pass không tìm critical path & float (đó là Backward Pass) ➔ FALSE.\n• Nguồn ảnh: FA26 FE 228696 (Câu 2)",
+      "imagePath": "PMG201c_FA26_FE_228696/Cau_2.webp",
+      "sourceExam": "PMG201c_FA26_FE_228696",
+      "sourceIndex": 2
+    },
+    {
+      "number": 37,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: The worst organization to use to run a project will always be the functional organization.",
+      "options": {
+        "A": "True",
+        "B": "False 50 {Exam"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 4/22 đề] • Đáp án: FALSE\n❌ Từ khóa tuyệt đối (\"always / never / one-time\") ➔ FALSE.\n• Nguồn ảnh: SP26 RE 6506 (Câu 2)",
+      "imagePath": "PMG201c_SP26_RE_6506/Cau_02.webp",
+      "sourceExam": "PMG201c_SP26_RE_6506",
+      "sourceIndex": 2
+    },
+    {
+      "number": 38,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Earned value integrates budget, quality and scope and uses monetary values to assess project status.",
+      "options": {
+        "A": "False",
+        "B": "True K 5 lan"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 4/22 đề] • Đáp án: FALSE\n❌ Từ khóa bẫy \"quality\": Earned Value chỉ kết hợp Scope, Schedule, Budget; hễ thấy chữ \"quality\" chen vào ➔ FALSE.\n• Nguồn ảnh: SP26 RE 6506 (Câu 21)",
+      "imagePath": "PMG201c_SP26_RE_6506/Cau_21.webp",
+      "sourceExam": "PMG201c_SP26_RE_6506",
+      "sourceIndex": 21
+    },
+    {
+      "number": 39,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Performing quality control within the context of a project involves applying the planned, systematic quality activities to ensure that the project correctly employs all processes needed to meet project objectives and product requirements.",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 4/22 đề] • Đáp án: FALSE\n❌ Bẫy đảo QA/QC: QC không phải \"ensure employs all processes\" (đó là QA) ➔ FALSE.\n• Nguồn ảnh: SU26 FE 7251 (Câu 26)",
+      "imagePath": "PMG201c_SU26_FE_7251/Cau_26.webp",
+      "sourceExam": "PMG201c_SU26_FE_7251",
+      "sourceIndex": 26
+    },
+    {
+      "number": 40,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: If you want to identify who your stakeholders are, asking who will not be impacted by the product or service being created can be helpful.",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 4/22 đề] • Đáp án: FALSE\n❌ Phát biểu sai bản chất / bẫy khái niệm PMBOK ➔ FALSE.\n• Nguồn ảnh: SU26 FE 7251 (Câu 43)",
+      "imagePath": "PMG201c_SU26_FE_7251/Cau_43.webp",
+      "sourceExam": "PMG201c_SU26_FE_7251",
+      "sourceIndex": 43
+    },
+    {
+      "number": 41,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: The Fast Tracking is the approach to add more resources (labor, overtime, etc.) into the activities to reduce their durations.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 4/22 đề] • Đáp án: FALSE\n❌ Bẫy Fast Tracking: Không phải thêm người (Crashing) và cũng không phải làm lại việc đã hoàn thành ➔ FALSE.\n• Nguồn ảnh: SU26 RE 7305 (Câu 20)",
+      "imagePath": "PMG201c_SU26_RE_7305/Cau_20.webp",
+      "sourceExam": "PMG201c_SU26_RE_7305",
+      "sourceIndex": 20
+    },
+    {
+      "number": 42,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: The Fast Tracking is the approach to re-plan the work and try to perform more overlapping sequential activities to be in parallel",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 3/22 đề] • Đáp án: TRUE\n✅ Fast Tracking = làm song song các công việc tuần tự (overlapping / in parallel) ➔ TRUE.\n• Nguồn ảnh: FA26 FE 228696 (Câu 9)",
+      "imagePath": "PMG201c_FA26_FE_228696/Cau_9.webp",
+      "sourceExam": "PMG201c_FA26_FE_228696",
+      "sourceIndex": 9
+    },
+    {
+      "number": 43,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: The Forward Pass is used through the activities to determine the total duration of the project.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 3/22 đề] • Đáp án: TRUE\n✅ Forward Pass xác định tổng thời lượng dự án (total duration) ➔ TRUE.\n• Nguồn ảnh: SP26 FE 6358 (Câu 9)",
+      "imagePath": "PMG201c_SP26_FE_6358/Cau_09.webp",
+      "sourceExam": "PMG201c_SP26_FE_6358",
+      "sourceIndex": 9
+    },
+    {
+      "number": 44,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: A Project is defined as being unique and temporary, with a defined start and finish.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 3/22 đề] • Đáp án: TRUE\n✅ Kiến thức chuẩn PMBOK: Câu phát biểu đúng bản chất quản lý dự án ➔ TRUE.\n• Nguồn ảnh: SP26 RE 6506 (Câu 1)",
+      "imagePath": "PMG201c_SP26_RE_6506/Cau_01.webp",
+      "sourceExam": "PMG201c_SP26_RE_6506",
+      "sourceIndex": 1
+    },
+    {
+      "number": 45,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: If \"review online modules\" needs to begin before \"develop online modules” can finish, that is called a start to finish relationship.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 3/22 đề] • Đáp án: TRUE\n✅ Kiến thức chuẩn PMBOK: Câu phát biểu đúng bản chất quản lý dự án ➔ TRUE.\n• Nguồn ảnh: SU26 FE 7251 (Câu 14)",
+      "imagePath": "PMG201c_SU26_FE_7251/Cau_14.webp",
+      "sourceExam": "PMG201c_SU26_FE_7251",
+      "sourceIndex": 14
+    },
+    {
+      "number": 46,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: The Crashing is the approach to add more resources (labor, overtime, etc.) into the activities to reduce their durations.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 3/22 đề] • Đáp án: TRUE\n✅ Crashing = thêm nguồn lực (labor, overtime) để rút ngắn thời gian ➔ TRUE.\n• Nguồn ảnh: SU26 FE 7251 (Câu 17)",
+      "imagePath": "PMG201c_SU26_FE_7251/Cau_17.webp",
+      "sourceExam": "PMG201c_SU26_FE_7251",
+      "sourceIndex": 17
+    },
+    {
+      "number": 47,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Using bottom-up estimating techniques when activity durations or resource quantities are uncertain.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 3/22 đề] • Đáp án: TRUE\n✅ Bottom-up dùng khi cần độ chính xác cao và có đủ chi tiết ➔ TRUE.\n• Nguồn ảnh: SU26 FEHCM 7269 (Câu 25)",
+      "imagePath": "PMG201c_SU26_FEHCM_7269/Cau_25.webp",
+      "sourceExam": "PMG201c_SU26_FEHCM_7269",
+      "sourceIndex": 25
+    },
+    {
+      "number": 48,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: The critical path is made up by all zero float activities (activities have floats equal to zero) in the project network diagram.",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 3/22 đề] • Đáp án: TRUE\n✅ Kiến thức chuẩn PMBOK: Câu phát biểu đúng bản chất quản lý dự án ➔ TRUE.\n• Nguồn ảnh: SU26 RE 7305 (Câu 18)",
+      "imagePath": "PMG201c_SU26_RE_7305/Cau_18.webp",
+      "sourceExam": "PMG201c_SU26_RE_7305",
+      "sourceIndex": 18
+    },
+    {
+      "number": 49,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Your role as the project manager during quality assurance is to implement the quality management plan using the appropriate tools and techniques, in order to ensure that work is being performed according to required quality standards.",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 3/22 đề] • Đáp án: TRUE\n✅ Kiến thức chuẩn PMBOK: Câu phát biểu đúng bản chất quản lý dự án ➔ TRUE.\n• Nguồn ảnh: SU26 RE 7305 (Câu 29)",
+      "imagePath": "PMG201c_SU26_RE_7305/Cau_29.webp",
+      "sourceExam": "PMG201c_SU26_RE_7305",
+      "sourceIndex": 29
+    },
+    {
+      "number": 50,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: The term resources refers to not only people, it also includes money or materials or equipment.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 3/22 đề] • Đáp án: TRUE\n✅ Resources bao gồm con người, tiền bạc, vật tư, thiết bị ➔ TRUE.\n• Nguồn ảnh: SU26 RE 7305 (Câu 31)",
+      "imagePath": "PMG201c_SU26_RE_7305/Cau_31.webp",
+      "sourceExam": "PMG201c_SU26_RE_7305",
+      "sourceIndex": 31
+    },
+    {
+      "number": 51,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: An important part of the project scope statement is exclusions or out of scope items.",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 3/22 đề] • Đáp án: TRUE\n✅ Kiến thức chuẩn PMBOK: Câu phát biểu đúng bản chất quản lý dự án ➔ TRUE.\n• Nguồn ảnh: FA25 RE 5711 (Câu 10)",
+      "imagePath": "PMG201c_FA25_RE_5711/Cau_10.webp",
+      "sourceExam": "PMG201c_FA25_RE_5711",
+      "sourceIndex": 10
+    },
+    {
+      "number": 52,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: The danger of estimating using the same parametric model is the no longer applicable of historical data.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 3/22 đề] • Đáp án: TRUE\n✅ Kiến thức chuẩn PMBOK: Câu phát biểu đúng bản chất quản lý dự án ➔ TRUE.\n• Nguồn ảnh: SP2025 FE 3814 (Câu 25)",
+      "imagePath": "PMG201c_SP2025_FE_3814/Cau_25.webp",
+      "sourceExam": "PMG201c_SP2025_FE_3814",
+      "sourceIndex": 25
+    },
+    {
+      "number": 53,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: The critical path is the shortest path through the network and represents the work that can be delayed without delaying the end of the project",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 3/22 đề] • Đáp án: FALSE\n❌ Phát biểu sai bản chất / bẫy khái niệm PMBOK ➔ FALSE.\n• Nguồn ảnh: SP26 FE 6358 (Câu 28)",
+      "imagePath": "PMG201c_SP26_FE_6358/Cau_28.webp",
+      "sourceExam": "PMG201c_SP26_FE_6358",
+      "sourceIndex": 28
+    },
+    {
+      "number": 54,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Your role as the project manager during quality assurance is to work with a quality assurance manager who will create a test plan and test cases which will be used to test the product you are creating in order to prevent defects from reaching your customer.",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 3/22 đề] • Đáp án: FALSE\n❌ Bẫy QA/QC: Lập test plan & test case là việc của Quality Control (QC), không phải QA ➔ FALSE.\n• Nguồn ảnh: SP26 FE 6358 (Câu 29)",
+      "imagePath": "PMG201c_SP26_FE_6358/Cau_29.webp",
+      "sourceExam": "PMG201c_SP26_FE_6358",
+      "sourceIndex": 29
+    },
+    {
+      "number": 55,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Each person involved in the project should be assigned, but doesn't always need to know his or her role and responsibility.",
+      "options": {
+        "A": "True",
+        "B": "False / J i(EXan"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 3/22 đề] • Đáp án: FALSE\n❌ Phát biểu sai bản chất / bẫy khái niệm PMBOK ➔ FALSE.\n• Nguồn ảnh: SP26 RE 6506 (Câu 30)",
+      "imagePath": "PMG201c_SP26_RE_6506/Cau_30.webp",
+      "sourceExam": "PMG201c_SP26_RE_6506",
+      "sourceIndex": 30
+    },
+    {
+      "number": 56,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: A Project is defined as being unique and temporary, with an undefined start and finish.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 3/22 đề] • Đáp án: FALSE\n❌ Từ khóa bẫy \"undefined\": Dự án phải có điểm bắt đầu và kết thúc XÁC ĐỊNH (defined) ➔ FALSE.\n• Nguồn ảnh: SU26 FE 7251 (Câu 1)",
+      "imagePath": "PMG201c_SU26_FE_7251/Cau_01.webp",
+      "sourceExam": "PMG201c_SU26_FE_7251",
+      "sourceIndex": 1
+    },
+    {
+      "number": 57,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: In a projectized organization, team members are never assigned to the project full time.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 3/22 đề] • Đáp án: FALSE\n❌ Từ khóa tuyệt đối (\"always / never / one-time\") ➔ FALSE.\n• Nguồn ảnh: SU26 FE 7251 (Câu 2)",
+      "imagePath": "PMG201c_SU26_FE_7251/Cau_02.webp",
+      "sourceExam": "PMG201c_SU26_FE_7251",
+      "sourceIndex": 2
+    },
+    {
+      "number": 58,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Your project might pay more in order to reduce the schedule when using Fast Tracking approach, but that is not often true if using Crashing approach.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 3/22 đề] • Đáp án: FALSE\n❌ Bẫy đảo Crashing/Fast Tracking: Câu này gán \"pay more\" cho Fast Tracking ➔ FALSE.\n• Nguồn ảnh: SU26 FEHCM 7269 (Câu 22)",
+      "imagePath": "PMG201c_SU26_FEHCM_7269/Cau_22.webp",
+      "sourceExam": "PMG201c_SU26_FEHCM_7269",
+      "sourceIndex": 22
+    },
+    {
+      "number": 59,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Quality management is the job done by project manager himself/herself to determine quality policies, objectives, and responsibilities so that the project will satisfy the needs for which it was undertaken.",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 3/22 đề] • Đáp án: FALSE\n❌ Từ khóa đỏ \"just / himself / only\": WBS và Quản lý chất lượng là việc của cả team, không chỉ riêng PM ➔ FALSE.\n• Nguồn ảnh: SU26 FEHCM 7269 (Câu 28)",
+      "imagePath": "PMG201c_SU26_FEHCM_7269/Cau_28.webp",
+      "sourceExam": "PMG201c_SU26_FEHCM_7269",
+      "sourceIndex": 28
+    },
+    {
+      "number": 60,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Earned value integrates schedule, budget and quality and uses monetary values to assess project status.",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 3/22 đề] • Đáp án: FALSE\n❌ Từ khóa bẫy \"quality\": Earned Value chỉ kết hợp Scope, Schedule, Budget; hễ thấy chữ \"quality\" chen vào ➔ FALSE.\n• Nguồn ảnh: FA25 FE 5632 (Câu 22)",
+      "imagePath": "PMG201c_FA25_FE_5632/Cau_22.webp",
+      "sourceExam": "PMG201c_FA25_FE_5632",
+      "sourceIndex": 22
+    },
+    {
+      "number": 61,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: The Project Budget is equal to only the Cost Baseline budget",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 3/22 đề] • Đáp án: FALSE\n❌ Bẫy thiếu Contingency Reserves: Cost Baseline không chỉ bằng tổng Activity Cost Estimates ➔ FALSE.\n• Nguồn ảnh: SP2025 FE 3814 (Câu 27)",
+      "imagePath": "PMG201c_SP2025_FE_3814/Cau_27.webp",
+      "sourceExam": "PMG201c_SP2025_FE_3814",
+      "sourceIndex": 27
+    },
+    {
+      "number": 62,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Using top-down estimating techniques when the detail is available and the accuracy is needed.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 3/22 đề] • Đáp án: FALSE\n❌ Bẫy Top-down/Bottom-up: Khi cần độ chính xác và đủ chi tiết phải dùng Bottom-up ➔ FALSE.\n• Nguồn ảnh: SP2025 C2FE 3821 (Câu 25)",
+      "imagePath": "PMG201c_SP2025_C2FE_3821/Cau_25.webp",
+      "sourceExam": "PMG201c_SP2025_C2FE_3821",
+      "sourceIndex": 25
+    },
+    {
+      "number": 63,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Once you plan for managing risks, you are not finished. Risk management is an ongoing process.",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 2/22 đề] • Đáp án: TRUE\n✅ Kiến thức chuẩn PMBOK: Câu phát biểu đúng bản chất quản lý dự án ➔ TRUE.\n• Nguồn ảnh: FA26 FE 228696 (Câu 36)",
+      "imagePath": "PMG201c_FA26_FE_228696/Cau_36.webp",
+      "sourceExam": "PMG201c_FA26_FE_228696",
+      "sourceIndex": 36
+    },
+    {
+      "number": 64,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: When it comes to projects, the emphasis is on strategic quality management. Quality is not an accident, quality is part of the plan, and quality is everyone's job.",
+      "options": {
+        "A": "False",
+        "B": "True Br ilEXan"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 2/22 đề] • Đáp án: TRUE\n✅ Kiến thức chuẩn PMBOK: Câu phát biểu đúng bản chất quản lý dự án ➔ TRUE.\n• Nguồn ảnh: SP26 RE 6506 (Câu 22)",
+      "imagePath": "PMG201c_SP26_RE_6506/Cau_22.webp",
+      "sourceExam": "PMG201c_SP26_RE_6506",
+      "sourceIndex": 22
+    },
+    {
+      "number": 65,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: To do communication effectively, the project manager needs to consider all the factors like the different realities, the space the communication takes place in, verbal as well as non-verbal messages, and the intended meaning versus the perceived meaning, etc.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 2/22 đề] • Đáp án: TRUE\n✅ Kiến thức chuẩn PMBOK: Câu phát biểu đúng bản chất quản lý dự án ➔ TRUE.\n• Nguồn ảnh: SP26 RE 6506 (Câu 34)",
+      "imagePath": "PMG201c_SP26_RE_6506/Cau_34.webp",
+      "sourceExam": "PMG201c_SP26_RE_6506",
+      "sourceIndex": 34
+    },
+    {
+      "number": 66,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Earned value integrates scope, schedule and budget and uses monetary values to assess project status.",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 2/22 đề] • Đáp án: TRUE\n✅ Mẹo: Earned Value kết hợp đủ bộ 3 \"Scope – Schedule – Budget\" (không có Quality) ➔ TRUE.\n• Nguồn ảnh: SU26 FE 7251 (Câu 21)",
+      "imagePath": "PMG201c_SU26_FE_7251/Cau_21.webp",
+      "sourceExam": "PMG201c_SU26_FE_7251",
+      "sourceIndex": 21
+    },
+    {
+      "number": 67,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Each group of persons involved in the project should be assigned, and always needs to know their role and responsibility.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 2/22 đề] • Đáp án: TRUE\n✅ Kiến thức chuẩn PMBOK: Câu phát biểu đúng bản chất quản lý dự án ➔ TRUE.\n• Nguồn ảnh: SU26 FE 7251 (Câu 30)",
+      "imagePath": "PMG201c_SU26_FE_7251/Cau_30.webp",
+      "sourceExam": "PMG201c_SU26_FE_7251",
+      "sourceIndex": 30
+    },
+    {
+      "number": 68,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: The Project Budget is equal to the Cost Baseline budget plus Management Reserve.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 2/22 đề] • Đáp án: TRUE\n✅ Cost Baseline = Activity Cost Estimates + Contingency Reserves ➔ TRUE.\n• Nguồn ảnh: SU26 FEHCM 7269 (Câu 26)",
+      "imagePath": "PMG201c_SU26_FEHCM_7269/Cau_26.webp",
+      "sourceExam": "PMG201c_SU26_FEHCM_7269",
+      "sourceIndex": 26
+    },
+    {
+      "number": 69,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Project Cost Management processes aim to help the project can be completed within the approved budget.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 2/22 đề] • Đáp án: TRUE\n✅ Kiến thức chuẩn PMBOK: Câu phát biểu đúng bản chất quản lý dự án ➔ TRUE.\n• Nguồn ảnh: SU26 RE 7305 (Câu 21)",
+      "imagePath": "PMG201c_SU26_RE_7305/Cau_21.webp",
+      "sourceExam": "PMG201c_SU26_RE_7305",
+      "sourceIndex": 21
+    },
+    {
+      "number": 70,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Your project might pay more in order to reduce the schedule when using Crashing approach, but that is not often true if using Fast Tracking approach.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 2/22 đề] • Đáp án: TRUE\n✅ Crashing tốn thêm tiền (pay more), Fast Tracking làm song song nên ít tốn tiền hơn ➔ TRUE.\n• Nguồn ảnh: SU25 RE 4834 (Câu 25)",
+      "imagePath": "PMG201c_SU25_RE_4834/Cau_25.webp",
+      "sourceExam": "PMG201c_SU25_RE_4834",
+      "sourceIndex": 25
+    },
+    {
+      "number": 71,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: The Project Charter is a document issued by the project initiator or sponsor that formally authorizes the existence of a project. It provides the project manager with the authority to apply organizational resources to project activities",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 2/22 đề] • Đáp án: TRUE\n✅ Kiến thức chuẩn PMBOK: Câu phát biểu đúng bản chất quản lý dự án ➔ TRUE.\n• Nguồn ảnh: SP2025 C2FE 3821 (Câu 6)",
+      "imagePath": "PMG201c_SP2025_C2FE_3821/Cau_06.webp",
+      "sourceExam": "PMG201c_SP2025_C2FE_3821",
+      "sourceIndex": 6
+    },
+    {
+      "number": 72,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: The Cost Baseline is equal to the total of Activity Cost Estimates plus Contingency Reserves.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 2/22 đề] • Đáp án: TRUE\n✅ Cost Baseline = Activity Cost Estimates + Contingency Reserves ➔ TRUE.\n• Nguồn ảnh: SU2024 1 2527 (Câu 26)",
+      "imagePath": "PMG201c_SU2024_1_2527/Cau_26.webp",
+      "sourceExam": "PMG201c_SU2024_1_2527",
+      "sourceIndex": 26
+    },
+    {
+      "number": 73,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: If 'develop online modules' needs to begin before 'review online modules' can begin, that is called a start to start relationship.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 2/22 đề] • Đáp án: TRUE\n✅ Kiến thức chuẩn PMBOK: Câu phát biểu đúng bản chất quản lý dự án ➔ TRUE.\n• Nguồn ảnh: RESP24 1862 (Câu 32)",
+      "imagePath": "PMG201c_RESP24_1862/Cau_32.webp",
+      "sourceExam": "PMG201c_RESP24_1862",
+      "sourceIndex": 32
+    },
+    {
+      "number": 74,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: A Work Breakdown Structure (WBS) is a deliverable-oriented hierarchical decomposition of the work to be executed by the project team",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 2/22 đề] • Đáp án: TRUE\n✅ Kiến thức chuẩn PMBOK: Câu phát biểu đúng bản chất quản lý dự án ➔ TRUE.\n• Nguồn ảnh: FE FA2023 1189 (Câu 30)",
+      "imagePath": "PMG201c_FE_FA2023_1189/Cau_30.webp",
+      "sourceExam": "PMG201c_FE_FA2023_1189",
+      "sourceIndex": 30
+    },
+    {
+      "number": 75,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Project quality focuses on the goods and services",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 2/22 đề] • Đáp án: FALSE\n❌ Cặp song sinh bị tráo: Project quality mà ghi \"goods and services\" là sai (đó là Product quality) ➔ FALSE.\n• Nguồn ảnh: SP26 FE 6358 (Câu 8)",
+      "imagePath": "PMG201c_SP26_FE_6358/Cau_08.webp",
+      "sourceExam": "PMG201c_SP26_FE_6358",
+      "sourceIndex": 8
+    },
+    {
+      "number": 76,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Earned value integrates quality, scope and schedule and uses monetary values to assess project status.",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 2/22 đề] • Đáp án: FALSE\n❌ Từ khóa bẫy \"quality\": Earned Value chỉ kết hợp Scope, Schedule, Budget; hễ thấy chữ \"quality\" chen vào ➔ FALSE.\n• Nguồn ảnh: SP26 FE 6358 (Câu 22)",
+      "imagePath": "PMG201c_SP26_FE_6358/Cau_22.webp",
+      "sourceExam": "PMG201c_SP26_FE_6358",
+      "sourceIndex": 22
+    },
+    {
+      "number": 77,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: During a risk brainstorming session, a team member identifies a risk. This particular risk does not seem to belong to any of the categories in your Risk Breakdown Structure (RBS). You thank him for his work, but inform him that the risk cannot be included because it does not fit any of the categories defined in the RBS.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 2/22 đề] • Đáp án: FALSE\n❌ Phát biểu sai bản chất / bẫy khái niệm PMBOK ➔ FALSE.\n• Nguồn ảnh: SP26 RE 6506 (Câu 42)",
+      "imagePath": "PMG201c_SP26_RE_6506/Cau_42.webp",
+      "sourceExam": "PMG201c_SP26_RE_6506",
+      "sourceIndex": 42
+    },
+    {
+      "number": 78,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Scope creep represents the situation that the changes are made with the proper process and authority.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 2/22 đề] • Đáp án: FALSE\n❌ Phát biểu sai bản chất / bẫy khái niệm PMBOK ➔ FALSE.\n• Nguồn ảnh: SU26 FE 7251 (Câu 7)",
+      "imagePath": "PMG201c_SU26_FE_7251/Cau_07.webp",
+      "sourceExam": "PMG201c_SU26_FE_7251",
+      "sourceIndex": 7
+    },
+    {
+      "number": 79,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: When creating the WBS of the project, Project Manager decided to not include his management tasks into WBS as those tasks will be done by him and he knows well what he has to do in the project.",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 2/22 đề] • Đáp án: FALSE\n❌ Phát biểu sai bản chất / bẫy khái niệm PMBOK ➔ FALSE.\n• Nguồn ảnh: SU26 FE 7251 (Câu 11)",
+      "imagePath": "PMG201c_SU26_FE_7251/Cau_11.webp",
+      "sourceExam": "PMG201c_SU26_FE_7251",
+      "sourceIndex": 11
+    },
+    {
+      "number": 80,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: The Backward Pass is used through the activities to determine the total duration of the project.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 2/22 đề] • Đáp án: FALSE\n❌ Bẫy Forward/Backward: Backward Pass không dùng để tính total duration ➔ FALSE.\n• Nguồn ảnh: SU26 FE 7251 (Câu 16)",
+      "imagePath": "PMG201c_SU26_FE_7251/Cau_16.webp",
+      "sourceExam": "PMG201c_SU26_FE_7251",
+      "sourceIndex": 16
+    },
+    {
+      "number": 81,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: When you choose to transfer your project risk to a third party, it will definitely eliminate the risk.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 2/22 đề] • Đáp án: FALSE\n❌ Từ khóa tuyệt đối \"definitely\": Transfer risk chỉ chuyển trách nhiệm chứ không chắc chắn triệt tiêu hay sinh rủi ro thứ cấp ➔ FALSE.\n• Nguồn ảnh: SU26 RE 7305 (Câu 44)",
+      "imagePath": "PMG201c_SU26_RE_7305/Cau_44.webp",
+      "sourceExam": "PMG201c_SU26_RE_7305",
+      "sourceIndex": 44
+    },
+    {
+      "number": 82,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: The primary output from the identification of risks is the stakeholder register.",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 2/22 đề] • Đáp án: FALSE\n❌ Phát biểu sai bản chất / bẫy khái niệm PMBOK ➔ FALSE.\n• Nguồn ảnh: FA25 RE 5711 (Câu 40)",
+      "imagePath": "PMG201c_FA25_RE_5711/Cau_40.webp",
+      "sourceExam": "PMG201c_FA25_RE_5711",
+      "sourceIndex": 40
+    },
+    {
+      "number": 83,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Risk management is one-time process. You need to plan for all possible risks at the project beginning and then follow defined actions to control those risks until they are closed or cancelled.",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 2/22 đề] • Đáp án: FALSE\n❌ Từ khóa tuyệt đối (\"always / never / one-time\") ➔ FALSE.\n• Nguồn ảnh: SU25 FE 4759 (Câu 40)",
+      "imagePath": "PMG201c_SU25_FE_4759/Cau_40.webp",
+      "sourceExam": "PMG201c_SU25_FE_4759",
+      "sourceIndex": 40
+    },
+    {
+      "number": 84,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Using top-down estimating techniques when activity durations or resource quantities are uncertain.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 2/22 đề] • Đáp án: FALSE\n❌ Bẫy Top-down/Bottom-up: Khi cần độ chính xác và đủ chi tiết phải dùng Bottom-up ➔ FALSE.\n• Nguồn ảnh: SP2025 FE 3814 (Câu 26)",
+      "imagePath": "PMG201c_SP2025_FE_3814/Cau_26.webp",
+      "sourceExam": "PMG201c_SP2025_FE_3814",
+      "sourceIndex": 26
+    },
+    {
+      "number": 85,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: The sender is responsible to provide feedback to acknowledge that the sent message has been received and understood. The receiver is responsible to make sure the sent message is clear, complete, and appropriate.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 2/22 đề] • Đáp án: FALSE\n❌ Phát biểu sai bản chất / bẫy khái niệm PMBOK ➔ FALSE.\n• Nguồn ảnh: SP2025 FE 3814 (Câu 41)",
+      "imagePath": "PMG201c_SP2025_FE_3814/Cau_41.webp",
+      "sourceExam": "PMG201c_SP2025_FE_3814",
+      "sourceIndex": 41
+    },
+    {
+      "number": 86,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: A positive risk is a threat; a negative risk is an opportunity.",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 2/22 đề] • Đáp án: FALSE\n❌ Bẫy đảo ngược khái niệm Positive/Negative risk ➔ FALSE.\n• Nguồn ảnh: SP2025 C2FE 3821 (Câu 43)",
+      "imagePath": "PMG201c_SP2025_C2FE_3821/Cau_43.webp",
+      "sourceExam": "PMG201c_SP2025_C2FE_3821",
+      "sourceIndex": 43
+    },
+    {
+      "number": 87,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Unregulated changes allow for innovation and flexibility. Regulating changes causes a lack of creativity.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 2/22 đề] • Đáp án: FALSE\n❌ Phát biểu sai bản chất / bẫy khái niệm PMBOK ➔ FALSE.\n• Nguồn ảnh: FA2024 FE 3127 (Câu 8)",
+      "imagePath": "PMG201c_FA2024_FE_3127/Cau_08.webp",
+      "sourceExam": "PMG201c_FA2024_FE_3127",
+      "sourceIndex": 8
+    },
+    {
+      "number": 88,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: The Cost Baseline is equal to the total of Activity Cost Estimates.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 2/22 đề] • Đáp án: FALSE\n❌ Bẫy thiếu Contingency Reserves: Cost Baseline không chỉ bằng tổng Activity Cost Estimates ➔ FALSE.\n• Nguồn ảnh: FA2024 FE 3127 (Câu 26)",
+      "imagePath": "PMG201c_FA2024_FE_3127/Cau_26.webp",
+      "sourceExam": "PMG201c_FA2024_FE_3127",
+      "sourceIndex": 26
+    },
+    {
+      "number": 89,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: When you choose to transfer your project risk to a third party, it will definitely rise to secondary risk.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 2/22 đề] • Đáp án: FALSE\n❌ Từ khóa tuyệt đối \"definitely\": Transfer risk chỉ chuyển trách nhiệm chứ không chắc chắn triệt tiêu hay sinh rủi ro thứ cấp ➔ FALSE.\n• Nguồn ảnh: FA2024 FE 3127 (Câu 46)",
+      "imagePath": "PMG201c_FA2024_FE_3127/Cau_46.webp",
+      "sourceExam": "PMG201c_FA2024_FE_3127",
+      "sourceIndex": 46
+    },
+    {
+      "number": 90,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: A Project is defined as being unique and temporary, has an expected output and limited resources.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 1/22 đề] • Đáp án: TRUE\n✅ Kiến thức chuẩn PMBOK: Câu phát biểu đúng bản chất quản lý dự án ➔ TRUE.\n• Nguồn ảnh: FA26 FE 228696 (Câu 3)",
+      "imagePath": "PMG201c_FA26_FE_228696/Cau_3.webp",
+      "sourceExam": "PMG201c_FA26_FE_228696",
+      "sourceIndex": 3
+    },
+    {
+      "number": 91,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: The WBS should completely depict the scope of your project that if something is not in the WBS itis because itis NOT part of the project",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 1/22 đề] • Đáp án: TRUE\n✅ Kiến thức chuẩn PMBOK: Câu phát biểu đúng bản chất quản lý dự án ➔ TRUE.\n• Nguồn ảnh: SP26 FE 6358 (Câu 36)",
+      "imagePath": "PMG201c_SP26_FE_6358/Cau_36.webp",
+      "sourceExam": "PMG201c_SP26_FE_6358",
+      "sourceIndex": 36
+    },
+    {
+      "number": 92,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: The Project Charter is a document that formally authorizes the existence of a project. It also document initial requirements that satisfy the stakeholder's needs and expectations.",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 1/22 đề] • Đáp án: TRUE\n✅ Kiến thức chuẩn PMBOK: Câu phát biểu đúng bản chất quản lý dự án ➔ TRUE.\n• Nguồn ảnh: SU26 FE 7251 (Câu 6)",
+      "imagePath": "PMG201c_SU26_FE_7251/Cau_06.webp",
+      "sourceExam": "PMG201c_SU26_FE_7251",
+      "sourceIndex": 6
+    },
+    {
+      "number": 93,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: The best practice should be done when applying analogous estimating is to use the expertise of someone who did the previous projects those are similar in fact and not just in appearance.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 1/22 đề] • Đáp án: TRUE\n✅ Kiến thức chuẩn PMBOK: Câu phát biểu đúng bản chất quản lý dự án ➔ TRUE.\n• Nguồn ảnh: SU26 RE 7305 (Câu 23)",
+      "imagePath": "PMG201c_SU26_RE_7305/Cau_23.webp",
+      "sourceExam": "PMG201c_SU26_RE_7305",
+      "sourceIndex": 23
+    },
+    {
+      "number": 94,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: The Project Charter is a document that formally authorizes the existence of a project. It also documents initial requirements that satisfy the stakeholder's needs and expectations.",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 1/22 đề] • Đáp án: TRUE\n✅ Kiến thức chuẩn PMBOK: Câu phát biểu đúng bản chất quản lý dự án ➔ TRUE.\n• Nguồn ảnh: SU25 FE 4759 (Câu 6)",
+      "imagePath": "PMG201c_SU25_FE_4759/Cau_06.webp",
+      "sourceExam": "PMG201c_SU25_FE_4759",
+      "sourceIndex": 6
+    },
+    {
+      "number": 95,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: When you choose to transfer your project risk to a third party, it may give rise to secondary risk that did not exist prior to the transfer.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 1/22 đề] • Đáp án: TRUE\n✅ Kiến thức chuẩn PMBOK: Câu phát biểu đúng bản chất quản lý dự án ➔ TRUE.\n• Nguồn ảnh: SU25 RE 4834 (Câu 47)",
+      "imagePath": "PMG201c_SU25_RE_4834/Cau_47.webp",
+      "sourceExam": "PMG201c_SU25_RE_4834",
+      "sourceIndex": 47
+    },
+    {
+      "number": 96,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: The WBS should completely depict the scope of your project that if something is not in the WBS it is because it is NOT part of the project",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 1/22 đề] • Đáp án: TRUE\n✅ Kiến thức chuẩn PMBOK: Câu phát biểu đúng bản chất quản lý dự án ➔ TRUE.\n• Nguồn ảnh: SP2025 FE 3814 (Câu 14)",
+      "imagePath": "PMG201c_SP2025_FE_3814/Cau_14.webp",
+      "sourceExam": "PMG201c_SP2025_FE_3814",
+      "sourceIndex": 14
+    },
+    {
+      "number": 97,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: The start time of the project (the early start of the first activity) can be \"zero\" or \"one\" depending on your chosen convention.",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 1/22 đề] • Đáp án: TRUE\n✅ Kiến thức chuẩn PMBOK: Câu phát biểu đúng bản chất quản lý dự án ➔ TRUE.\n• Nguồn ảnh: FA2024 FE 3127 (Câu 19)",
+      "imagePath": "PMG201c_FA2024_FE_3127/Cau_19.webp",
+      "sourceExam": "PMG201c_FA2024_FE_3127",
+      "sourceIndex": 19
+    },
+    {
+      "number": 98,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: The sender is responsible to make the information clear, complete, and appropriate to the needs of the receiver. The receiver is responsible to provide feedback to acknowledge that the message has been received and understood.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 1/22 đề] • Đáp án: TRUE\n✅ Kiến thức chuẩn PMBOK: Câu phát biểu đúng bản chất quản lý dự án ➔ TRUE.\n• Nguồn ảnh: FE FA2023 1189 (Câu 16)",
+      "imagePath": "PMG201c_FE_FA2023_1189/Cau_16.webp",
+      "sourceExam": "PMG201c_FE_FA2023_1189",
+      "sourceIndex": 16
+    },
+    {
+      "number": 99,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: The primary output from the identification of risks is the risk register.",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 1/22 đề] • Đáp án: TRUE\n✅ Kiến thức chuẩn PMBOK: Câu phát biểu đúng bản chất quản lý dự án ➔ TRUE.\n• Nguồn ảnh: TE2 SU2023 676 (Câu 9)",
+      "imagePath": "PMG201_TE2_SU2023_676/Cau_09.webp",
+      "sourceExam": "PMG201_TE2_SU2023_676",
+      "sourceIndex": 9
+    },
+    {
+      "number": 100,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "The Process Improvement Plan is:",
+      "options": {
+        "A": "False",
+        "B": "True Back"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 1/22 đề] • Đáp án: TRUE\n✅ Process Improvement Plan nhằm \"increase their value\" (tăng giá trị quy trình) ➔ TRUE.\n• Nguồn ảnh: TE2 SU2023 676 (Câu 29)",
+      "imagePath": "PMG201_TE2_SU2023_676/Cau_29.webp",
+      "sourceExam": "PMG201_TE2_SU2023_676",
+      "sourceIndex": 29
+    },
+    {
+      "number": 101,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Using bottom-up estimating techniques when the detail is available and the accuracy is needed.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 1/22 đề] • Đáp án: TRUE\n✅ Bottom-up dùng khi cần độ chính xác cao và có đủ chi tiết ➔ TRUE.\n• Nguồn ảnh: FE SU2023 646 (Câu 21)",
+      "imagePath": "PMG201c_FE_SU2023_646/Cau_21.webp",
+      "sourceExam": "PMG201c_FE_SU2023_646",
+      "sourceIndex": 21
+    },
+    {
+      "number": 102,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: The primary input of the identification of risks is risk register and one important output is the stakeholder register.",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 1/22 đề] • Đáp án: FALSE\n❌ Phát biểu sai bản chất / bẫy khái niệm PMBOK ➔ FALSE.\n• Nguồn ảnh: SU26 FE 7251 (Câu 40)",
+      "imagePath": "PMG201c_SU26_FE_7251/Cau_40.webp",
+      "sourceExam": "PMG201c_SU26_FE_7251",
+      "sourceIndex": 40
+    },
+    {
+      "number": 103,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: The best organization to use to run a project will always be the projectized organization.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 1/22 đề] • Đáp án: FALSE\n❌ Phát biểu sai bản chất / bẫy khái niệm PMBOK ➔ FALSE.\n• Nguồn ảnh: SU26 RE 7305 (Câu 2)",
+      "imagePath": "PMG201c_SU26_RE_7305/Cau_02.webp",
+      "sourceExam": "PMG201c_SU26_RE_7305",
+      "sourceIndex": 2
+    },
+    {
+      "number": 104,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: You should use parametric estimating when your historical information used to develop the model was qualitative and not readily quantifiable.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 1/22 đề] • Đáp án: FALSE\n❌ Phát biểu sai bản chất / bẫy khái niệm PMBOK ➔ FALSE.\n• Nguồn ảnh: FE FA2023 1189 (Câu 18)",
+      "imagePath": "PMG201c_FE_FA2023_1189/Cau_18.webp",
+      "sourceExam": "PMG201c_FE_FA2023_1189",
+      "sourceIndex": 18
+    },
+    {
+      "number": 105,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: When you are concerned that your estimates might not be correct, especially if you think they are too low, you should pad the estimate and add extra.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 1/22 đề] • Đáp án: FALSE\n❌ Phát biểu sai bản chất / bẫy khái niệm PMBOK ➔ FALSE.\n• Nguồn ảnh: FE FA2023 1189 (Câu 39)",
+      "imagePath": "PMG201c_FE_FA2023_1189/Cau_39.webp",
+      "sourceExam": "PMG201c_FE_FA2023_1189",
+      "sourceIndex": 39
+    },
+    {
+      "number": 106,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: Quality management is the job done by project managers only",
+      "options": {
+        "A": "False",
+        "B": "True"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📊 [Tần suất: 1/22 đề] • Đáp án: FALSE\n❌ Từ khóa đỏ \"just / himself / only\": WBS và Quản lý chất lượng là việc của cả team, không chỉ riêng PM ➔ FALSE.\n• Nguồn ảnh: FE SU2023 646 (Câu 30)",
+      "imagePath": "PMG201c_FE_SU2023_646/Cau_30.webp",
+      "sourceExam": "PMG201c_FE_SU2023_646",
+      "sourceIndex": 30
+    },
+    {
+      "number": 107,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "True or False: The Fast Tracking is the approach to re-plan activities that have already completed and to execute them in parallel.",
+      "options": {
+        "A": "True",
+        "B": "False"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📊 [Tần suất: 1/22 đề] • Đáp án: FALSE\n❌ Bẫy Fast Tracking: Không phải thêm người (Crashing) và cũng không phải làm lại việc đã hoàn thành ➔ FALSE.\n• Nguồn ảnh: FE SU2023 646 (Câu 33)",
+      "imagePath": "PMG201c_FE_SU2023_646/Cau_33.webp",
+      "sourceExam": "PMG201c_FE_SU2023_646",
+      "sourceIndex": 33
+    }
   ]
 };
