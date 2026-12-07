@@ -20000,9 +20000,9 @@ const FE_QUESTIONS_TEXT = {
         "B": "True"
       },
       "answer": [
-        "B"
+        "A"
       ],
-      "explanation": "📊 [Tần suất: 5/22 đề] • Đáp án: TRUE\n❌ Bẫy đảo QA/QC: \"eliminate causes of unsatisfactory\" là việc của QC, không phải QA ➔ FALSE.\n• Nguồn ảnh: SU26 FE 7251 (Câu 25)",
+      "explanation": "📊 [Tần suất: 5/22 đề] • Đáp án: FALSE\n❌ Bẫy đảo QA/QC: \"eliminate causes of unsatisfactory\" là việc của QC, không phải QA ➔ FALSE.\n• Nguồn ảnh: SU26 FE 7251 (Câu 25)",
       "imagePath": "PMG201c_SU26_FE_7251/Cau_25.webp",
       "sourceExam": "PMG201c_SU26_FE_7251",
       "sourceIndex": 25
