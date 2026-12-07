@@ -18351,9 +18351,9 @@ const FE_QUESTIONS_TEXT = {
       "answer": [
         "D"
       ],
-      "explanation": "💡 [MẸO NHỚ CỤM 7: Mối Quan Hệ Thứ Tự PDM (Precedence Diagramming Method)]:\n• Từ khóa nhận diện: \"develop needs to BEGIN before review can BEGIN\"\n• Bí quyết giải: Bắt đầu cái này trước khi cái kia bắt đầu ➔ Start to Start (SS - Đáp án D).\n• Đáp án chuẩn: [D] Start to start (D)\n• Nguồn đề gốc: Trích từ đề FA25 RE 5711 (Câu 14)",
-      "imagePath": "PMG201c_FA25_RE_5711/Cau_14.webp",
-      "sourceExam": "PMG201c_FA25_RE_5711",
+      "explanation": "💡 [MẸO NHỚ CỤM 7: Mối Quan Hệ Thứ Tự PDM (Precedence Diagramming Method)]:\n• Từ khóa nhận diện: \"develop needs to BEGIN before review can BEGIN\"\n• Bí quyết giải: Bắt đầu cái này trước khi cái kia bắt đầu ➔ Start to Start (SS - Đáp án D).\n• Đáp án chuẩn: [D] Start to start (D)\n• Nguồn đề gốc: Trích từ đề SU25 FE 4759 (Câu 14)",
+      "imagePath": "PMG201c_SU25_FE_4759/Cau_14.webp",
+      "sourceExam": "PMG201c_SU25_FE_4759",
       "sourceIndex": 14
     },
     {

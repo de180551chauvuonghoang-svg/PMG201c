@@ -229,7 +229,7 @@
 - **Mẹo nhớ siêu tốc:** Bắt đầu cái này trước khi cái kia bắt đầu ➔ Start to Start (SS - Đáp án D).
 - **Vị trí tìm thấy:**
   * **Bộ đề ⭐ ĐỀ ĐẶC BIỆT** ➔ **Câu 25**
-  * **Đề gốc `FA25 RE 5711`** ➔ **Câu 14**
+  * **Đề gốc `SU25 FE 4759`** ➔ **Câu 14**
 
 ---
 

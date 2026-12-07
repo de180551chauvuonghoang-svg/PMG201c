@@ -230,7 +230,7 @@ const clustersDef = [
         ansDesc: "Finish to finish (D)"
       },
       {
-        exam: 'PMG201c_FA25_RE_5711',
+        exam: 'PMG201c_SU25_FE_4759',
         num: 14,
         trickKeyword: "develop needs to BEGIN before review can BEGIN",
         trickTip: "Bắt đầu cái này trước khi cái kia bắt đầu ➔ Start to Start (SS - Đáp án D).",
