@@ -17883,1795 +17883,1126 @@ const FE_QUESTIONS_TEXT = {
   ],
   "PMG201c_SPECIAL_TRICK_EXAM": [
     {
-      "number": 1,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Which project management process group generally takes the most project time and resources?",
-      "options": {
-        "A": "Initiating",
-        "B": "Planning",
-        "C": "Executing",
-        "D": "Monitoring and controlling",
-        "E": "Closing"
-      },
-      "answer": [
-        "C"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 1: 5 Quy Trình Dự Án (Process Groups)]:\n• Từ khóa nhận diện: \"Time and resources\"\n• Bí quyết giải: Giai đoạn tốn nhiều thời gian và tài nguyên nhất của dự án luôn là Executing (Thực thi).\n• Đáp án chuẩn: [C] Executing (C)\n• Nguồn đề gốc: Trích từ đề FESP24 1814 (Câu 13)",
-      "imagePath": "PMG201c_FESP24_1814/Cau_13.webp",
-      "sourceExam": "PMG201c_FESP24_1814",
-      "sourceIndex": 13
+        "number": 1,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which project management process group generally takes the most project time and resources?",
+        "options": {
+            "A": "Initiating",
+            "B": "Planning",
+            "C": "Executing",
+            "D": "Monitoring and controlling",
+            "E": "Closing"
+        },
+        "answer": [
+            "C"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 1: 5 Quy Trình Dự Án (Process Groups)]:\n• Từ khóa nhận diện: \"Time and resources\"\n• Bí quyết giải: Giai đoạn tốn nhiều thời gian và tài nguyên nhất của dự án luôn là Executing (Thực thi).\n• Đáp án chuẩn: [C] Executing (C)\n• Nguồn đề gốc: Trích từ đề FESP24 1814 (Câu 13)",
+        "imagePath": "PMG201c_FESP24_1814/Cau_13.webp",
+        "sourceExam": "PMG201c_FESP24_1814",
+        "sourceIndex": 13
     },
     {
-      "number": 2,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "The best time to assign a project manager to a project is during:",
-      "options": {
-        "A": "Initiating",
-        "B": "Planning",
-        "C": "Executing",
-        "D": "Integration",
-        "E": "Project selection"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 1: 5 Quy Trình Dự Án (Process Groups)]:\n• Từ khóa nhận diện: \"Best time to assign a project manager\"\n• Bí quyết giải: Thời điểm lý tưởng nhất để bổ nhiệm Project Manager là ngay trong giai đoạn Khởi tạo (Initiating).\n• Đáp án chuẩn: [A] Initiating (A)\n• Nguồn đề gốc: Trích từ đề RESP24 1862 (Câu 4)",
-      "imagePath": "PMG201c_RESP24_1862/Cau_04.webp",
-      "sourceExam": "PMG201c_RESP24_1862",
-      "sourceIndex": 4
+        "number": 2,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "The best time to assign a project manager to a project is during:",
+        "options": {
+            "A": "Initiating",
+            "B": "Planning",
+            "C": "Executing",
+            "D": "Integration",
+            "E": "Project selection"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 1: 5 Quy Trình Dự Án (Process Groups)]:\n• Từ khóa nhận diện: \"Best time to assign a project manager\"\n• Bí quyết giải: Thời điểm lý tưởng nhất để bổ nhiệm Project Manager là ngay trong giai đoạn Khởi tạo (Initiating).\n• Đáp án chuẩn: [A] Initiating (A)\n• Nguồn đề gốc: Trích từ đề RESP24 1862 (Câu 4)",
+        "imagePath": "PMG201c_RESP24_1862/Cau_04.webp",
+        "sourceExam": "PMG201c_RESP24_1862",
+        "sourceIndex": 4
     },
     {
-      "number": 3,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "During which part of the project management process is the Project Scope Statement created?",
-      "options": {
-        "A": "Initiating",
-        "B": "Planning",
-        "C": "Executing",
-        "D": "Monitoring and Controlling",
-        "E": "Closing"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 1: 5 Quy Trình Dự Án (Process Groups)]:\n• Từ khóa nhận diện: \"Project Scope Statement created\"\n• Bí quyết giải: Bản tuyên bố phạm vi dự án (Project Scope Statement) được lập trong giai đoạn Lập kế hoạch (Planning).\n• Đáp án chuẩn: [B] Planning (B)\n• Nguồn đề gốc: Trích từ đề SP26 FE 6358 (Câu 24)",
-      "imagePath": "PMG201c_SP26_FE_6358/Cau_24.webp",
-      "sourceExam": "PMG201c_SP26_FE_6358",
-      "sourceIndex": 24
+        "number": 3,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "During which part of the project management process is the Project Scope Statement created?",
+        "options": {
+            "A": "Initiating",
+            "B": "Planning",
+            "C": "Executing",
+            "D": "Monitoring and Controlling",
+            "E": "Closing"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 1: 5 Quy Trình Dự Án (Process Groups)]:\n• Từ khóa nhận diện: \"Project Scope Statement created\"\n• Bí quyết giải: Bản tuyên bố phạm vi dự án (Project Scope Statement) được lập trong giai đoạn Lập kế hoạch (Planning).\n• Đáp án chuẩn: [B] Planning (B)\n• Nguồn đề gốc: Trích từ đề SP26 FE 6358 (Câu 24)",
+        "imagePath": "PMG201c_SP26_FE_6358/Cau_24.webp",
+        "sourceExam": "PMG201c_SP26_FE_6358",
+        "sourceIndex": 24
     },
     {
-      "number": 4,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "A project manager has received some help from the team, and she needs help from them again so that she can create a detailed project budget. Which project management process group is she in?",
-      "options": {
-        "A": "Initiating",
-        "B": "Planning",
-        "C": "Executing",
-        "D": "Monitoring and controlling",
-        "E": "Closing"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 1: 5 Quy Trình Dự Án (Process Groups)]:\n• Từ khóa nhận diện: \"Create a detailed project budget\"\n• Bí quyết giải: Lập dự toán ngân sách chi tiết (Detailed Project Budget) thuộc giai đoạn Lập kế hoạch (Planning).\n• Đáp án chuẩn: [B] Planning (B)\n• Nguồn đề gốc: Trích từ đề SU25 RE 4834 (Câu 41)",
-      "imagePath": "PMG201c_SU25_RE_4834/Cau_41.webp",
-      "sourceExam": "PMG201c_SU25_RE_4834",
-      "sourceIndex": 41
+        "number": 4,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "A project manager has received some help from the team, and she needs help from them again so that she can create a detailed project budget. Which project management process group is she in?",
+        "options": {
+            "A": "Initiating",
+            "B": "Planning",
+            "C": "Executing",
+            "D": "Monitoring and controlling",
+            "E": "Closing"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 1: 5 Quy Trình Dự Án (Process Groups)]:\n• Từ khóa nhận diện: \"Create a detailed project budget\"\n• Bí quyết giải: Lập dự toán ngân sách chi tiết (Detailed Project Budget) thuộc giai đoạn Lập kế hoạch (Planning).\n• Đáp án chuẩn: [B] Planning (B)\n• Nguồn đề gốc: Trích từ đề SU25 RE 4834 (Câu 41)",
+        "imagePath": "PMG201c_SU25_RE_4834/Cau_41.webp",
+        "sourceExam": "PMG201c_SU25_RE_4834",
+        "sourceIndex": 41
     },
     {
-      "number": 5,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Which process group focuses on completing the requirements of the project?",
-      "options": {
-        "A": "Initiating",
-        "B": "Planning",
-        "C": "Executing",
-        "D": "Monitoring and controlling",
-        "E": "Closing"
-      },
-      "answer": [
-        "C"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 1: 5 Quy Trình Dự Án (Process Groups)]:\n• Từ khóa nhận diện: \"Completing the requirements of the project\"\n• Bí quyết giải: Tập trung hoàn thành các yêu cầu công việc thực tế của dự án là quy trình Thực thi (Executing).\n• Đáp án chuẩn: [C] Executing (C)\n• Nguồn đề gốc: Trích từ đề RESP24 1862 (Câu 42)",
-      "imagePath": "PMG201c_RESP24_1862/Cau_42.webp",
-      "sourceExam": "PMG201c_RESP24_1862",
-      "sourceIndex": 42
+        "number": 5,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which process group focuses on completing the requirements of the project?",
+        "options": {
+            "A": "Initiating",
+            "B": "Planning",
+            "C": "Executing",
+            "D": "Monitoring and controlling",
+            "E": "Closing"
+        },
+        "answer": [
+            "C"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 1: 5 Quy Trình Dự Án (Process Groups)]:\n• Từ khóa nhận diện: \"Completing the requirements of the project\"\n• Bí quyết giải: Tập trung hoàn thành các yêu cầu công việc thực tế của dự án là quy trình Thực thi (Executing).\n• Đáp án chuẩn: [C] Executing (C)\n• Nguồn đề gốc: Trích từ đề RESP24 1862 (Câu 42)",
+        "imagePath": "PMG201c_RESP24_1862/Cau_42.webp",
+        "sourceExam": "PMG201c_RESP24_1862",
+        "sourceIndex": 42
     },
     {
-      "number": 6,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "One way to classify your stakeholders is to use the Power/Interest Grid. If a stakeholder is low interest / low power, what should the Project Manager do?",
-      "options": {
-        "A": "Monitor",
-        "B": "Keep satisfied",
-        "C": "Manage closely",
-        "D": "Keep informed"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 2: Ma Trận Quyền Hạn & Mức Độ Quan Tâm (Power / Interest Grid)]:\n• Từ khóa nhận diện: \"low interest / low power\"\n• Bí quyết giải: Thấp cả hai ➔ Chỉ cần theo dõi tối thiểu (Monitor with minimum effort).\n• Đáp án chuẩn: [A] Monitor (A)\n• Nguồn đề gốc: Trích từ đề SP26 FE 6358 (Câu 46)",
-      "imagePath": "PMG201c_SP26_FE_6358/Cau_46.webp",
-      "sourceExam": "PMG201c_SP26_FE_6358",
-      "sourceIndex": 46
+        "number": 6,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "One way to classify your stakeholders is to use the Power/Interest Grid. If a stakeholder is low interest / low power, what should the Project Manager do?",
+        "options": {
+            "A": "Monitor",
+            "B": "Keep satisfied",
+            "C": "Manage closely",
+            "D": "Keep informed"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 2: Ma Trận Quyền Hạn & Mức Độ Quan Tâm (Power / Interest Grid)]:\n• Từ khóa nhận diện: \"low interest / low power\"\n• Bí quyết giải: Thấp cả hai ➔ Chỉ cần theo dõi tối thiểu (Monitor with minimum effort).\n• Đáp án chuẩn: [A] Monitor (A)\n• Nguồn đề gốc: Trích từ đề SP26 FE 6358 (Câu 46)",
+        "imagePath": "PMG201c_SP26_FE_6358/Cau_46.webp",
+        "sourceExam": "PMG201c_SP26_FE_6358",
+        "sourceIndex": 46
     },
     {
-      "number": 7,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "One way to classify your stakeholders is to use the Power/Interest Grid. If a stakeholder is low interest / high power, what should the Project Manager do?",
-      "options": {
-        "A": "Monitor",
-        "B": "Keep satisfied",
-        "C": "Manage closely",
-        "D": "Keep informed"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 2: Ma Trận Quyền Hạn & Mức Độ Quan Tâm (Power / Interest Grid)]:\n• Từ khóa nhận diện: \"low interest / high power (hoặc high power / low interest)\"\n• Bí quyết giải: Quyền lực cao nhưng ít quan tâm ➔ Làm họ hài lòng (Keep Satisfied) để không bị cản trở.\n• Đáp án chuẩn: [B] Keep Satisfied (B)\n• Nguồn đề gốc: Trích từ đề FA2024 FE 3127 (Câu 48)",
-      "imagePath": "PMG201c_FA2024_FE_3127/Cau_48.webp",
-      "sourceExam": "PMG201c_FA2024_FE_3127",
-      "sourceIndex": 48
+        "number": 7,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "One way to classify your stakeholders is to use the Power/Interest Grid. If a stakeholder is low interest / high power, what should the Project Manager do?",
+        "options": {
+            "A": "Monitor",
+            "B": "Keep satisfied",
+            "C": "Manage closely",
+            "D": "Keep informed"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 2: Ma Trận Quyền Hạn & Mức Độ Quan Tâm (Power / Interest Grid)]:\n• Từ khóa nhận diện: \"low interest / high power (hoặc high power / low interest)\"\n• Bí quyết giải: Quyền lực cao nhưng ít quan tâm ➔ Làm họ hài lòng (Keep Satisfied) để không bị cản trở.\n• Đáp án chuẩn: [B] Keep Satisfied (B)\n• Nguồn đề gốc: Trích từ đề FA2024 FE 3127 (Câu 48)",
+        "imagePath": "PMG201c_FA2024_FE_3127/Cau_48.webp",
+        "sourceExam": "PMG201c_FA2024_FE_3127",
+        "sourceIndex": 48
     },
     {
-      "number": 8,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "One way to classify your stakeholders is to use the Power/Interest Grid. If a stakeholder is high interest / low power, what should the Project Manager do?",
-      "options": {
-        "A": "Monitor",
-        "B": "Keep satisfied",
-        "C": "Manage closely",
-        "D": "Keep informed"
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 2: Ma Trận Quyền Hạn & Mức Độ Quan Tâm (Power / Interest Grid)]:\n• Từ khóa nhận diện: \"high interest / low power\"\n• Bí quyết giải: Quan tâm nhiều nhưng quyền lực thấp ➔ Luôn cập nhật thông tin cho họ (Keep Informed).\n• Đáp án chuẩn: [D] Keep Informed (D)\n• Nguồn đề gốc: Trích từ đề SU26 FE 7251 (Câu 44)",
-      "imagePath": "PMG201c_SU26_FE_7251/Cau_44.webp",
-      "sourceExam": "PMG201c_SU26_FE_7251",
-      "sourceIndex": 44
+        "number": 8,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "One way to classify your stakeholders is to use the Power/Interest Grid. If a stakeholder is high interest / low power, what should the Project Manager do?",
+        "options": {
+            "A": "Monitor",
+            "B": "Keep satisfied",
+            "C": "Manage closely",
+            "D": "Keep informed"
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 2: Ma Trận Quyền Hạn & Mức Độ Quan Tâm (Power / Interest Grid)]:\n• Từ khóa nhận diện: \"high interest / low power\"\n• Bí quyết giải: Quan tâm nhiều nhưng quyền lực thấp ➔ Luôn cập nhật thông tin cho họ (Keep Informed).\n• Đáp án chuẩn: [D] Keep Informed (D)\n• Nguồn đề gốc: Trích từ đề SU26 FE 7251 (Câu 44)",
+        "imagePath": "PMG201c_SU26_FE_7251/Cau_44.webp",
+        "sourceExam": "PMG201c_SU26_FE_7251",
+        "sourceIndex": 44
     },
     {
-      "number": 9,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "One way to classify your stakeholders is to use the Power/Interest Grid. If a stakeholder is high interest / high power, what should the Project Manager do?",
-      "options": {
-        "A": "Monitor",
-        "B": "Keep satisfied",
-        "C": "Manage closely",
-        "D": "Keep informed"
-      },
-      "answer": [
-        "C"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 2: Ma Trận Quyền Hạn & Mức Độ Quan Tâm (Power / Interest Grid)]:\n• Từ khóa nhận diện: \"high interest / high power\"\n• Bí quyết giải: Cả hai đều cao (nhân vật VIP/quyết định) ➔ Quản lý chặt chẽ, sát sao nhất (Manage Closely).\n• Đáp án chuẩn: [C] Manage Closely (C)\n• Nguồn đề gốc: Trích từ đề SP2025 FE 3814 (Câu 48)",
-      "imagePath": "PMG201c_SP2025_FE_3814/Cau_48.webp",
-      "sourceExam": "PMG201c_SP2025_FE_3814",
-      "sourceIndex": 48
+        "number": 9,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "One way to classify your stakeholders is to use the Power/Interest Grid. If a stakeholder is high interest / high power, what should the Project Manager do?",
+        "options": {
+            "A": "Monitor",
+            "B": "Keep satisfied",
+            "C": "Manage closely",
+            "D": "Keep informed"
+        },
+        "answer": [
+            "C"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 2: Ma Trận Quyền Hạn & Mức Độ Quan Tâm (Power / Interest Grid)]:\n• Từ khóa nhận diện: \"high interest / high power\"\n• Bí quyết giải: Cả hai đều cao (nhân vật VIP/quyết định) ➔ Quản lý chặt chẽ, sát sao nhất (Manage Closely).\n• Đáp án chuẩn: [C] Manage Closely (C)\n• Nguồn đề gốc: Trích từ đề SP2025 FE 3814 (Câu 48)",
+        "imagePath": "PMG201c_SP2025_FE_3814/Cau_48.webp",
+        "sourceExam": "PMG201c_SP2025_FE_3814",
+        "sourceIndex": 48
     },
     {
-      "number": 10,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "You just came from a meeting with one of your project stakeholders, he knew about your project and also its potential impacts, and he always supported for the work and its outcomes. How would you classify him?",
-      "options": {
-        "A": "Supportive",
-        "B": "Neutral",
-        "C": "Unaware",
-        "D": "Leading"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 3: Mức Độ Tham Gia Của Stakeholder (Stakeholder Engagement Levels)]:\n• Từ khóa nhận diện: \"willing to assist you in any way\"\n• Bí quyết giải: Sẵn sàng hỗ trợ bạn mọi cách khi cần ➔ Supportive (Ủng hộ).\n• Đáp án chuẩn: [A] Supportive (A)\n• Nguồn đề gốc: Trích từ đề FA2024 FE 3127 (Câu 49)",
-      "imagePath": "PMG201c_FA2024_FE_3127/Cau_49.webp",
-      "sourceExam": "PMG201c_FA2024_FE_3127",
-      "sourceIndex": 49
+        "number": 10,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "You just came from a meeting with one of your project stakeholders, he knew about your project and also its potential impacts, and he always supported for the work and its outcomes. How would you classify him?",
+        "options": {
+            "A": "Supportive",
+            "B": "Neutral",
+            "C": "Unaware",
+            "D": "Leading"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 3: Mức Độ Tham Gia Của Stakeholder (Stakeholder Engagement Levels)]:\n• Từ khóa nhận diện: \"willing to assist you in any way\"\n• Bí quyết giải: Sẵn sàng hỗ trợ bạn mọi cách khi cần ➔ Supportive (Ủng hộ).\n• Đáp án chuẩn: [A] Supportive (A)\n• Nguồn đề gốc: Trích từ đề FA2024 FE 3127 (Câu 49)",
+        "imagePath": "PMG201c_FA2024_FE_3127/Cau_49.webp",
+        "sourceExam": "PMG201c_FA2024_FE_3127",
+        "sourceIndex": 49
     },
     {
-      "number": 11,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "You just came from a meeting with one of your project stakeholders, he knew well about your project and also its potential impacts, and actively engaged in ensuring that the project is a success. How would you classify him?",
-      "options": {
-        "A": "Supportive",
-        "B": "Neutral",
-        "C": "Unaware",
-        "D": "Leading"
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 3: Mức Độ Tham Gia Của Stakeholder (Stakeholder Engagement Levels)]:\n• Từ khóa nhận diện: \"talking to people outside the team to explain the benefits\"\n• Bí quyết giải: Chủ động đi truyền bá, giải thích lợi ích dự án ra bên ngoài ➔ Leading (Dẫn dắt / Tiên phong).\n• Đáp án chuẩn: [D] Leading (D)\n• Nguồn đề gốc: Trích từ đề SP26 FE 6358 (Câu 14)",
-      "imagePath": "PMG201c_SP26_FE_6358/Cau_14.webp",
-      "sourceExam": "PMG201c_SP26_FE_6358",
-      "sourceIndex": 14
+        "number": 11,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "You just came from a meeting with one of your project stakeholders, he knew well about your project and also its potential impacts, and actively engaged in ensuring that the project is a success. How would you classify him?",
+        "options": {
+            "A": "Supportive",
+            "B": "Neutral",
+            "C": "Unaware",
+            "D": "Leading"
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 3: Mức Độ Tham Gia Của Stakeholder (Stakeholder Engagement Levels)]:\n• Từ khóa nhận diện: \"talking to people outside the team to explain the benefits\"\n• Bí quyết giải: Chủ động đi truyền bá, giải thích lợi ích dự án ra bên ngoài ➔ Leading (Dẫn dắt / Tiên phong).\n• Đáp án chuẩn: [D] Leading (D)\n• Nguồn đề gốc: Trích từ đề SP26 FE 6358 (Câu 14)",
+        "imagePath": "PMG201c_SP26_FE_6358/Cau_14.webp",
+        "sourceExam": "PMG201c_SP26_FE_6358",
+        "sourceIndex": 14
     },
     {
-      "number": 12,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "You just came from a meeting with one of your project stakeholders, he knew about your project and was not against it, but did not seem to be particularly interested in it either. How would you classify him?",
-      "options": {
-        "A": "Supportive",
-        "B": "Neutral",
-        "C": "Unaware",
-        "D": "Resistant"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 3: Mức Độ Tham Gia Của Stakeholder (Stakeholder Engagement Levels)]:\n• Từ khóa nhận diện: \"neither opposed to your project nor is supportive\"\n• Bí quyết giải: Không phản đối cũng không nhiệt tình ủng hộ ➔ Neutral (Trung lập).\n• Đáp án chuẩn: [B] Neutral (B)\n• Nguồn đề gốc: Trích từ đề FA2024 RE 3167 (Câu 50)",
-      "imagePath": "PMG201c_FA2024_RE_3167/Cau_50.webp",
-      "sourceExam": "PMG201c_FA2024_RE_3167",
-      "sourceIndex": 50
+        "number": 12,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "You just came from a meeting with one of your project stakeholders, he knew about your project and was not against it, but did not seem to be particularly interested in it either. How would you classify him?",
+        "options": {
+            "A": "Supportive",
+            "B": "Neutral",
+            "C": "Unaware",
+            "D": "Resistant"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 3: Mức Độ Tham Gia Của Stakeholder (Stakeholder Engagement Levels)]:\n• Từ khóa nhận diện: \"neither opposed to your project nor is supportive\"\n• Bí quyết giải: Không phản đối cũng không nhiệt tình ủng hộ ➔ Neutral (Trung lập).\n• Đáp án chuẩn: [B] Neutral (B)\n• Nguồn đề gốc: Trích từ đề FA2024 RE 3167 (Câu 50)",
+        "imagePath": "PMG201c_FA2024_RE_3167/Cau_50.webp",
+        "sourceExam": "PMG201c_FA2024_RE_3167",
+        "sourceIndex": 50
     },
     {
-      "number": 13,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "When you use the RACI or Responsible, Accountable, Consult, Inform version of the RAM, those responsible persons are:",
-      "options": {
-        "A": "Providing subject matter expertise",
-        "B": "Supervising the work",
-        "C": "Not completing the work",
-        "D": "Completing the work"
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 4: Ma Trận Phân Công Trách Nhiệm RACI (RAM)]:\n• Từ khóa nhận diện: \"those responsible persons are\"\n• Bí quyết giải: Responsible (R) = Người trực tiếp bắt tay thực hiện công việc (Completing the work - Đáp án D).\n• Đáp án chuẩn: [D] Completing the work (D)\n• Nguồn đề gốc: Trích từ đề SU26 FEHCM 7269 (Câu 37)",
-      "imagePath": "PMG201c_SU26_FEHCM_7269/Cau_37.webp",
-      "sourceExam": "PMG201c_SU26_FEHCM_7269",
-      "sourceIndex": 37
+        "number": 13,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "When you use the RACI or Responsible, Accountable, Consult, Inform version of the RAM, those responsible persons are:",
+        "options": {
+            "A": "Providing subject matter expertise",
+            "B": "Supervising the work",
+            "C": "Not completing the work",
+            "D": "Completing the work"
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 4: Ma Trận Phân Công Trách Nhiệm RACI (RAM)]:\n• Từ khóa nhận diện: \"those responsible persons are\"\n• Bí quyết giải: Responsible (R) = Người trực tiếp bắt tay thực hiện công việc (Completing the work - Đáp án D).\n• Đáp án chuẩn: [D] Completing the work (D)\n• Nguồn đề gốc: Trích từ đề SU26 FEHCM 7269 (Câu 37)",
+        "imagePath": "PMG201c_SU26_FEHCM_7269/Cau_37.webp",
+        "sourceExam": "PMG201c_SU26_FEHCM_7269",
+        "sourceIndex": 37
     },
     {
-      "number": 14,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "When you use the RACI or Responsible, Accountable, Consult, Inform version of the RAM, those accountable persons are:",
-      "options": {
-        "A": "Providing subject matter expertise",
-        "B": "Making the final decision",
-        "C": "Being kept updated about project progress.",
-        "D": "Completing the work"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 4: Ma Trận Phân Công Trách Nhiệm RACI (RAM)]:\n• Từ khóa nhận diện: \"those accountable persons are\"\n• Bí quyết giải: Accountable (A) = Người chịu trách nhiệm giải trình cuối cùng / ra quyết định chốt (Making the final decision - Đáp án B).\n• Đáp án chuẩn: [B] Making the final decision (B)\n• Nguồn đề gốc: Trích từ đề SU25 RE 4834 (Câu 6)",
-      "imagePath": "PMG201c_SU25_RE_4834/Cau_06.webp",
-      "sourceExam": "PMG201c_SU25_RE_4834",
-      "sourceIndex": 6
+        "number": 14,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "When you use the RACI or Responsible, Accountable, Consult, Inform version of the RAM, those accountable persons are:",
+        "options": {
+            "A": "Providing subject matter expertise",
+            "B": "Making the final decision",
+            "C": "Being kept updated about project progress.",
+            "D": "Completing the work"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 4: Ma Trận Phân Công Trách Nhiệm RACI (RAM)]:\n• Từ khóa nhận diện: \"those accountable persons are\"\n• Bí quyết giải: Accountable (A) = Người chịu trách nhiệm giải trình cuối cùng / ra quyết định chốt (Making the final decision - Đáp án B).\n• Đáp án chuẩn: [B] Making the final decision (B)\n• Nguồn đề gốc: Trích từ đề SU25 RE 4834 (Câu 6)",
+        "imagePath": "PMG201c_SU25_RE_4834/Cau_06.webp",
+        "sourceExam": "PMG201c_SU25_RE_4834",
+        "sourceIndex": 6
     },
     {
-      "number": 15,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "When you use the RACI or Responsible, Accountable, Consult, Inform version of the RAM, those consulted persons are:",
-      "options": {
-        "A": "Providing subject matter expertise",
-        "B": "Making the final decision",
-        "C": "Being kept updated about project progress",
-        "D": "Completing the work"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 4: Ma Trận Phân Công Trách Nhiệm RACI (RAM)]:\n• Từ khóa nhận diện: \"those consulted persons are\"\n• Bí quyết giải: Consulted (C) = Chuyên gia cố vấn, tham vấn ý kiến chuyên môn (Providing subject matter expertise - Đáp án A).\n• Đáp án chuẩn: [A] Providing subject matter expertise (A)\n• Nguồn đề gốc: Trích từ đề SP26 FE 6358 (Câu 2)",
-      "imagePath": "PMG201c_SP26_FE_6358/Cau_02.webp",
-      "sourceExam": "PMG201c_SP26_FE_6358",
-      "sourceIndex": 2
+        "number": 15,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "When you use the RACI or Responsible, Accountable, Consult, Inform version of the RAM, those consulted persons are:",
+        "options": {
+            "A": "Providing subject matter expertise",
+            "B": "Making the final decision",
+            "C": "Being kept updated about project progress",
+            "D": "Completing the work"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 4: Ma Trận Phân Công Trách Nhiệm RACI (RAM)]:\n• Từ khóa nhận diện: \"those consulted persons are\"\n• Bí quyết giải: Consulted (C) = Chuyên gia cố vấn, tham vấn ý kiến chuyên môn (Providing subject matter expertise - Đáp án A).\n• Đáp án chuẩn: [A] Providing subject matter expertise (A)\n• Nguồn đề gốc: Trích từ đề SP26 FE 6358 (Câu 2)",
+        "imagePath": "PMG201c_SP26_FE_6358/Cau_02.webp",
+        "sourceExam": "PMG201c_SP26_FE_6358",
+        "sourceIndex": 2
     },
     {
-      "number": 16,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "When you use the RACI or Responsible, Accountable, Consult, Inform version of the RAM, those informed persons are:",
-      "options": {
-        "A": "Providing subject matter expertise",
-        "B": "Making the final decision",
-        "C": "Being kept updated about project progress.",
-        "D": "Completing the work"
-      },
-      "answer": [
-        "C"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 4: Ma Trận Phân Công Trách Nhiệm RACI (RAM)]:\n• Từ khóa nhận diện: \"those informed persons are\"\n• Bí quyết giải: Informed (I) = Người được cập nhật tiến độ dự án (Being kept updated about project progress - Đáp án C).\n• Đáp án chuẩn: [C] Being kept updated about project progress (C)\n• Nguồn đề gốc: Trích từ đề FA2024 FE 3127 (Câu 37)",
-      "imagePath": "PMG201c_FA2024_FE_3127/Cau_37.webp",
-      "sourceExam": "PMG201c_FA2024_FE_3127",
-      "sourceIndex": 37
+        "number": 16,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "When you use the RACI or Responsible, Accountable, Consult, Inform version of the RAM, those informed persons are:",
+        "options": {
+            "A": "Providing subject matter expertise",
+            "B": "Making the final decision",
+            "C": "Being kept updated about project progress.",
+            "D": "Completing the work"
+        },
+        "answer": [
+            "C"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 4: Ma Trận Phân Công Trách Nhiệm RACI (RAM)]:\n• Từ khóa nhận diện: \"those informed persons are\"\n• Bí quyết giải: Informed (I) = Người được cập nhật tiến độ dự án (Being kept updated about project progress - Đáp án C).\n• Đáp án chuẩn: [C] Being kept updated about project progress (C)\n• Nguồn đề gốc: Trích từ đề FA2024 FE 3127 (Câu 37)",
+        "imagePath": "PMG201c_FA2024_FE_3127/Cau_37.webp",
+        "sourceExam": "PMG201c_FA2024_FE_3127",
+        "sourceIndex": 37
     },
     {
-      "number": 17,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "When you schedule work in a specific order because it cannot be completed any other way, what is the type of dependency used?",
-      "options": {
-        "A": "Discretionary",
-        "B": "Internal",
-        "C": "Mandatory",
-        "D": "External"
-      },
-      "answer": [
-        "C"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 5: Phân Loại Quan Hệ Phụ Thuộc (Dependency Types)]:\n• Từ khóa nhận diện: \"cannot be completed any other way\"\n• Bí quyết giải: Bản chất vật lý hoặc quy định bắt buộc, không thể làm cách nào khác ➔ Mandatory (Bắt buộc / Hard logic).\n• Đáp án chuẩn: [C] Mandatory (C)\n• Nguồn đề gốc: Trích từ đề FA2024 RE 3167 (Câu 4)",
-      "imagePath": "PMG201c_FA2024_RE_3167/Cau_04.webp",
-      "sourceExam": "PMG201c_FA2024_RE_3167",
-      "sourceIndex": 4
+        "number": 17,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "When you schedule work in a specific order because it cannot be completed any other way, what is the type of dependency used?",
+        "options": {
+            "A": "Discretionary",
+            "B": "Internal",
+            "C": "Mandatory",
+            "D": "External"
+        },
+        "answer": [
+            "C"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 5: Phân Loại Quan Hệ Phụ Thuộc (Dependency Types)]:\n• Từ khóa nhận diện: \"cannot be completed any other way\"\n• Bí quyết giải: Bản chất vật lý hoặc quy định bắt buộc, không thể làm cách nào khác ➔ Mandatory (Bắt buộc / Hard logic).\n• Đáp án chuẩn: [C] Mandatory (C)\n• Nguồn đề gốc: Trích từ đề FA2024 RE 3167 (Câu 4)",
+        "imagePath": "PMG201c_FA2024_RE_3167/Cau_04.webp",
+        "sourceExam": "PMG201c_FA2024_RE_3167",
+        "sourceIndex": 4
     },
     {
-      "number": 18,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Your sponsor informs you that you must receive local government approval of your proposed building design before you can begin construction of your building. This dependency is:",
-      "options": {
-        "A": "Discretionary",
-        "B": "Internal",
-        "C": "Mandatory",
-        "D": "External"
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 5: Phân Loại Quan Hệ Phụ Thuộc (Dependency Types)]:\n• Từ khóa nhận diện: \"local government approval of proposed building design\"\n• Bí quyết giải: Phụ thuộc vào cơ quan chính quyền bên ngoài quyền hạn của đội dự án ➔ External (Bên ngoài).\n• Đáp án chuẩn: [D] External (D)\n• Nguồn đề gốc: Trích từ đề SU26 FEHCM 7269 (Câu 17)",
-      "imagePath": "PMG201c_SU26_FEHCM_7269/Cau_17.webp",
-      "sourceExam": "PMG201c_SU26_FEHCM_7269",
-      "sourceIndex": 17
+        "number": 18,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Your sponsor informs you that you must receive local government approval of your proposed building design before you can begin construction of your building. This dependency is:",
+        "options": {
+            "A": "Discretionary",
+            "B": "Internal",
+            "C": "Mandatory",
+            "D": "External"
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 5: Phân Loại Quan Hệ Phụ Thuộc (Dependency Types)]:\n• Từ khóa nhận diện: \"local government approval of proposed building design\"\n• Bí quyết giải: Phụ thuộc vào cơ quan chính quyền bên ngoài quyền hạn của đội dự án ➔ External (Bên ngoài).\n• Đáp án chuẩn: [D] External (D)\n• Nguồn đề gốc: Trích từ đề SU26 FEHCM 7269 (Câu 17)",
+        "imagePath": "PMG201c_SU26_FEHCM_7269/Cau_17.webp",
+        "sourceExam": "PMG201c_SU26_FEHCM_7269",
+        "sourceIndex": 17
     },
     {
-      "number": 19,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Your team member informs you that the test system must be refreshed with your test data before testing can begin. This dependency is:",
-      "options": {
-        "A": "Discretionary",
-        "B": "Internal",
-        "C": "Mandatory",
-        "D": "External"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 5: Phân Loại Quan Hệ Phụ Thuộc (Dependency Types)]:\n• Từ khóa nhận diện: \"test system must be refreshed with your test data\"\n• Bí quyết giải: Đội dự án tự chuẩn bị dữ liệu kiểm thử trước khi chạy test ➔ Phụ thuộc nội bộ do chính dự án kiểm soát ➔ Internal (Nội bộ - Đáp án B).\n• Đáp án chuẩn: [B] Internal (B)\n• Nguồn đề gốc: Trích từ đề FA2024 FE 3127 (Câu 17)",
-      "imagePath": "PMG201c_FA2024_FE_3127/Cau_17.webp",
-      "sourceExam": "PMG201c_FA2024_FE_3127",
-      "sourceIndex": 17
+        "number": 19,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Your team member informs you that the test system must be refreshed with your test data before testing can begin. This dependency is:",
+        "options": {
+            "A": "Discretionary",
+            "B": "Internal",
+            "C": "Mandatory",
+            "D": "External"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 5: Phân Loại Quan Hệ Phụ Thuộc (Dependency Types)]:\n• Từ khóa nhận diện: \"test system must be refreshed with your test data\"\n• Bí quyết giải: Đội dự án tự chuẩn bị dữ liệu kiểm thử trước khi chạy test ➔ Phụ thuộc nội bộ do chính dự án kiểm soát ➔ Internal (Nội bộ - Đáp án B).\n• Đáp án chuẩn: [B] Internal (B)\n• Nguồn đề gốc: Trích từ đề FA2024 FE 3127 (Câu 17)",
+        "imagePath": "PMG201c_FA2024_FE_3127/Cau_17.webp",
+        "sourceExam": "PMG201c_FA2024_FE_3127",
+        "sourceIndex": 17
     },
     {
-      "number": 20,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "You and another project manager disagree over whether a team member should work on your team or on her team. You decide that the team member can work for the other project manager in the afternoon and the other project manager says it is OK for the team member to work for you in the morning. The truth is you both wanted this person fulltime. The conflict resolution approach you have both used is:",
-      "options": {
-        "A": "Compromising",
-        "B": "Smoothing",
-        "C": "Confronting",
-        "D": "Forcing"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 6: Phương Pháp Giải Quyết Xung Đột (Conflict Resolution)]:\n• Từ khóa nhận diện: \"work in the morning and afternoon (cưa đôi mỗi bên nửa ngày)\"\n• Bí quyết giải: Mỗi bên chịu thiệt nhượng bộ một nửa để chia sẻ nguồn lực ➔ Compromising (Thỏa hiệp - Đáp án A).\n• Đáp án chuẩn: [A] Compromising (A)\n• Nguồn đề gốc: Trích từ đề SU25 RE 4834 (Câu 20)",
-      "imagePath": "PMG201c_SU25_RE_4834/Cau_20.webp",
-      "sourceExam": "PMG201c_SU25_RE_4834",
-      "sourceIndex": 20
+        "number": 20,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "You and another project manager disagree over whether a team member should work on your team or on her team. You decide that the team member can work for the other project manager in the afternoon and the other project manager says it is OK for the team member to work for you in the morning. The truth is you both wanted this person fulltime. The conflict resolution approach you have both used is:",
+        "options": {
+            "A": "Compromising",
+            "B": "Smoothing",
+            "C": "Confronting",
+            "D": "Forcing"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 6: Phương Pháp Giải Quyết Xung Đột (Conflict Resolution)]:\n• Từ khóa nhận diện: \"work in the morning and afternoon (cưa đôi mỗi bên nửa ngày)\"\n• Bí quyết giải: Mỗi bên chịu thiệt nhượng bộ một nửa để chia sẻ nguồn lực ➔ Compromising (Thỏa hiệp - Đáp án A).\n• Đáp án chuẩn: [A] Compromising (A)\n• Nguồn đề gốc: Trích từ đề SU25 RE 4834 (Câu 20)",
+        "imagePath": "PMG201c_SU25_RE_4834/Cau_20.webp",
+        "sourceExam": "PMG201c_SU25_RE_4834",
+        "sourceIndex": 20
     },
     {
-      "number": 21,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "You and another project manager disagree over whether a team member should work on your team or on her team. You decide that the team member can work for the other project manager and suppose that the other project manager will support you in the future. The truth is you wanted this person working on your project. The conflict resolution approach you have used is:",
-      "options": {
-        "A": "Compromising",
-        "B": "Smoothing",
-        "C": "Confronting",
-        "D": "Forcing"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 6: Phương Pháp Giải Quyết Xung Đột (Conflict Resolution)]:\n• Từ khóa nhận diện: \"suppose that the other project manager will support you in the future\"\n• Bí quyết giải: Nhường hẳn nhân sự cho đối phương để giữ hòa khí và hy vọng tương lai được hỗ trợ lại ➔ Smoothing / Accommodating (Xoa dịu / Nhượng bộ - Đáp án B).\n• Đáp án chuẩn: [B] Smoothing (B)\n• Nguồn đề gốc: Trích từ đề FA2024 FE 3127 (Câu 36)",
-      "imagePath": "PMG201c_FA2024_FE_3127/Cau_36.webp",
-      "sourceExam": "PMG201c_FA2024_FE_3127",
-      "sourceIndex": 36
+        "number": 21,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "You and another project manager disagree over whether a team member should work on your team or on her team. You decide that the team member can work for the other project manager and suppose that the other project manager will support you in the future. The truth is you wanted this person working on your project. The conflict resolution approach you have used is:",
+        "options": {
+            "A": "Compromising",
+            "B": "Smoothing",
+            "C": "Confronting",
+            "D": "Forcing"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 6: Phương Pháp Giải Quyết Xung Đột (Conflict Resolution)]:\n• Từ khóa nhận diện: \"suppose that the other project manager will support you in the future\"\n• Bí quyết giải: Nhường hẳn nhân sự cho đối phương để giữ hòa khí và hy vọng tương lai được hỗ trợ lại ➔ Smoothing / Accommodating (Xoa dịu / Nhượng bộ - Đáp án B).\n• Đáp án chuẩn: [B] Smoothing (B)\n• Nguồn đề gốc: Trích từ đề FA2024 FE 3127 (Câu 36)",
+        "imagePath": "PMG201c_FA2024_FE_3127/Cau_36.webp",
+        "sourceExam": "PMG201c_FA2024_FE_3127",
+        "sourceIndex": 36
     },
     {
-      "number": 22,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "If \"review online modules\" needs to begin before \"develop online modules” can finish, that is called a:",
-      "options": {
-        "A": "Finish to start relationship.",
-        "B": "Start to finish relationship.",
-        "C": "Finish to finish relationship.",
-        "D": "Start to start relationship."
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 7: Mối Quan Hệ Thứ Tự PDM (Precedence Diagramming Method)]:\n• Từ khóa nhận diện: \"review needs to BEGIN before develop can FINISH\"\n• Bí quyết giải: Bắt đầu cái này trước khi cái kia kết thúc ➔ Start to Finish (SF - Đáp án B).\n• Đáp án chuẩn: [B] Start to finish (B)\n• Nguồn đề gốc: Trích từ đề SU26 FEHCM 7269 (Câu 18)",
-      "imagePath": "PMG201c_SU26_FEHCM_7269/Cau_18.webp",
-      "sourceExam": "PMG201c_SU26_FEHCM_7269",
-      "sourceIndex": 18
+        "number": 22,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "If \"review online modules\" needs to begin before \"develop online modules” can finish, that is called a:",
+        "options": {
+            "A": "Finish to start relationship.",
+            "B": "Start to finish relationship.",
+            "C": "Finish to finish relationship.",
+            "D": "Start to start relationship."
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 7: Mối Quan Hệ Thứ Tự PDM (Precedence Diagramming Method)]:\n• Từ khóa nhận diện: \"review needs to BEGIN before develop can FINISH\"\n• Bí quyết giải: Bắt đầu cái này trước khi cái kia kết thúc ➔ Start to Finish (SF - Đáp án B).\n• Đáp án chuẩn: [B] Start to finish (B)\n• Nguồn đề gốc: Trích từ đề SU26 FEHCM 7269 (Câu 18)",
+        "imagePath": "PMG201c_SU26_FEHCM_7269/Cau_18.webp",
+        "sourceExam": "PMG201c_SU26_FEHCM_7269",
+        "sourceIndex": 18
     },
     {
-      "number": 23,
-      "type": "single",
-      "instruction": "(Câu đã loại bỏ)",
-      "question": "Câu 23 đã được loại bỏ khỏi bài thi (Không hiển thị ảnh, không có đáp án và không tính điểm). Vui lòng nhấn [Câu tiếp (➔)] để làm tiếp Câu 24.",
-      "options": {},
-      "answer": [],
-      "explanation": "Câu hỏi này đã được bỏ qua theo yêu cầu để giữ nguyên vẹn thứ tự các câu hỏi trong đề thi.",
-      "imagePath": "",
-      "sourceExam": "",
-      "sourceIndex": 23,
-      "disabled": true
+        "number": 23,
+        "type": "single",
+        "instruction": "(Câu đã loại bỏ)",
+        "question": "Câu 23 đã được loại bỏ khỏi bài thi (Không hiển thị ảnh, không có đáp án và không tính điểm). Vui lòng nhấn [Câu tiếp (➔)] để làm tiếp Câu 24.",
+        "options": {},
+        "answer": [],
+        "explanation": "Câu hỏi này đã được bỏ qua theo yêu cầu để giữ nguyên vẹn thứ tự các câu hỏi trong đề thi.",
+        "imagePath": "",
+        "sourceExam": "",
+        "sourceIndex": 23,
+        "disabled": true
     },
     {
-      "number": 24,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "if 'develop online modules' needs to finish before 'review online modules' can finish, that is called a",
-      "options": {
-        "A": "Finish to start relationship.",
-        "B": "Start to start relationship.",
-        "C": "Start to finish relationship.",
-        "D": "Finish to finish relationship."
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 7: Mối Quan Hệ Thứ Tự PDM (Precedence Diagramming Method)]:\n• Từ khóa nhận diện: \"develop needs to FINISH before review can FINISH\"\n• Bí quyết giải: Kết thúc cái này trước khi cái kia kết thúc ➔ Finish to Finish (FF - Đáp án D).\n• Đáp án chuẩn: [D] Finish to finish (D)\n• Nguồn đề gốc: Trích từ đề FE SU2023 646 (Câu 5)",
-      "imagePath": "PMG201c_FE_SU2023_646/Cau_05.webp",
-      "sourceExam": "PMG201c_FE_SU2023_646",
-      "sourceIndex": 5
+        "number": 24,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "if 'develop online modules' needs to finish before 'review online modules' can finish, that is called a",
+        "options": {
+            "A": "Finish to start relationship.",
+            "B": "Start to start relationship.",
+            "C": "Start to finish relationship.",
+            "D": "Finish to finish relationship."
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 7: Mối Quan Hệ Thứ Tự PDM (Precedence Diagramming Method)]:\n• Từ khóa nhận diện: \"develop needs to FINISH before review can FINISH\"\n• Bí quyết giải: Kết thúc cái này trước khi cái kia kết thúc ➔ Finish to Finish (FF - Đáp án D).\n• Đáp án chuẩn: [D] Finish to finish (D)\n• Nguồn đề gốc: Trích từ đề FE SU2023 646 (Câu 5)",
+        "imagePath": "PMG201c_FE_SU2023_646/Cau_05.webp",
+        "sourceExam": "PMG201c_FE_SU2023_646",
+        "sourceIndex": 5
     },
     {
-      "number": 25,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "If \"develop online modules\" needs to begin before \"review online modules\" can begin, that is called a",
-      "options": {
-        "A": "Finish to start relationship.",
-        "B": "Start to finish relationship.",
-        "C": "Finish to finish relationship.",
-        "D": "Start to start relationship."
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 7: Mối Quan Hệ Thứ Tự PDM (Precedence Diagramming Method)]:\n• Từ khóa nhận diện: \"develop needs to BEGIN before review can BEGIN\"\n• Bí quyết giải: Bắt đầu cái này trước khi cái kia bắt đầu ➔ Start to Start (SS - Đáp án D).\n• Đáp án chuẩn: [D] Start to start (D)\n• Nguồn đề gốc: Trích từ đề SU25 FE 4759 (Câu 14)",
-      "imagePath": "PMG201c_SU25_FE_4759/Cau_14.webp",
-      "sourceExam": "PMG201c_SU25_FE_4759",
-      "sourceIndex": 14
+        "number": 25,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "If \"develop online modules\" needs to begin before \"review online modules\" can begin, that is called a",
+        "options": {
+            "A": "Finish to start relationship.",
+            "B": "Start to finish relationship.",
+            "C": "Finish to finish relationship.",
+            "D": "Start to start relationship."
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 7: Mối Quan Hệ Thứ Tự PDM (Precedence Diagramming Method)]:\n• Từ khóa nhận diện: \"develop needs to BEGIN before review can BEGIN\"\n• Bí quyết giải: Bắt đầu cái này trước khi cái kia bắt đầu ➔ Start to Start (SS - Đáp án D).\n• Đáp án chuẩn: [D] Start to start (D)\n• Nguồn đề gốc: Trích từ đề SU25 FE 4759 (Câu 14)",
+        "imagePath": "PMG201c_SU25_FE_4759/Cau_14.webp",
+        "sourceExam": "PMG201c_SU25_FE_4759",
+        "sourceIndex": 14
     },
     {
-      "number": 26,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "If the response you choose is to accept a risk this means that:",
-      "options": {
-        "A": "You actively do not consider the risk but establish contingency plan.",
-        "B": "You change your plans so that you eliminate the risk.",
-        "C": "You change your plan so that another party will be responsible for the risk.",
-        "D": "You create your plan to reduce the probability and/or the impact of the risk."
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 8: Chiến Lược Ứng Phó Rủi Ro Tiêu Cực (Negative Risks / Threats)]:\n• Từ khóa nhận diện: \"accept a risk\"\n• Bí quyết giải: Chấp nhận rủi ro = Không chủ động thay đổi kế hoạch nhưng lập kế hoạch dự phòng (actively do not consider but establish contingency plan).\n• Đáp án chuẩn: [A] Accept (A)\n• Nguồn đề gốc: Trích từ đề FA2024 FE 3127 (Câu 45)",
-      "imagePath": "PMG201c_FA2024_FE_3127/Cau_45.webp",
-      "sourceExam": "PMG201c_FA2024_FE_3127",
-      "sourceIndex": 45
+        "number": 26,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "If the response you choose is to accept a risk this means that:",
+        "options": {
+            "A": "You actively do not consider the risk but establish contingency plan.",
+            "B": "You change your plans so that you eliminate the risk.",
+            "C": "You change your plan so that another party will be responsible for the risk.",
+            "D": "You create your plan to reduce the probability and/or the impact of the risk."
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 8: Chiến Lược Ứng Phó Rủi Ro Tiêu Cực (Negative Risks / Threats)]:\n• Từ khóa nhận diện: \"accept a risk\"\n• Bí quyết giải: Chấp nhận rủi ro = Không chủ động thay đổi kế hoạch nhưng lập kế hoạch dự phòng (actively do not consider but establish contingency plan).\n• Đáp án chuẩn: [A] Accept (A)\n• Nguồn đề gốc: Trích từ đề FA2024 FE 3127 (Câu 45)",
+        "imagePath": "PMG201c_FA2024_FE_3127/Cau_45.webp",
+        "sourceExam": "PMG201c_FA2024_FE_3127",
+        "sourceIndex": 45
     },
     {
-      "number": 27,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "If the response you choose is to transfer a risk this means that:",
-      "options": {
-        "A": "You actively do not consider the risk but establish contingency plan",
-        "B": "You change your plans so that you eliminate the risk.",
-        "C": "You change your plan so that another party will be responsible for the risk.",
-        "D": "You create your plan to reduce the probability and/or the impact of the risk"
-      },
-      "answer": [
-        "C"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 8: Chiến Lược Ứng Phó Rủi Ro Tiêu Cực (Negative Risks / Threats)]:\n• Từ khóa nhận diện: \"transfer a risk\"\n• Bí quyết giải: Chuyển giao rủi ro = Thay đổi kế hoạch để bên thứ ba chịu trách nhiệm về rủi ro (another party will be responsible for the risk - ví dụ mua bảo hiểm, thuê ngoài).\n• Đáp án chuẩn: [C] Transfer (C)\n• Nguồn đề gốc: Trích từ đề SP26 FE 6358 (Câu 26)",
-      "imagePath": "PMG201c_SP26_FE_6358/Cau_26.webp",
-      "sourceExam": "PMG201c_SP26_FE_6358",
-      "sourceIndex": 26
+        "number": 27,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "If the response you choose is to transfer a risk this means that:",
+        "options": {
+            "A": "You actively do not consider the risk but establish contingency plan",
+            "B": "You change your plans so that you eliminate the risk.",
+            "C": "You change your plan so that another party will be responsible for the risk.",
+            "D": "You create your plan to reduce the probability and/or the impact of the risk"
+        },
+        "answer": [
+            "C"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 8: Chiến Lược Ứng Phó Rủi Ro Tiêu Cực (Negative Risks / Threats)]:\n• Từ khóa nhận diện: \"transfer a risk\"\n• Bí quyết giải: Chuyển giao rủi ro = Thay đổi kế hoạch để bên thứ ba chịu trách nhiệm về rủi ro (another party will be responsible for the risk - ví dụ mua bảo hiểm, thuê ngoài).\n• Đáp án chuẩn: [C] Transfer (C)\n• Nguồn đề gốc: Trích từ đề SP26 FE 6358 (Câu 26)",
+        "imagePath": "PMG201c_SP26_FE_6358/Cau_26.webp",
+        "sourceExam": "PMG201c_SP26_FE_6358",
+        "sourceIndex": 26
     },
     {
-      "number": 28,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "If the response you choose is to mitigate a risk this means that",
-      "options": {
-        "A": "You actively do not consider the risk but establish contingency plan.",
-        "B": "You change your plans so that you eliminate the risk.",
-        "C": "You change your plan so that another party will be responsible for the risk.",
-        "D": "You create your plan to reduce the probability and/or the impact of the risk."
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 8: Chiến Lược Ứng Phó Rủi Ro Tiêu Cực (Negative Risks / Threats)]:\n• Từ khóa nhận diện: \"mitigate a risk\"\n• Bí quyết giải: Giảm thiểu rủi ro = Giảm xác suất và/hoặc tác động (reduce probability and/or impact).\n• Đáp án chuẩn: [D] Mitigate (D)\n• Nguồn đề gốc: Trích từ đề SU25 FE 4759 (Câu 41)",
-      "imagePath": "PMG201c_SU25_FE_4759/Cau_41.webp",
-      "sourceExam": "PMG201c_SU25_FE_4759",
-      "sourceIndex": 41
+        "number": 28,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "If the response you choose is to mitigate a risk this means that",
+        "options": {
+            "A": "You actively do not consider the risk but establish contingency plan.",
+            "B": "You change your plans so that you eliminate the risk.",
+            "C": "You change your plan so that another party will be responsible for the risk.",
+            "D": "You create your plan to reduce the probability and/or the impact of the risk."
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 8: Chiến Lược Ứng Phó Rủi Ro Tiêu Cực (Negative Risks / Threats)]:\n• Từ khóa nhận diện: \"mitigate a risk\"\n• Bí quyết giải: Giảm thiểu rủi ro = Giảm xác suất và/hoặc tác động (reduce probability and/or impact).\n• Đáp án chuẩn: [D] Mitigate (D)\n• Nguồn đề gốc: Trích từ đề SU25 FE 4759 (Câu 41)",
+        "imagePath": "PMG201c_SU25_FE_4759/Cau_41.webp",
+        "sourceExam": "PMG201c_SU25_FE_4759",
+        "sourceIndex": 41
     },
     {
-      "number": 29,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "If the response you choose is to exploit a risk this means that:",
-      "options": {
-        "A": "You actively do not consider the risk but establish contingency plan.",
-        "B": "You add steps to your plans to make certain the opportunity is captured.",
-        "C": "You change your plan so that another party will be responsible for a partial amount of ownership of the opportunity.",
-        "D": "You create your plan to increase the probability and/or the impact of the opportunity."
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 9: Chiến Lược Ứng Phó Cơ Hội Tích Cực (Positive Risks / Opportunities)]:\n• Từ khóa nhận diện: \"exploit a risk / opportunity\"\n• Bí quyết giải: Khai thác cơ hội (Exploit) = Bổ sung các bước để chắc chắn 100% cơ hội xảy ra (make certain the opportunity is captured).\n• Đáp án chuẩn: [B] Exploit (B)\n• Nguồn đề gốc: Trích từ đề FA2024 RE 3167 (Câu 40)",
-      "imagePath": "PMG201c_FA2024_RE_3167/Cau_40.webp",
-      "sourceExam": "PMG201c_FA2024_RE_3167",
-      "sourceIndex": 40
+        "number": 29,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "If the response you choose is to exploit a risk this means that:",
+        "options": {
+            "A": "You actively do not consider the risk but establish contingency plan.",
+            "B": "You add steps to your plans to make certain the opportunity is captured.",
+            "C": "You change your plan so that another party will be responsible for a partial amount of ownership of the opportunity.",
+            "D": "You create your plan to increase the probability and/or the impact of the opportunity."
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 9: Chiến Lược Ứng Phó Cơ Hội Tích Cực (Positive Risks / Opportunities)]:\n• Từ khóa nhận diện: \"exploit a risk / opportunity\"\n• Bí quyết giải: Khai thác cơ hội (Exploit) = Bổ sung các bước để chắc chắn 100% cơ hội xảy ra (make certain the opportunity is captured).\n• Đáp án chuẩn: [B] Exploit (B)\n• Nguồn đề gốc: Trích từ đề FA2024 RE 3167 (Câu 40)",
+        "imagePath": "PMG201c_FA2024_RE_3167/Cau_40.webp",
+        "sourceExam": "PMG201c_FA2024_RE_3167",
+        "sourceIndex": 40
     },
     {
-      "number": 30,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "If the response you choose is to enhance a risk this means that:",
-      "options": {
-        "A": "You actively do not consider the risk but establish contingency plan.",
-        "B": "You add steps to your plans to make certain the opportunity is captured.",
-        "C": "You change your plan so that another party will be responsible for a partial amount of ownership of the opportunity.",
-        "D": "You create your plan to increase the probability and/or the impact of the opportunity."
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 9: Chiến Lược Ứng Phó Cơ Hội Tích Cực (Positive Risks / Opportunities)]:\n• Từ khóa nhận diện: \"enhance a risk / opportunity\"\n• Bí quyết giải: Nâng cao cơ hội (Enhance) = Làm tăng xác suất và/hoặc tác động tích cực (increase the probability and/or impact).\n• Đáp án chuẩn: [D] Enhance (D)\n• Nguồn đề gốc: Trích từ đề SU26 FEHCM 7269 (Câu 45)",
-      "imagePath": "PMG201c_SU26_FEHCM_7269/Cau_45.webp",
-      "sourceExam": "PMG201c_SU26_FEHCM_7269",
-      "sourceIndex": 45
+        "number": 30,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "If the response you choose is to enhance a risk this means that:",
+        "options": {
+            "A": "You actively do not consider the risk but establish contingency plan.",
+            "B": "You add steps to your plans to make certain the opportunity is captured.",
+            "C": "You change your plan so that another party will be responsible for a partial amount of ownership of the opportunity.",
+            "D": "You create your plan to increase the probability and/or the impact of the opportunity."
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 9: Chiến Lược Ứng Phó Cơ Hội Tích Cực (Positive Risks / Opportunities)]:\n• Từ khóa nhận diện: \"enhance a risk / opportunity\"\n• Bí quyết giải: Nâng cao cơ hội (Enhance) = Làm tăng xác suất và/hoặc tác động tích cực (increase the probability and/or impact).\n• Đáp án chuẩn: [D] Enhance (D)\n• Nguồn đề gốc: Trích từ đề SU26 FEHCM 7269 (Câu 45)",
+        "imagePath": "PMG201c_SU26_FEHCM_7269/Cau_45.webp",
+        "sourceExam": "PMG201c_SU26_FEHCM_7269",
+        "sourceIndex": 45
     },
     {
-      "number": 31,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "If the response you choose is to share a risk this means that:",
-      "options": {
-        "A": "You actively do not consider the risk but establish contingency plan.",
-        "B": "You add steps to your plans to make certain the opportunity is captured.",
-        "C": "You change your plan so that another party will be responsible for a partial amount of ownership of the opportunity.",
-        "D": "You create your plan to increase the probability and/or the impact of the opportunity."
-      },
-      "answer": [
-        "C"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 9: Chiến Lược Ứng Phó Cơ Hội Tích Cực (Positive Risks / Opportunities)]:\n• Từ khóa nhận diện: \"share a risk / opportunity\"\n• Bí quyết giải: Chia sẻ cơ hội (Share) = Thay đổi kế hoạch để bên thứ ba chịu một phần quyền sở hữu cơ hội (partial amount of ownership of the opportunity - Đáp án C).\n• Đáp án chuẩn: [C] Share (C)\n• Nguồn đề gốc: Trích từ đề FA26 FE 228696 (Câu 37)",
-      "imagePath": "PMG201c_FA26_FE_228696/Cau_37.webp",
-      "sourceExam": "PMG201c_FA26_FE_228696",
-      "sourceIndex": 37
+        "number": 31,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "If the response you choose is to share a risk this means that:",
+        "options": {
+            "A": "You actively do not consider the risk but establish contingency plan.",
+            "B": "You add steps to your plans to make certain the opportunity is captured.",
+            "C": "You change your plan so that another party will be responsible for a partial amount of ownership of the opportunity.",
+            "D": "You create your plan to increase the probability and/or the impact of the opportunity."
+        },
+        "answer": [
+            "C"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 9: Chiến Lược Ứng Phó Cơ Hội Tích Cực (Positive Risks / Opportunities)]:\n• Từ khóa nhận diện: \"share a risk / opportunity\"\n• Bí quyết giải: Chia sẻ cơ hội (Share) = Thay đổi kế hoạch để bên thứ ba chịu một phần quyền sở hữu cơ hội (partial amount of ownership of the opportunity - Đáp án C).\n• Đáp án chuẩn: [C] Share (C)\n• Nguồn đề gốc: Trích từ đề FA26 FE 228696 (Câu 37)",
+        "imagePath": "PMG201c_FA26_FE_228696/Cau_37.webp",
+        "sourceExam": "PMG201c_FA26_FE_228696",
+        "sourceIndex": 37
     },
     {
-      "number": 32,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Downward communication is communication to/from:",
-      "options": {
-        "A": "Your senior management.",
-        "B": "Your social groups.",
-        "C": "Your direct reports.",
-        "D": "Your peers."
-      },
-      "answer": [
-        "C"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 10: Chiều Hướng Giao Tiếp (Communication Flow)]:\n• Từ khóa nhận diện: \"Downward communication\"\n• Bí quyết giải: Giao tiếp từ trên xuống = Gửi cho cấp dưới trực tiếp (Your direct reports / subordinates).\n• Đáp án chuẩn: [C] Direct reports (C)\n• Nguồn đề gốc: Trích từ đề SU26 FEHCM 7269 (Câu 40)",
-      "imagePath": "PMG201c_SU26_FEHCM_7269/Cau_40.webp",
-      "sourceExam": "PMG201c_SU26_FEHCM_7269",
-      "sourceIndex": 40
+        "number": 32,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Downward communication is communication to/from:",
+        "options": {
+            "A": "Your senior management.",
+            "B": "Your social groups.",
+            "C": "Your direct reports.",
+            "D": "Your peers."
+        },
+        "answer": [
+            "C"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 10: Chiều Hướng Giao Tiếp (Communication Flow)]:\n• Từ khóa nhận diện: \"Downward communication\"\n• Bí quyết giải: Giao tiếp từ trên xuống = Gửi cho cấp dưới trực tiếp (Your direct reports / subordinates).\n• Đáp án chuẩn: [C] Direct reports (C)\n• Nguồn đề gốc: Trích từ đề SU26 FEHCM 7269 (Câu 40)",
+        "imagePath": "PMG201c_SU26_FEHCM_7269/Cau_40.webp",
+        "sourceExam": "PMG201c_SU26_FEHCM_7269",
+        "sourceIndex": 40
     },
     {
-      "number": 33,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Upward communication is communication to/from",
-      "options": {
-        "A": "Your senior management.",
-        "B": "Your social groups.",
-        "C": "Your direct reports.",
-        "D": "Your peers."
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 10: Chiều Hướng Giao Tiếp (Communication Flow)]:\n• Từ khóa nhận diện: \"Upward communication\"\n• Bí quyết giải: Giao tiếp từ dưới lên = Báo cáo ban lãnh đạo cấp cao (Your senior management).\n• Đáp án chuẩn: [A] Senior management (A)\n• Nguồn đề gốc: Trích từ đề SP26 RE 6506 (Câu 36)",
-      "imagePath": "PMG201c_SP26_RE_6506/Cau_36.webp",
-      "sourceExam": "PMG201c_SP26_RE_6506",
-      "sourceIndex": 36
+        "number": 33,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Upward communication is communication to/from",
+        "options": {
+            "A": "Your senior management.",
+            "B": "Your social groups.",
+            "C": "Your direct reports.",
+            "D": "Your peers."
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 10: Chiều Hướng Giao Tiếp (Communication Flow)]:\n• Từ khóa nhận diện: \"Upward communication\"\n• Bí quyết giải: Giao tiếp từ dưới lên = Báo cáo ban lãnh đạo cấp cao (Your senior management).\n• Đáp án chuẩn: [A] Senior management (A)\n• Nguồn đề gốc: Trích từ đề SP26 RE 6506 (Câu 36)",
+        "imagePath": "PMG201c_SP26_RE_6506/Cau_36.webp",
+        "sourceExam": "PMG201c_SP26_RE_6506",
+        "sourceIndex": 36
     },
     {
-      "number": 34,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Lateral communication is communication to/from:",
-      "options": {
-        "A": "Your subordinates.",
-        "B": "Your functional management.",
-        "C": "Your line management.",
-        "D": "Your peers."
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 10: Chiều Hướng Giao Tiếp (Communication Flow)]:\n• Từ khóa nhận diện: \"Lateral communication\"\n• Bí quyết giải: Giao tiếp ngang hàng = Trao đổi cùng đồng nghiệp ngang cấp (Your peers).\n• Đáp án chuẩn: [D] Peers (D)\n• Nguồn đề gốc: Trích từ đề FA2024 FE 3127 (Câu 40)",
-      "imagePath": "PMG201c_FA2024_FE_3127/Cau_40.webp",
-      "sourceExam": "PMG201c_FA2024_FE_3127",
-      "sourceIndex": 40
+        "number": 34,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Lateral communication is communication to/from:",
+        "options": {
+            "A": "Your subordinates.",
+            "B": "Your functional management.",
+            "C": "Your line management.",
+            "D": "Your peers."
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 10: Chiều Hướng Giao Tiếp (Communication Flow)]:\n• Từ khóa nhận diện: \"Lateral communication\"\n• Bí quyết giải: Giao tiếp ngang hàng = Trao đổi cùng đồng nghiệp ngang cấp (Your peers).\n• Đáp án chuẩn: [D] Peers (D)\n• Nguồn đề gốc: Trích từ đề FA2024 FE 3127 (Câu 40)",
+        "imagePath": "PMG201c_FA2024_FE_3127/Cau_40.webp",
+        "sourceExam": "PMG201c_FA2024_FE_3127",
+        "sourceIndex": 40
     },
     {
-      "number": 35,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Your project has a team of which consists of yourself, a tester, five developers and a communicator. How many communication channels on your team?",
-      "options": {
-        "A": "8",
-        "B": "9",
-        "C": "28",
-        "D": "36"
-      },
-      "answer": [
-        "C"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 11: Tính Số Kênh Giao Tiếp [ N*(N-1)/2 ]]:\n• Từ khóa nhận diện: \"yourself + tester + 5 devs + communicator = 8 người\"\n• Bí quyết giải: N = 8 người ➔ Công thức 8 * 7 / 2 = 28 kênh giao tiếp (Đáp án C).\n• Đáp án chuẩn: [C] 28 channels (C)\n• Nguồn đề gốc: Trích từ đề FA2024 RE 3167 (Câu 33)",
-      "imagePath": "PMG201c_FA2024_RE_3167/Cau_33.webp",
-      "sourceExam": "PMG201c_FA2024_RE_3167",
-      "sourceIndex": 33
+        "number": 35,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Your project has a team of which consists of yourself, a tester, five developers and a communicator. How many communication channels on your team?",
+        "options": {
+            "A": "8",
+            "B": "9",
+            "C": "28",
+            "D": "36"
+        },
+        "answer": [
+            "C"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 11: Tính Số Kênh Giao Tiếp [ N*(N-1)/2 ]]:\n• Từ khóa nhận diện: \"yourself + tester + 5 devs + communicator = 8 người\"\n• Bí quyết giải: N = 8 người ➔ Công thức 8 * 7 / 2 = 28 kênh giao tiếp (Đáp án C).\n• Đáp án chuẩn: [C] 28 channels (C)\n• Nguồn đề gốc: Trích từ đề FA2024 RE 3167 (Câu 33)",
+        "imagePath": "PMG201c_FA2024_RE_3167/Cau_33.webp",
+        "sourceExam": "PMG201c_FA2024_RE_3167",
+        "sourceIndex": 33
     },
     {
-      "number": 36,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Your project had a team of which consists of yourself, a tester, five developers and a communicator. As the project is behind schedule so one more developer has been assigned to your team. How many communication channels on your team now?",
-      "options": {
-        "A": "8",
-        "B": "9",
-        "C": "28",
-        "D": "36"
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 11: Tính Số Kênh Giao Tiếp [ N*(N-1)/2 ]]:\n• Từ khóa nhận diện: \"thêm 1 developer vì chậm tiến độ = 9 người\"\n• Bí quyết giải: N = 9 người ➔ Công thức 9 * 8 / 2 = 36 kênh giao tiếp (Đáp án D).\n• Đáp án chuẩn: [D] 36 channels (D)\n• Nguồn đề gốc: Trích từ đề SP26 RE 6506 (Câu 37)",
-      "imagePath": "PMG201c_SP26_RE_6506/Cau_37.webp",
-      "sourceExam": "PMG201c_SP26_RE_6506",
-      "sourceIndex": 37
+        "number": 36,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Your project had a team of which consists of yourself, a tester, five developers and a communicator. As the project is behind schedule so one more developer has been assigned to your team. How many communication channels on your team now?",
+        "options": {
+            "A": "8",
+            "B": "9",
+            "C": "28",
+            "D": "36"
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 11: Tính Số Kênh Giao Tiếp [ N*(N-1)/2 ]]:\n• Từ khóa nhận diện: \"thêm 1 developer vì chậm tiến độ = 9 người\"\n• Bí quyết giải: N = 9 người ➔ Công thức 9 * 8 / 2 = 36 kênh giao tiếp (Đáp án D).\n• Đáp án chuẩn: [D] 36 channels (D)\n• Nguồn đề gốc: Trích từ đề SP26 RE 6506 (Câu 37)",
+        "imagePath": "PMG201c_SP26_RE_6506/Cau_37.webp",
+        "sourceExam": "PMG201c_SP26_RE_6506",
+        "sourceIndex": 37
     },
     {
-      "number": 37,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Your project had a team of which consists of yourself, a tester, five developers and a communicator. As the project is behind schedule so one more developer has been assigned to your team. How many communication channels increased on your team?",
-      "options": {
-        "A": "8",
-        "B": "9",
-        "C": "28",
-        "D": "36"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 11: Tính Số Kênh Giao Tiếp [ N*(N-1)/2 ]]:\n• Từ khóa nhận diện: \"How many communication channels INCREASED\"\n• Bí quyết giải: Đọc kỹ chữ INCREASED (tăng thêm): từ 8 người (28 kênh) lên 9 người (36 kênh) ➔ Tăng thêm 36 - 28 = 8 kênh (Đáp án A).\n• Đáp án chuẩn: [A] 8 channels increased (A)\n• Nguồn đề gốc: Trích từ đề FA26 FE 228696 (Câu 24)",
-      "imagePath": "PMG201c_FA26_FE_228696/Cau_24.webp",
-      "sourceExam": "PMG201c_FA26_FE_228696",
-      "sourceIndex": 24
+        "number": 37,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Your project had a team of which consists of yourself, a tester, five developers and a communicator. As the project is behind schedule so one more developer has been assigned to your team. How many communication channels increased on your team?",
+        "options": {
+            "A": "8",
+            "B": "9",
+            "C": "28",
+            "D": "36"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 11: Tính Số Kênh Giao Tiếp [ N*(N-1)/2 ]]:\n• Từ khóa nhận diện: \"How many communication channels INCREASED\"\n• Bí quyết giải: Đọc kỹ chữ INCREASED (tăng thêm): từ 8 người (28 kênh) lên 9 người (36 kênh) ➔ Tăng thêm 36 - 28 = 8 kênh (Đáp án A).\n• Đáp án chuẩn: [A] 8 channels increased (A)\n• Nguồn đề gốc: Trích từ đề FA26 FE 228696 (Câu 24)",
+        "imagePath": "PMG201c_FA26_FE_228696/Cau_24.webp",
+        "sourceExam": "PMG201c_FA26_FE_228696",
+        "sourceIndex": 24
     },
     {
-      "number": 38,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "As you plan your project, the sponsor informed you that all team members will be assigned to your project for at most 50% of their available time. This is an example of:",
-      "options": {
-        "A": "Poor planning. as planning,",
-        "B": "Wishful thinking. Ob",
-        "C": "A project demand.",
-        "D": "A constraint. ="
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 12: Ràng Buộc (Constraint) vs Giả Định (Assumption)]:\n• Từ khóa nhận diện: \"sponsor informed you: assigned AT MOST 50%\"\n• Bí quyết giải: Nhà tài trợ áp đặt mức trần tối đa không được vượt quá ➔ Ràng buộc: A constraint (Đáp án D).\n• Đáp án chuẩn: [D] A constraint (D)\n• Nguồn đề gốc: Trích từ đề RESP24 1862 (Câu 37)",
-      "imagePath": "PMG201c_RESP24_1862/Cau_37.webp",
-      "sourceExam": "PMG201c_RESP24_1862",
-      "sourceIndex": 37
+        "number": 38,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "As you plan your project, the sponsor informed you that all team members will be assigned to your project for at most 50% of their available time. This is an example of:",
+        "options": {
+            "A": "Poor planning. as planning,",
+            "B": "Wishful thinking. Ob",
+            "C": "A project demand.",
+            "D": "A constraint. ="
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 12: Ràng Buộc (Constraint) vs Giả Định (Assumption)]:\n• Từ khóa nhận diện: \"sponsor informed you: assigned AT MOST 50%\"\n• Bí quyết giải: Nhà tài trợ áp đặt mức trần tối đa không được vượt quá ➔ Ràng buộc: A constraint (Đáp án D).\n• Đáp án chuẩn: [D] A constraint (D)\n• Nguồn đề gốc: Trích từ đề RESP24 1862 (Câu 37)",
+        "imagePath": "PMG201c_RESP24_1862/Cau_37.webp",
+        "sourceExam": "PMG201c_RESP24_1862",
+        "sourceIndex": 37
     },
     {
-      "number": 39,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "As you plan your project, you do so thinking that all team members will be assigned to your project for at least 50% of their available time. This is an example of:",
-      "options": {
-        "A": "Poor planning.",
-        "B": "Wishful thinking.",
-        "C": "A project demand.",
-        "D": "An assumption."
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 12: Ràng Buộc (Constraint) vs Giả Định (Assumption)]:\n• Từ khóa nhận diện: \"you do so thinking that: assigned AT LEAST 50%\"\n• Bí quyết giải: Bạn tự suy nghĩ/kỳ vọng trong lúc lên kế hoạch mà chưa được xác thực ➔ Giả định: An assumption (Đáp án D).\n• Đáp án chuẩn: [D] An assumption (D)\n• Nguồn đề gốc: Trích từ đề FA2024 FE 3127 (Câu 12)",
-      "imagePath": "PMG201c_FA2024_FE_3127/Cau_12.webp",
-      "sourceExam": "PMG201c_FA2024_FE_3127",
-      "sourceIndex": 12
+        "number": 39,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "As you plan your project, you do so thinking that all team members will be assigned to your project for at least 50% of their available time. This is an example of:",
+        "options": {
+            "A": "Poor planning.",
+            "B": "Wishful thinking.",
+            "C": "A project demand.",
+            "D": "An assumption."
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 12: Ràng Buộc (Constraint) vs Giả Định (Assumption)]:\n• Từ khóa nhận diện: \"you do so thinking that: assigned AT LEAST 50%\"\n• Bí quyết giải: Bạn tự suy nghĩ/kỳ vọng trong lúc lên kế hoạch mà chưa được xác thực ➔ Giả định: An assumption (Đáp án D).\n• Đáp án chuẩn: [D] An assumption (D)\n• Nguồn đề gốc: Trích từ đề FA2024 FE 3127 (Câu 12)",
+        "imagePath": "PMG201c_FA2024_FE_3127/Cau_12.webp",
+        "sourceExam": "PMG201c_FA2024_FE_3127",
+        "sourceIndex": 12
     },
     {
-      "number": 40,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "An estimate created by looking at a similar project or activity and then adding or subtracting to or from the estimate based on the differences between the two is called:",
-      "options": {
-        "A": "Parametric estimating",
-        "B": "Analogous estimating",
-        "C": "Bottom-up estimating",
-        "D": "Exact estimating"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 13: Phương Pháp Ước Tính (Estimating Techniques)]:\n• Từ khóa nhận diện: \"looking at a similar project and adding or subtracting\"\n• Bí quyết giải: Dựa vào dự án tương tự trong quá khứ rồi cộng trừ điều chỉnh ➔ Analogous estimating (Ước tính tương tự - Đáp án B).\n• Đáp án chuẩn: [B] Analogous (B)\n• Nguồn đề gốc: Trích từ đề FESP24 1814 (Câu 50)",
-      "imagePath": "PMG201c_FESP24_1814/Cau_50.webp",
-      "sourceExam": "PMG201c_FESP24_1814",
-      "sourceIndex": 50
+        "number": 40,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "An estimate created by looking at a similar project or activity and then adding or subtracting to or from the estimate based on the differences between the two is called:",
+        "options": {
+            "A": "Parametric estimating",
+            "B": "Analogous estimating",
+            "C": "Bottom-up estimating",
+            "D": "Exact estimating"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 13: Phương Pháp Ước Tính (Estimating Techniques)]:\n• Từ khóa nhận diện: \"looking at a similar project and adding or subtracting\"\n• Bí quyết giải: Dựa vào dự án tương tự trong quá khứ rồi cộng trừ điều chỉnh ➔ Analogous estimating (Ước tính tương tự - Đáp án B).\n• Đáp án chuẩn: [B] Analogous (B)\n• Nguồn đề gốc: Trích từ đề FESP24 1814 (Câu 50)",
+        "imagePath": "PMG201c_FESP24_1814/Cau_50.webp",
+        "sourceExam": "PMG201c_FESP24_1814",
+        "sourceIndex": 50
     },
     {
-      "number": 41,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "A past project took 20,000 hours to complete. Your new project is adding some additional scope and that scope is estimated to take 10,000 additional hours. There is some work that was completed in the previous project that will not be completed in this project. That work is estimated at 5,000 hours. Labor rates have increased 10%, the old rate was $25 per hour. Your estimate for the new project is $687,500. Which estimating method is used?",
-      "options": {
-        "A": "Parametric estimating",
-        "B": "Analogous estimating",
-        "C": "Bottom-up estimating",
-        "D": "Three-point estimating"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 13: Phương Pháp Ước Tính (Estimating Techniques)]:\n• Từ khóa nhận diện: \"20,000 hours, 25% larger, $25 per hour\"\n• Bí quyết giải: Có tham số toán học và đơn giá nhân chia cụ thể ($25/h) ➔ Parametric estimating (Ước tính tham số - Đáp án A).\n• Đáp án chuẩn: [A] Parametric (A)\n• Nguồn đề gốc: Trích từ đề SU26 FEHCM 7269 (Câu 23)",
-      "imagePath": "PMG201c_SU26_FEHCM_7269/Cau_23.webp",
-      "sourceExam": "PMG201c_SU26_FEHCM_7269",
-      "sourceIndex": 23
+        "number": 41,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "A past project took 20,000 hours to complete. Your new project is adding some additional scope and that scope is estimated to take 10,000 additional hours. There is some work that was completed in the previous project that will not be completed in this project. That work is estimated at 5,000 hours. Labor rates have increased 10%, the old rate was $25 per hour. Your estimate for the new project is $687,500. Which estimating method is used?",
+        "options": {
+            "A": "Parametric estimating",
+            "B": "Analogous estimating",
+            "C": "Bottom-up estimating",
+            "D": "Three-point estimating"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 13: Phương Pháp Ước Tính (Estimating Techniques)]:\n• Từ khóa nhận diện: \"20,000 hours, 25% larger, $25 per hour\"\n• Bí quyết giải: Có tham số toán học và đơn giá nhân chia cụ thể ($25/h) ➔ Parametric estimating (Ước tính tham số - Đáp án A).\n• Đáp án chuẩn: [A] Parametric (A)\n• Nguồn đề gốc: Trích từ đề SU26 FEHCM 7269 (Câu 23)",
+        "imagePath": "PMG201c_SU26_FEHCM_7269/Cau_23.webp",
+        "sourceExam": "PMG201c_SU26_FEHCM_7269",
+        "sourceIndex": 23
     },
     {
-      "number": 42,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "The team is helping the project manager to estimate activities on their project. There are several activities they need to estimate that have not been previously done by the company. What is the best method of estimating these activities?",
-      "options": {
-        "A": "Top-down estimating",
-        "B": "Three-point estimating",
-        "C": "Parametric estimating",
-        "D": "Bottom-up estimating"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 13: Phương Pháp Ước Tính (Estimating Techniques)]:\n• Từ khóa nhận diện: \"NOT been previously done by company\"\n• Bí quyết giải: Công ty chưa từng làm bao giờ, độ bất định cao ➔ Ước tính 3 điểm: Three-point estimating (Đáp án B).\n• Đáp án chuẩn: [B] Three-point (B)\n• Nguồn đề gốc: Trích từ đề SU26 FE 7251 (Câu 48)",
-      "imagePath": "PMG201c_SU26_FE_7251/Cau_48.webp",
-      "sourceExam": "PMG201c_SU26_FE_7251",
-      "sourceIndex": 48
+        "number": 42,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "The team is helping the project manager to estimate activities on their project. There are several activities they need to estimate that have not been previously done by the company. What is the best method of estimating these activities?",
+        "options": {
+            "A": "Top-down estimating",
+            "B": "Three-point estimating",
+            "C": "Parametric estimating",
+            "D": "Bottom-up estimating"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 13: Phương Pháp Ước Tính (Estimating Techniques)]:\n• Từ khóa nhận diện: \"NOT been previously done by company\"\n• Bí quyết giải: Công ty chưa từng làm bao giờ, độ bất định cao ➔ Ước tính 3 điểm: Three-point estimating (Đáp án B).\n• Đáp án chuẩn: [B] Three-point (B)\n• Nguồn đề gốc: Trích từ đề SU26 FE 7251 (Câu 48)",
+        "imagePath": "PMG201c_SU26_FE_7251/Cau_48.webp",
+        "sourceExam": "PMG201c_SU26_FE_7251",
+        "sourceIndex": 48
     },
     {
-      "number": 43,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Your Schedule Performance Index (SPI) is greater than 1 means you are:",
-      "options": {
-        "A": "on schedule.",
-        "B": "behind schedule.",
-        "C": "ahead of schedule."
-      },
-      "answer": [
-        "C"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 14: Chỉ Số Tiến Độ SPI (Schedule Performance Index)]:\n• Từ khóa nhận diện: \"SPI is greater than 1 (> 1)\"\n• Bí quyết giải: SPI > 1 là tiến độ vượt kỳ vọng ➔ ahead of schedule (Trước tiến độ - Đáp án C).\n• Đáp án chuẩn: [C] ahead of schedule (C)\n• Nguồn đề gốc: Trích từ đề FE SU2023 646 (Câu 27)",
-      "imagePath": "PMG201c_FE_SU2023_646/Cau_27.webp",
-      "sourceExam": "PMG201c_FE_SU2023_646",
-      "sourceIndex": 27
+        "number": 43,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Your Schedule Performance Index (SPI) is greater than 1 means you are:",
+        "options": {
+            "A": "on schedule.",
+            "B": "behind schedule.",
+            "C": "ahead of schedule."
+        },
+        "answer": [
+            "C"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 14: Chỉ Số Tiến Độ SPI (Schedule Performance Index)]:\n• Từ khóa nhận diện: \"SPI is greater than 1 (> 1)\"\n• Bí quyết giải: SPI > 1 là tiến độ vượt kỳ vọng ➔ ahead of schedule (Trước tiến độ - Đáp án C).\n• Đáp án chuẩn: [C] ahead of schedule (C)\n• Nguồn đề gốc: Trích từ đề FE SU2023 646 (Câu 27)",
+        "imagePath": "PMG201c_FE_SU2023_646/Cau_27.webp",
+        "sourceExam": "PMG201c_FE_SU2023_646",
+        "sourceIndex": 27
     },
     {
-      "number": 44,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Your Schedule Performance Index (SPI) is lesser than 1 means you are:",
-      "options": {
-        "A": "on schedule.",
-        "B": "behind schedule.",
-        "C": "ahead of schedule."
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 14: Chỉ Số Tiến Độ SPI (Schedule Performance Index)]:\n• Từ khóa nhận diện: \"SPI is lesser than 1 (< 1)\"\n• Bí quyết giải: SPI < 1 là tiến độ chậm ➔ behind schedule (Sau tiến độ / trễ - Đáp án B).\n• Đáp án chuẩn: [B] behind schedule (B)\n• Nguồn đề gốc: Trích từ đề TE2 SU2023 676 (Câu 33)",
-      "imagePath": "PMG201_TE2_SU2023_676/Cau_33.webp",
-      "sourceExam": "PMG201_TE2_SU2023_676",
-      "sourceIndex": 33
+        "number": 44,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Your Schedule Performance Index (SPI) is lesser than 1 means you are:",
+        "options": {
+            "A": "on schedule.",
+            "B": "behind schedule.",
+            "C": "ahead of schedule."
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 14: Chỉ Số Tiến Độ SPI (Schedule Performance Index)]:\n• Từ khóa nhận diện: \"SPI is lesser than 1 (< 1)\"\n• Bí quyết giải: SPI < 1 là tiến độ chậm ➔ behind schedule (Sau tiến độ / trễ - Đáp án B).\n• Đáp án chuẩn: [B] behind schedule (B)\n• Nguồn đề gốc: Trích từ đề TE2 SU2023 676 (Câu 33)",
+        "imagePath": "PMG201_TE2_SU2023_676/Cau_33.webp",
+        "sourceExam": "PMG201_TE2_SU2023_676",
+        "sourceIndex": 33
     },
     {
-      "number": 45,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Your Cost Performance Index (CPI) is greater than 1 means you are:",
-      "options": {
-        "A": "on budget",
-        "B": "under budget",
-        "C": "over budget"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 15: Chỉ Số Chi Phí CPI (Cost Performance Index)]:\n• Từ khóa nhận diện: \"CPI is greater than 1 (> 1)\"\n• Bí quyết giải: CPI > 1 là chi phí tốt, ít tốn kém hơn kế hoạch ➔ under budget (Dưới ngân sách / Tiết kiệm - Đáp án B).\n• Đáp án chuẩn: [B] under budget (B)\n• Nguồn đề gốc: Trích từ đề FE FA2023 1189 (Câu 50)",
-      "imagePath": "PMG201c_FE_FA2023_1189/Cau_50.webp",
-      "sourceExam": "PMG201c_FE_FA2023_1189",
-      "sourceIndex": 50
+        "number": 45,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Your Cost Performance Index (CPI) is greater than 1 means you are:",
+        "options": {
+            "A": "on budget",
+            "B": "under budget",
+            "C": "over budget"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 15: Chỉ Số Chi Phí CPI (Cost Performance Index)]:\n• Từ khóa nhận diện: \"CPI is greater than 1 (> 1)\"\n• Bí quyết giải: CPI > 1 là chi phí tốt, ít tốn kém hơn kế hoạch ➔ under budget (Dưới ngân sách / Tiết kiệm - Đáp án B).\n• Đáp án chuẩn: [B] under budget (B)\n• Nguồn đề gốc: Trích từ đề FE FA2023 1189 (Câu 50)",
+        "imagePath": "PMG201c_FE_FA2023_1189/Cau_50.webp",
+        "sourceExam": "PMG201c_FE_FA2023_1189",
+        "sourceIndex": 50
     },
     {
-      "number": 46,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Your Cost Performance Index (CPI) is lesser than 1 means you are:",
-      "options": {
-        "A": "on budget.",
-        "B": "under budget.",
-        "C": "over budget."
-      },
-      "answer": [
-        "C"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 15: Chỉ Số Chi Phí CPI (Cost Performance Index)]:\n• Từ khóa nhận diện: \"CPI is lesser than 1 (< 1)\"\n• Bí quyết giải: CPI < 1 là chi phí tệ, tiêu hao vượt kế hoạch ➔ over budget (Vượt ngân sách - Đáp án C).\n• Đáp án chuẩn: [C] over budget (C)\n• Nguồn đề gốc: Trích từ đề FA2024 RE 3167 (Câu 49)",
-      "imagePath": "PMG201c_FA2024_RE_3167/Cau_49.webp",
-      "sourceExam": "PMG201c_FA2024_RE_3167",
-      "sourceIndex": 49
+        "number": 46,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Your Cost Performance Index (CPI) is lesser than 1 means you are:",
+        "options": {
+            "A": "on budget.",
+            "B": "under budget.",
+            "C": "over budget."
+        },
+        "answer": [
+            "C"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 15: Chỉ Số Chi Phí CPI (Cost Performance Index)]:\n• Từ khóa nhận diện: \"CPI is lesser than 1 (< 1)\"\n• Bí quyết giải: CPI < 1 là chi phí tệ, tiêu hao vượt kế hoạch ➔ over budget (Vượt ngân sách - Đáp án C).\n• Đáp án chuẩn: [C] over budget (C)\n• Nguồn đề gốc: Trích từ đề FA2024 RE 3167 (Câu 49)",
+        "imagePath": "PMG201c_FA2024_RE_3167/Cau_49.webp",
+        "sourceExam": "PMG201c_FA2024_RE_3167",
+        "sourceIndex": 49
     },
     {
-      "number": 47,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "We discussed three types of matrix organizations, they are:",
-      "options": {
-        "A": "Light, Medium and Heavy",
-        "B": "Weak, Medium Strength and Strong",
-        "C": "Weak, Balanced and Strong",
-        "D": "Light, Mid-strength and Strong. Bt"
-      },
-      "answer": [
-        "C"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 16: Mô Hình Tổ Chức Ma Trận (Matrix Organizations)]:\n• Từ khóa nhận diện: \"three types of matrix organizations, they are:\"\n• Bí quyết giải: 3 dạng tổ chức ma trận trong giáo trình PMBOK là: Weak, Balanced and Strong (Đáp án C).\n• Đáp án chuẩn: [C] Weak, Balanced and Strong (C)\n• Nguồn đề gốc: Trích từ đề TE2 SU2023 676 (Câu 7)",
-      "imagePath": "PMG201_TE2_SU2023_676/Cau_07.webp",
-      "sourceExam": "PMG201_TE2_SU2023_676",
-      "sourceIndex": 7
+        "number": 47,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "We discussed three types of matrix organizations, they are:",
+        "options": {
+            "A": "Light, Medium and Heavy",
+            "B": "Weak, Medium Strength and Strong",
+            "C": "Weak, Balanced and Strong",
+            "D": "Light, Mid-strength and Strong. Bt"
+        },
+        "answer": [
+            "C"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 16: Mô Hình Tổ Chức Ma Trận (Matrix Organizations)]:\n• Từ khóa nhận diện: \"three types of matrix organizations, they are:\"\n• Bí quyết giải: 3 dạng tổ chức ma trận trong giáo trình PMBOK là: Weak, Balanced and Strong (Đáp án C).\n• Đáp án chuẩn: [C] Weak, Balanced and Strong (C)\n• Nguồn đề gốc: Trích từ đề TE2 SU2023 676 (Câu 7)",
+        "imagePath": "PMG201_TE2_SU2023_676/Cau_07.webp",
+        "sourceExam": "PMG201_TE2_SU2023_676",
+        "sourceIndex": 7
     },
     {
-      "number": 48,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "We discussed three types of matrix organizations, the not mentioned one is:",
-      "options": {
-        "A": "Medium Matrix",
-        "B": "Weak Matrix",
-        "C": "Balanced Matrix",
-        "D": "Strong Matrix"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 16: Mô Hình Tổ Chức Ma Trận (Matrix Organizations)]:\n• Từ khóa nhận diện: \"the NOT mentioned one is:\"\n• Bí quyết giải: Loại KHÔNG ĐƯỢC đề cập trong 3 loại ma trận là: Medium Matrix (Không có khái niệm ma trận vừa - Đáp án A).\n• Đáp án chuẩn: [A] Medium Matrix (A)\n• Nguồn đề gốc: Trích từ đề FA2024 FE 3127 (Câu 2)",
-      "imagePath": "PMG201c_FA2024_FE_3127/Cau_02.webp",
-      "sourceExam": "PMG201c_FA2024_FE_3127",
-      "sourceIndex": 2
+        "number": 48,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "We discussed three types of matrix organizations, the not mentioned one is:",
+        "options": {
+            "A": "Medium Matrix",
+            "B": "Weak Matrix",
+            "C": "Balanced Matrix",
+            "D": "Strong Matrix"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 16: Mô Hình Tổ Chức Ma Trận (Matrix Organizations)]:\n• Từ khóa nhận diện: \"the NOT mentioned one is:\"\n• Bí quyết giải: Loại KHÔNG ĐƯỢC đề cập trong 3 loại ma trận là: Medium Matrix (Không có khái niệm ma trận vừa - Đáp án A).\n• Đáp án chuẩn: [A] Medium Matrix (A)\n• Nguồn đề gốc: Trích từ đề FA2024 FE 3127 (Câu 2)",
+        "imagePath": "PMG201c_FA2024_FE_3127/Cau_02.webp",
+        "sourceExam": "PMG201c_FA2024_FE_3127",
+        "sourceIndex": 2
     },
     {
-      "number": 49,
-      "type": "multi",
-      "instruction": "(Choose 2 answers)",
-      "question": "A cost can be either direct or indirect. Which of the following statements are correct ?",
-      "options": {
-        "A": "Direct costs: These costs are directly attributable to the work on the project. Examples are team wages, team travel and recognition expenses, and costs of material used on the project.",
-        "B": "Indirect costs: These costs are overhead items or costs incurred for the benefit of more than one project. Examples include taxes, fringe benefits, and janitorial services",
-        "C": "Indirect costs: These costs are directly attributable to the work on the project. Examples are team wages, team travel and recognition expenses, and costs of material used on the project.",
-        "D": "Direct costs: These costs are overhead items or costs incurred for the benefit of more than one project. Examples include taxes, fringe benefits, and janitorial services"
-      },
-      "answer": [
-        "A",
-        "B"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 17: Phân Loại Chi Phí (Cost Categories: Direct/Indirect & Variable/Fixed)]:\n• Từ khóa nhận diện: \"A cost can be either direct or indirect\"\n• Bí quyết giải: Direct cost: trực tiếp vào dự án. Indirect cost: chi phí chung/overhead (Đáp án A, B).\n• Đáp án chuẩn: [A, B] Direct: attributable, Indirect: overhead (A, B)\n• Nguồn đề gốc: Trích từ đề SP26 FE 6358 (Câu 3)",
-      "imagePath": "PMG201c_SP26_FE_6358/Cau_03.webp",
-      "sourceExam": "PMG201c_SP26_FE_6358",
-      "sourceIndex": 3
+        "number": 49,
+        "type": "multi",
+        "instruction": "(Choose 2 answers)",
+        "question": "A cost can be either direct or indirect. Which of the following statements are correct ?",
+        "options": {
+            "A": "Direct costs: These costs are directly attributable to the work on the project. Examples are team wages, team travel and recognition expenses, and costs of material used on the project.",
+            "B": "Indirect costs: These costs are overhead items or costs incurred for the benefit of more than one project. Examples include taxes, fringe benefits, and janitorial services",
+            "C": "Indirect costs: These costs are directly attributable to the work on the project. Examples are team wages, team travel and recognition expenses, and costs of material used on the project.",
+            "D": "Direct costs: These costs are overhead items or costs incurred for the benefit of more than one project. Examples include taxes, fringe benefits, and janitorial services"
+        },
+        "answer": [
+            "A",
+            "B"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 17: Phân Loại Chi Phí (Cost Categories: Direct/Indirect & Variable/Fixed)]:\n• Từ khóa nhận diện: \"A cost can be either direct or indirect\"\n• Bí quyết giải: Direct cost: trực tiếp vào dự án. Indirect cost: chi phí chung/overhead (Đáp án A, B).\n• Đáp án chuẩn: [A, B] Direct: attributable, Indirect: overhead (A, B)\n• Nguồn đề gốc: Trích từ đề SP26 FE 6358 (Câu 3)",
+        "imagePath": "PMG201c_SP26_FE_6358/Cau_03.webp",
+        "sourceExam": "PMG201c_SP26_FE_6358",
+        "sourceIndex": 3
     },
     {
-      "number": 50,
-      "type": "multi",
-      "instruction": "(Choose 2 answers)",
-      "question": "A cost can be either variable or fixed. Which of the following statements are correct (choose 2 answers)?",
-      "options": {
-        "A": "Variable costs: These costs change with the amount of production. Examples include the cost of material, supplies, and wages.",
-        "B": "Fixed costs: These costs do not change as production changes. Examples include the cost of setup, rent, utilities, etc.",
-        "C": "Fixed costs: These costs change with the amount of production. Examples include the cost of material, supplies, and wages.",
-        "D": "Variable costs: These costs do not change as production changes. Examples include the cost of setup, rent, utilities, etc."
-      },
-      "answer": [
-        "A",
-        "B"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 17: Phân Loại Chi Phí (Cost Categories: Direct/Indirect & Variable/Fixed)]:\n• Từ khóa nhận diện: \"A cost can be either variable or fixed\"\n• Bí quyết giải: Variable cost: thay đổi theo sản lượng. Fixed cost: không đổi theo sản lượng (Đáp án A, B).\n• Đáp án chuẩn: [A, B] Variable: changes, Fixed: does not change (A, B)\n• Nguồn đề gốc: Trích từ đề SU25 FE 4759 (Câu 18)",
-      "imagePath": "PMG201c_SU25_FE_4759/Cau_18.webp",
-      "sourceExam": "PMG201c_SU25_FE_4759",
-      "sourceIndex": 18
+        "number": 50,
+        "type": "multi",
+        "instruction": "(Choose 2 answers)",
+        "question": "A cost can be either variable or fixed. Which of the following statements are correct (choose 2 answers)?",
+        "options": {
+            "A": "Variable costs: These costs change with the amount of production. Examples include the cost of material, supplies, and wages.",
+            "B": "Fixed costs: These costs do not change as production changes. Examples include the cost of setup, rent, utilities, etc.",
+            "C": "Fixed costs: These costs change with the amount of production. Examples include the cost of material, supplies, and wages.",
+            "D": "Variable costs: These costs do not change as production changes. Examples include the cost of setup, rent, utilities, etc."
+        },
+        "answer": [
+            "A",
+            "B"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 17: Phân Loại Chi Phí (Cost Categories: Direct/Indirect & Variable/Fixed)]:\n• Từ khóa nhận diện: \"A cost can be either variable or fixed\"\n• Bí quyết giải: Variable cost: thay đổi theo sản lượng. Fixed cost: không đổi theo sản lượng (Đáp án A, B).\n• Đáp án chuẩn: [A, B] Variable: changes, Fixed: does not change (A, B)\n• Nguồn đề gốc: Trích từ đề SU25 FE 4759 (Câu 18)",
+        "imagePath": "PMG201c_SU25_FE_4759/Cau_18.webp",
+        "sourceExam": "PMG201c_SU25_FE_4759",
+        "sourceIndex": 18
     },
     {
-      "number": 51,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "To calculate early finish (EF) of an activity, you will:",
-      "options": {
-        "A": "Take its early start plus its estimated duration.",
-        "B": "Take its late start plus its estimated duration.",
-        "C": "Take its late finish minus its estimated duration.",
-        "D": "Take its late finish."
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 18: Công Thức Tính Tiến Độ CPM (Forward Pass & Backward Pass)]:\n• Từ khóa nhận diện: \"To calculate early finish (EF) of an activity, you will:\"\n• Bí quyết giải: Công thức Forward pass tính thời điểm kết thúc sớm: EF = ES + Duration ➔ Chọn 'Take its early start plus its estimated duration' (Đáp án A).\n• Đáp án chuẩn: [A] Take its early start plus its estimated duration (A)\n• Nguồn đề gốc: Trích từ đề SU2024 1 2527 (Câu 19)",
-      "imagePath": "PMG201c_SU2024_1_2527/Cau_19.webp",
-      "sourceExam": "PMG201c_SU2024_1_2527",
-      "sourceIndex": 19
+        "number": 51,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "To calculate early finish (EF) of an activity, you will:",
+        "options": {
+            "A": "Take its early start plus its estimated duration.",
+            "B": "Take its late start plus its estimated duration.",
+            "C": "Take its late finish minus its estimated duration.",
+            "D": "Take its late finish."
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 18: Công Thức Tính Tiến Độ CPM (Forward Pass & Backward Pass)]:\n• Từ khóa nhận diện: \"To calculate early finish (EF) of an activity, you will:\"\n• Bí quyết giải: Công thức Forward pass tính thời điểm kết thúc sớm: EF = ES + Duration ➔ Chọn 'Take its early start plus its estimated duration' (Đáp án A).\n• Đáp án chuẩn: [A] Take its early start plus its estimated duration (A)\n• Nguồn đề gốc: Trích từ đề SU2024 1 2527 (Câu 19)",
+        "imagePath": "PMG201c_SU2024_1_2527/Cau_19.webp",
+        "sourceExam": "PMG201c_SU2024_1_2527",
+        "sourceIndex": 19
     },
     {
-      "number": 52,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "To calculate late start (LS) of an activity, you will:",
-      "options": {
-        "A": "Take its late finish minus its estimated duration.",
-        "B": "Take its early finish minus its estimated duration.",
-        "C": "Take its early start plus its estimated duration.",
-        "D": "Take its early start."
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 18: Công Thức Tính Tiến Độ CPM (Forward Pass & Backward Pass)]:\n• Từ khóa nhận diện: \"To calculate late start (LS) of an activity, you will:\"\n• Bí quyết giải: Công thức Backward pass tính thời điểm bắt đầu muộn: LS = LF - Duration ➔ Chọn 'Take its late finish minus its estimated duration' (Đáp án A).\n• Đáp án chuẩn: [A] Take its late finish minus its estimated duration (A)\n• Nguồn đề gốc: Trích từ đề SU25 FE 4759 (Câu 15)",
-      "imagePath": "PMG201c_SU25_FE_4759/Cau_15.webp",
-      "sourceExam": "PMG201c_SU25_FE_4759",
-      "sourceIndex": 15
+        "number": 52,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "To calculate late start (LS) of an activity, you will:",
+        "options": {
+            "A": "Take its late finish minus its estimated duration.",
+            "B": "Take its early finish minus its estimated duration.",
+            "C": "Take its early start plus its estimated duration.",
+            "D": "Take its early start."
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 18: Công Thức Tính Tiến Độ CPM (Forward Pass & Backward Pass)]:\n• Từ khóa nhận diện: \"To calculate late start (LS) of an activity, you will:\"\n• Bí quyết giải: Công thức Backward pass tính thời điểm bắt đầu muộn: LS = LF - Duration ➔ Chọn 'Take its late finish minus its estimated duration' (Đáp án A).\n• Đáp án chuẩn: [A] Take its late finish minus its estimated duration (A)\n• Nguồn đề gốc: Trích từ đề SU25 FE 4759 (Câu 15)",
+        "imagePath": "PMG201c_SU25_FE_4759/Cau_15.webp",
+        "sourceExam": "PMG201c_SU25_FE_4759",
+        "sourceIndex": 15
     },
     {
-      "number": 53,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "The following table is an activity list that includes the duration and predecessor for a series of project activities. What is the duration of the critical path? (A=2 [Start], B=4 [A,E], C=6 [A], D=3 [B,C], E=7 [Start], F=2 [E], End=- [D,F])",
-      "options": {
-        "A": "13",
-        "B": "9",
-        "C": "11",
-        "D": "14"
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "💡 [MẸO NHỚ CỤM 18: Công Thức Tính Tiến Độ CPM (Forward Pass & Backward Pass)]:\n• Từ khóa nhận diện: \"Activity list critical path: A(2), B(4), C(6), D(3), E(7), F(2)\"\n• Bí quyết giải: Bài toán Critical Path kinh điển: Các đường Start-End gồm: (1) A-C-D=11; (2) A-B-D=9; (3) E-B-D=14; (4) E-F=9. Đường dài nhất là 14 ngày (Start ➔ E ➔ B ➔ D ➔ End). Giá trị đường găng luôn luôn bằng 14!\n• Đáp án chuẩn: [D] 14 (D)\n• Nguồn đề gốc: Trích từ đề FA2024 FE 3127 (Câu 20)",
-      "imagePath": "PMG201c_FA2024_FE_3127/Cau_20.webp",
-      "sourceExam": "PMG201c_FA2024_FE_3127",
-      "sourceIndex": 20
+        "number": 53,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "The following table is an activity list that includes the duration and predecessor for a series of project activities. What is the duration of the critical path? (A=2 [Start], B=4 [A,E], C=6 [A], D=3 [B,C], E=7 [Start], F=2 [E], End=- [D,F])",
+        "options": {
+            "A": "13",
+            "B": "9",
+            "C": "11",
+            "D": "14"
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 18: Công Thức Tính Tiến Độ CPM (Forward Pass & Backward Pass)]:\n• Từ khóa nhận diện: \"Activity list critical path: A(2), B(4), C(6), D(3), E(7), F(2)\"\n• Bí quyết giải: Bài toán Critical Path kinh điển: Các đường Start-End gồm: (1) A-C-D=11; (2) A-B-D=9; (3) E-B-D=14; (4) E-F=9. Đường dài nhất là 14 ngày (Start ➔ E ➔ B ➔ D ➔ End). Giá trị đường găng luôn luôn bằng 14!\n• Đáp án chuẩn: [D] 14 (D)\n• Nguồn đề gốc: Trích từ đề FA2024 FE 3127 (Câu 20)",
+        "imagePath": "PMG201c_FA2024_FE_3127/Cau_20.webp",
+        "sourceExam": "PMG201c_FA2024_FE_3127",
+        "sourceIndex": 20
+    },
+    {
+        "number": 54,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "The discipline of quality management complements the discipline of project management. Both recognize all but one of the following:",
+        "options": {
+            "A": "Management satisfaction",
+            "B": "Prevention over inspection",
+            "C": "Continuous improvement",
+            "D": "Management responsibility"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 19: 4 Nguyên Tắc Chất Lượng (Customer - Prevention - Continuous - Management)]:\n• Từ khóa nhận diện: \"The discipline of quality management complements the discipline of project management. Both recognize all but one\"\n• Bí quyết giải: Nhớ 4 cụm CHUẨN: (1) Customer satisfaction, (2) Prevention over inspection, (3) Continuous improvement, (4) Management responsibility. Đề hỏi \"all but one\" (tìm ý SAI) ➔ Bẫy đổi \"Customer\" thành \"Management satisfaction\"!\n• Đáp án chuẩn: [A] Management satisfaction\n• Nguồn đề gốc: Trích từ đề SP26 FE 6358 (Câu 20)",
+        "imagePath": "PMG201c_SP26_FE_6358/Cau_20.webp",
+        "sourceExam": "PMG201c_SP26_FE_6358",
+        "sourceIndex": 20
+    },
+    {
+        "number": 55,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "The discipline of quality management complements the discipline of project management. Both recognize all but one of the following:",
+        "options": {
+            "A": "Customer satisfaction",
+            "B": "Inspection over prevention",
+            "C": "Continuous improvement",
+            "D": "Management responsibility"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 19: 4 Nguyên Tắc Chất Lượng (Customer - Prevention - Continuous - Management)]:\n• Từ khóa nhận diện: \"The discipline of quality management complements the discipline of project management. Both recognize all but one\"\n• Bí quyết giải: Nhớ 4 cụm CHUẨN: (1) Customer satisfaction, (2) Prevention over inspection, (3) Continuous improvement, (4) Management responsibility. Đề hỏi \"all but one\" (tìm ý SAI) ➔ Bẫy đảo ngược thành \"Inspection over prevention\"!\n• Đáp án chuẩn: [B] Inspection over prevention\n• Nguồn đề gốc: Trích từ đề SU26 RE 7305 (Câu 27)",
+        "imagePath": "PMG201c_SU26_RE_7305/Cau_27.webp",
+        "sourceExam": "PMG201c_SU26_RE_7305",
+        "sourceIndex": 27
+    },
+    {
+        "number": 56,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "The discipline of quality management complements the discipline of project management. Both recognize all but one of the following:",
+        "options": {
+            "A": "Customer satisfaction",
+            "B": "Prevention over inspection",
+            "C": "One-time improvement",
+            "D": "Management responsibility"
+        },
+        "answer": [
+            "C"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 19: 4 Nguyên Tắc Chất Lượng (Customer - Prevention - Continuous - Management)]:\n• Từ khóa nhận diện: \"The discipline of quality management complements the discipline of project management. Both recognize all but one\"\n• Bí quyết giải: Nhớ 4 cụm CHUẨN: (1) Customer satisfaction, (2) Prevention over inspection, (3) Continuous improvement, (4) Management responsibility. Đề hỏi \"all but one\" (tìm ý SAI) ➔ Bẫy đổi \"Continuous\" thành \"One-time improvement\"!\n• Đáp án chuẩn: [C] One-time improvement\n• Nguồn đề gốc: Trích từ đề FA2024 FE 3127 (Câu 28)",
+        "imagePath": "PMG201c_FA2024_FE_3127/Cau_28.webp",
+        "sourceExam": "PMG201c_FA2024_FE_3127",
+        "sourceIndex": 28
+    },
+    {
+        "number": 57,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "The discipline of quality management complements the discipline of project management. Both recognize all but one of the following:",
+        "options": {
+            "A": "Customer satisfaction",
+            "B": "Prevention over inspection",
+            "C": "Continuous improvement",
+            "D": "Project manager responsibility"
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 19: 4 Nguyên Tắc Chất Lượng (Customer - Prevention - Continuous - Management)]:\n• Từ khóa nhận diện: \"The discipline of quality management complements the discipline of project management. Both recognize all but one\"\n• Bí quyết giải: Nhớ 4 cụm CHUẨN: (1) Customer satisfaction, (2) Prevention over inspection, (3) Continuous improvement, (4) Management responsibility. Đề hỏi \"all but one\" (tìm ý SAI) ➔ Bẫy đổi \"Management\" thành \"Project manager responsibility\"!\n• Đáp án chuẩn: [D] Project manager responsibility\n• Nguồn đề gốc: Trích từ đề SU25 FE 4759 (Câu 22)",
+        "imagePath": "PMG201c_SU25_FE_4759/Cau_22.webp",
+        "sourceExam": "PMG201c_SU25_FE_4759",
+        "sourceIndex": 22
+    },
+    {
+        "number": 58,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "The discipline of quality management complements the discipline of project management. Both recognize all but one of the following:",
+        "options": {
+            "A": "Customer satisfaction",
+            "B": "Prevention over inspection",
+            "C": "Continuous improvement",
+            "D": "Project team responsibility"
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 19: 4 Nguyên Tắc Chất Lượng (Customer - Prevention - Continuous - Management)]:\n• Từ khóa nhận diện: \"The discipline of quality management complements the discipline of project management. Both recognize all but one\"\n• Bí quyết giải: Nhớ 4 cụm CHUẨN: (1) Customer satisfaction, (2) Prevention over inspection, (3) Continuous improvement, (4) Management responsibility. Đề hỏi \"all but one\" (tìm ý SAI) ➔ Bẫy đổi \"Management\" thành \"Project team responsibility\"!\n• Đáp án chuẩn: [D] Project team responsibility\n• Nguồn đề gốc: Trích từ đề FA2024 RE 3167 (Câu 23)",
+        "imagePath": "PMG201c_FA2024_RE_3167/Cau_23.webp",
+        "sourceExam": "PMG201c_FA2024_RE_3167",
+        "sourceIndex": 23
+    },
+    {
+        "number": 59,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "The discipline of quality management complements the discipline of project management. Both recognize the importance of:",
+        "options": {
+            "A": "Customer satisfaction, prevention over inspection, continuous improvement, and management responsibility",
+            "B": "Company satisfaction, prevention over inspection, continuous improvement, and management responsibility",
+            "C": "Customer satisfaction, prevention over inspection, continuous improvement, and project manager's responsibility",
+            "D": "Customer satisfaction, inspection over prevention, continuous improvement, and management responsibility",
+            "E": "Customer satisfaction, prevention over inspection, continuous improvement, and project team responsibility",
+            "F": "Customer satisfaction, inspection over prevention, continuous improvement, and project team responsibility"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 19: 4 Nguyên Tắc Chất Lượng (Customer - Prevention - Continuous - Management)]:\n• Từ khóa nhận diện: \"The discipline of quality management complements the discipline of project management. Both recognize the importance of\"\n• Bí quyết giải: Dạng hỏi THUẬN! Chọn đúng phương án có đủ cả 4 cụm chuẩn: Customer satisfaction, prevention over inspection, continuous improvement, and management responsibility.\n• Đáp án chuẩn: [A] Customer satisfaction, prevention over inspection, continuous improvement, and management responsibility\n• Nguồn đề gốc: Trích từ đề SU2024 1 2527 (Câu 28)",
+        "imagePath": "PMG201c_SU2024_1_2527/Cau_28.webp",
+        "sourceExam": "PMG201c_SU2024_1_2527",
+        "sourceIndex": 28
     }
-  ],
-  "PMG201c_FA26_FE_228696": [
-    {
-      "number": 1,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "We discussed three types of matrix organizations, they are:",
-      "options": {
-        "A": "Light, Medium and Heavy",
-        "B": "Weak, Medium Strength and Strong",
-        "C": "Weak, Balanced and Strong",
-        "D": "Light, Mid-strength and Strong"
-      },
-      "answer": [
-        "C"
-      ],
-      "explanation": "The three types of matrix organizations are Weak Matrix, Balanced Matrix, and Strong Matrix."
-    },
-    {
-      "number": 2,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: The Forward Pass is used through the activities to determine the critical path & available float of a project.",
-      "options": {
-        "A": "True",
-        "B": "False 0/0 Em"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "Both the forward pass and the backward pass are required to determine the critical path and available float (slack)."
-    },
-    {
-      "number": 3,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: A Project is defined as being unique and temporary, has an expected output and limited resources.",
-      "options": {
-        "A": "True",
-        "B": "False"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "A project is temporary, unique, has an expected output/objective, and operates with limited resources."
-    },
-    {
-      "number": 4,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Which of the following best describes a project management plan?",
-      "options": {
-        "A": "A printout from project management software",
-        "B": "A bar chart",
-        "C": "Scope, risk, resource, and other management plan",
-        "D": "A project schedule"
-      },
-      "answer": [
-        "C"
-      ],
-      "explanation": "The project management plan is a comprehensive document that integrates all subsidiary management plans (scope, schedule, cost, quality, resource, communications, risk, procurement, stakeholder)."
-    },
-    {
-      "number": 5,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Which one is not mentioned explicitly in the three components of the triple constraints.",
-      "options": {
-        "A": "Scope",
-        "B": "Quality",
-        "C": "Cost",
-        "D": "Time"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "The traditional triple constraint consists of Scope, Time, and Cost (Quality is not one of the three)."
-    },
-    {
-      "number": 6,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "A project manager has little project experience, but she has been assigned as the project manager of a new project. Because she will be working in a matrix organization to complete her project, she can expect communications to be",
-      "options": {
-        "A": "Simple",
-        "B": "Open and accurate",
-        "C": "Complex",
-        "D": "Hard to automate"
-      },
-      "answer": [
-        "C"
-      ],
-      "explanation": "In a matrix organization, dual reporting lines make communication complex."
-    },
-    {
-      "number": 7,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Your Schedule Performance Index (SPI) is greater than 1 means you are:",
-      "options": {
-        "A": "on schedule.",
-        "B": "behind schedule.",
-        "C": "ahead of schedule."
-      },
-      "answer": [
-        "C"
-      ],
-      "explanation": "SPI = EV / PV. When SPI > 1.0, more work has been accomplished than planned, meaning the project is ahead of schedule."
-    },
-    {
-      "number": 8,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "The project sponsor has just signed the project charter. What is the next thing to do?",
-      "options": {
-        "A": "Begin to complete work package",
-        "B": "Validate scope",
-        "C": "Start integrated change control",
-        "D": "Start to create management plans"
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "After the Project Charter is signed (Initiating), the project moves into Planning to create management plans."
-    },
-    {
-      "number": 9,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: The Fast Tracking is the approach to re-plan the work and try to perform more overlapping sequential activities to be in parallel",
-      "options": {
-        "A": "True",
-        "B": "False"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Fast Tracking overlaps sequential activities in parallel to compress the schedule."
-    },
-    {
-      "number": 10,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: Your role as the project manager during quality control is to implement the quality management plan using the appropriate tools and techniques, in order to ensure that work is being performed according to required quality standards.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "True."
-    },
-    {
-      "number": 11,
-      "type": "multi",
-      "instruction": "(Choose 2 answers)",
-      "question": "A cost can be either direct or indirect. Which of the following statements are correct ?",
-      "options": {
-        "A": "Direct costs: These costs are directly attributable to the work on the project. Examples are team wages, team travel and recognition expenses, and costs of material used on the project.",
-        "B": "Indirect costs: These costs are overhead items or costs incurred for the benefit of more than one project. Examples include taxes, fringe benefits, and janitorial services",
-        "C": "Indirect costs: These costs are directly attributable to the work on the project. Examples are team wages, team travel and recognition expenses, and costs of material used on the project.",
-        "D": "Direct costs: These costs are overhead items or costs incurred for the benefit of more than one project. Examples include taxes, fringe benefits, and janitorial services"
-      },
-      "answer": [
-        "A",
-        "B"
-      ],
-      "explanation": "Direct costs are directly attributable to project work; indirect costs are overhead items shared across multiple projects."
-    },
-    {
-      "number": 12,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Consider a scenario in which you learn that your project is running two weeks behind schedule. How would you know if it is acceptable to be two weeks late?",
-      "options": {
-        "A": "Ask your executive management team",
-        "B": "If the schedule baseline shows you are two weeks late, then itis not acceptable",
-        "C": "Ifthe team tells you the work cannot be completes any earlier than itis acceptable",
-        "D": "Your variance thresholds should be documented in your project management pian, look there for guidance."
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "Control/variance thresholds are documented in the project management plan (specifically the schedule management plan)."
-    },
-    {
-      "number": 13,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Given Cm is the most likely of the estimated cost, Co is the optimistic value and Cp is the pessimistic one. The PERT (Program Evaluation and Review Technique) analysis calculates the expected cost (Ce) using which of the weighted average of these three estimates?",
-      "options": {
-        "A": "Ce = (Co + 4*Cm + Cp)/6",
-        "B": "Ce = (Cm + 4*Cp + Co)/6",
-        "C": "Ce = (Cp + 4*Co + Cm)/6",
-        "D": "Ce = (Co + Cm + Cp)/3"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Standard PERT Beta distribution expected value formula: (Optimistic + 4*Most Likely + Pessimistic) / 6."
-    },
-    {
-      "number": 14,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Which one is correct view of conflict?",
-      "options": {
-        "A": "Caused by troublemakers",
-        "B": "Always bad",
-        "C": "Natural result of change",
-        "D": "Must be suppressed lesen"
-      },
-      "answer": [
-        "C"
-      ],
-      "explanation": "In modern project management, conflict is viewed as inevitable and a natural result of change and differing perspectives, which can be managed constructively."
-    },
-    {
-      "number": 15,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: Product quality focuses on the goods and services.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "Verified from image Đáp án: B"
-    },
-    {
-      "number": 16,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Two team members disagree on how to solve a project issue. They express their disagreement and then engage in a professional debate. This is an example of:",
-      "options": {
-        "A": "Unrealistic conflict.",
-        "B": "Unproductive conflict",
-        "C": "Healthy conflict.",
-        "D": "Unhealthy conflict"
-      },
-      "answer": [
-        "C"
-      ],
-      "explanation": "Professional debate over how to solve a project issue is an example of healthy conflict."
-    },
-    {
-      "number": 17,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: The Process Improvement Plan is a component of the project management plan that details how project management and development processes are to be analyzed in order to identify how to reduce their value.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "The Process Improvement Plan analyzes processes to *increase* (not reduce) their value."
-    },
-    {
-      "number": 18,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Which one of these is not the major source of conflict that a project manager may influence?",
-      "options": {
-        "A": "Project cost",
-        "B": "Personality conflict",
-        "C": "Project charter",
-        "D": "Project schedule"
-      },
-      "answer": [
-        "C"
-      ],
-      "explanation": "Project charter is not a major source of conflict (unlike cost, schedule, priorities, resources, personality)."
-    },
-    {
-      "number": 19,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Which one of these is not the approaches to conflict discussed in the Project Human Resources Management Lesson?",
-      "options": {
-        "A": "Confronting",
-        "B": "Compromising",
-        "C": "Smoothing",
-        "D": "Forcing",
-        "E": "Avoiding",
-        "F": "Communicating"
-      },
-      "answer": [
-        "F"
-      ],
-      "explanation": "The five standard conflict resolution approaches are Confronting, Compromising, Smoothing, Forcing, and Avoiding (not Communicating)."
-    },
-    {
-      "number": 20,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "When you use the RACI or Responsible, Accountable, Consult, Inform version of the RAM, those responsible persons are:",
-      "options": {
-        "A": "Providing subject matter expertise",
-        "B": "Supervising the work",
-        "C": "Not completing the work",
-        "D": "Completing the work"
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "Verified from image Đáp án: D"
-    },
-    {
-      "number": 21,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "In Earned Value Management Technique, you can compute the Schedule Performance Index (SPI) by applying which of following formula?",
-      "options": {
-        "A": "SPI = EV / PV",
-        "B": "SPI = SV / PV",
-        "C": "SPI = CV / PV",
-        "D": "SPI = AC / PV"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Schedule Performance Index (SPI) is defined as Earned Value divided by Planned Value: SPI = EV / PV."
-    },
-    {
-      "number": 22,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "You are beginning to staff your project. Which of the following will NOT be used in developing and/or communicating roles and responsibilities?",
-      "options": {
-        "A": "WBS",
-        "B": "Pareto chart",
-        "C": "Responsibility Assignment Matrix",
-        "D": "Organization chart"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "A Pareto chart is a quality control tool used to identify the most significant causes of defects, not for defining roles and responsibilities."
-    },
-    {
-      "number": 23,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Scope creep results in all of the followings, except:",
-      "options": {
-        "A": "Completion delays",
-        "B": "Escalation of costs",
-        "C": "Increases in project complexity",
-        "D": "Decreases in project complexity"
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "Scope creep causes delays, cost escalation, and increased (not decreased) project complexity."
-    },
-    {
-      "number": 24,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Your project had a team of which consists of yourself, a tester, five developers and a communicator. As the project is behind schedule so one more developer has been assigned to your team. How many communication channels increased on your team?",
-      "options": {
-        "A": "8",
-        "B": "9",
-        "C": "28",
-        "D": "36"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Initial team N=8 (28 channels). New team N=9 (36 channels). Increase = 36 - 28 = 8 channels."
-    },
-    {
-      "number": 25,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: Authority means you have the right to apply resources, make decisions and give approvals",
-      "options": {
-        "A": "False",
-        "B": "True wo Em"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "Authority is the right to apply project resources, expend funds, make decisions, or give approvals."
-    },
-    {
-      "number": 26,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: Effective project communication management creates a bridge between stakeholders based on a shared understanding of the project and the ongoing sharing of information needed for its success.",
-      "options": {
-        "A": "True",
-        "B": "False"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Effective project communication management builds a shared understanding and bridges stakeholders."
-    },
-    {
-      "number": 27,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "During which part of the project management process is the Project Scope Statement created?",
-      "options": {
-        "A": "Initiating",
-        "B": "Planning",
-        "C": "Executing",
-        "D": "Monitoring and Controlling",
-        "E": "Closing"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "The Project Scope Statement is created during the Planning process group (Define Scope)."
-    },
-    {
-      "number": 28,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "The definition of a stakeholder includes:",
-      "options": {
-        "A": "People and organizations that are not impacted by your project. 2",
-        "B": "Organizations impacted by your project but not people, they are all part of the impacted organizations.",
-        "C": "The people or organizations that are positively or negatively impacted by your project.",
-        "D": "People who are impacted by your project, but not organizations impacted by your project."
-      },
-      "answer": [
-        "C"
-      ],
-      "explanation": "Stakeholders are individuals, groups, or organizations that may affect, be affected by, or perceive themselves to be affected by a project."
-    },
-    {
-      "number": 29,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: If \"develop online modules\" must be 100% completed before \"review online modules” can begin, that is called a finish to start relationship.",
-      "options": {
-        "A": "True",
-        "B": "False"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Finish-to-Start (FS) means the predecessor must finish before the successor can start."
-    },
-    {
-      "number": 30,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "If a stakeholder has high interest and high power then as the project manager you:",
-      "options": {
-        "A": "Can try to move them to be low interest and low power so that they do not take up too much of your time.",
-        "B": "Can try to move them to be high interest and low power so they do not get in your way.",
-        "C": "Focus your time and attention on them, they are very impactful to your project and you want to keep them engaged and positive.",
-        "D": "Can ignore them, they are as you need them to be."
-      },
-      "answer": [
-        "C"
-      ],
-      "explanation": "High Power / High Interest stakeholders must be Managed Closely (keep engaged and positive)."
-    },
-    {
-      "number": 31,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Identify the five engagement levels of stakeholders:",
-      "options": {
-        "A": "Unaware, resistant, strong-willed, supportive, leading",
-        "B": "Unaware, resistant, neutral, supportive, leading",
-        "C": "Unaware, resistant, strong-willed, supportive, sponsor",
-        "D": "Unaware, resistant, neutral, supportive, oblivious"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "The five stakeholder engagement levels in PMBOK are Unaware, Resistant, Neutral, Supportive, and Leading."
-    },
-    {
-      "number": 32,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "To manage a project effectively, work should be broken down into small pieces. Which of the following does not describe how far to decompose the work?",
-      "options": {
-        "A": "Until it has a meaningful conclusion",
-        "B": "Until it cannot be logically subdivided further",
-        "C": "Until it can be done by one person",
-        "D": "Until it can be realistically estimated Br Exam"
-      },
-      "answer": [
-        "C"
-      ],
-      "explanation": "Verified from image Đáp án: C"
-    },
-    {
-      "number": 33,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Your stakeholder register should not contain",
-      "options": {
-        "A": "Identification information",
-        "B": "Assessment information",
-        "C": "Stakeholder classification",
-        "D": "Scope information"
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "The stakeholder register contains identification information, assessment information, and stakeholder classification, not detailed scope information."
-    },
-    {
-      "number": 34,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "During status review meetings to evaluate project performance and progress, which report is NOT preferred to use?",
-      "options": {
-        "A": "Status report",
-        "B": "Progress report",
-        "C": "Forecasting report",
-        "D": "Test report"
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "Status, Progress, and Forecasting reports are used in status review meetings; Test report is not."
-    },
-    {
-      "number": 35,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "To calculate late finish (LF) and late start (LS) perform a:",
-      "options": {
-        "A": "Critical pass",
-        "B": "Backward pass",
-        "C": "Forward pass",
-        "D": "Lateral pass"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "Verified from image Đáp án: B"
-    },
-    {
-      "number": 36,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: Once you plan for managing risks, you are not finished. Risk management is an ongoing process.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "Risk management is iterative and continues throughout the entire project lifecycle."
-    },
-    {
-      "number": 37,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "If the response you choose is to share a risk this means that:",
-      "options": {
-        "A": "You actively do not consider the risk but establish contingency plan.",
-        "B": "You add steps to your plans to make certain the opportunity is captured.",
-        "C": "You change your plan so that another party will be responsible for a partial amount of ownership of the opportunity.",
-        "D": "You create your plan to increase the probability and/or the impact of the opportunity."
-      },
-      "answer": [
-        "C"
-      ],
-      "explanation": "Sharing a positive risk (opportunity) allocates partial ownership to a third party best able to capture it."
-    },
-    {
-      "number": 38,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "The network diagram can be used to:",
-      "options": {
-        "A": "Control the cost performance of the project",
-        "B": "Show project schedule performance over time",
-        "C": "Identify project resource requirements",
-        "D": "Help to identify riskier activities",
-        "E": "Help to justify project quality metrics"
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "A network diagram helps identify critical and near-critical (riskier) activities."
-    },
-    {
-      "number": 39,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Lateral communication is communication to/from",
-      "options": {
-        "A": "Your subordinates.",
-        "B": "Your functional management",
-        "C": "Your line management.",
-        "D": "Your peers"
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "Lateral communication is horizontal communication to/from peers."
-    },
-    {
-      "number": 40,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Which of the following is the most correct statement regarding management and contingency reserves?",
-      "options": {
-        "A": "Both of them are included into the cost budget of the project.",
-        "B": "Both of them are not included into the cost budget of the project.",
-        "C": "Management reserve is included into the cost budget but contingency reserve is not.",
-        "D": "Contingency reserve is included into the cost budget but management reserve is not."
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "Contingency reserve is included in the cost baseline/budget managed by the PM, whereas management reserve is held outside the cost baseline."
-    },
-    {
-      "number": 41,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: A positive risk is an opportunity; a negative risk is a threat",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "A positive risk is an opportunity and a negative risk is a threat."
-    },
-    {
-      "number": 42,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "When you and your team know that a negative risk has a high likelihood of occurring and it will be very impactful if it does",
-      "options": {
-        "A": "You should not document the risk; it will upset your stakeholders.",
-        "B": "You should develop a response to handle this risk.",
-        "C": "You should all hope this risk does not occur.",
-        "D": "You should wait a few weeks and see what changes."
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "High-probability, high-impact negative risks require proactive risk response planning."
-    },
-    {
-      "number": 43,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "You are preparing an estimate of the cost for an IT system expansion for a new branch office location. It is a very similar to the IT system expansion undertaken for a branch office that opened six months ago. Which technique might you use if you are pushed for a quick estimate?",
-      "options": {
-        "A": "Analogous",
-        "B": "Bottom-up",
-        "C": "Parametric",
-        "D": "Probabilistic"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Analogous estimating uses historical data from a similar previous project for a quick estimate."
-    },
-    {
-      "number": 44,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Which of the following action should not include in the Scope Management Plan?",
-      "options": {
-        "A": "Prepare a project scope statement based upon the project charter.",
-        "B": "Enable the creation and maintenance of the project work breakdown structure (WBS).",
-        "C": "Define how formal verification and acceptance of the completed project deliverables will be accomplished.",
-        "D": "Control how requests for changes to the project scope will be processed.",
-        "E": "Define how to identify and manage triple constraints."
-      },
-      "answer": [
-        "E"
-      ],
-      "explanation": "Managing triple constraints (cost/schedule/scope together) is part of overall project integration, not the Scope Management Plan."
-    },
-    {
-      "number": 45,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: Performing quality assurance within the context of a project involves applying the planned, systematic quality activities to ensure that the project correctly employs all processes needed to meet project objectives and product requirements.",
-      "options": {
-        "A": "False",
-        "B": "True Br i(EXaln"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "Quality assurance applies planned, systematic quality activities to ensure the project uses all processes needed to meet requirements."
-    },
-    {
-      "number": 46,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "The WBS is used to derive all but one of the following:",
-      "options": {
-        "A": "The project schedule baseline",
-        "B": "The business need for the project",
-        "C": "The project cost performance baseline",
-        "D": "The activity list"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "The business need is defined before initiating the project (in the business case/charter), not derived from the WBS."
-    },
-    {
-      "number": 47,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "You just came from a meeting with one of your project stakeholders, he knew about your project and was not against it, but did not seem to be particularly interested in it either. How would you classify him?",
-      "options": {
-        "A": "Supportive",
-        "B": "Neutral",
-        "C": "Unaware",
-        "D": "Resistant 20 Em"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "Verified from image Đáp án: B"
-    },
-    {
-      "number": 48,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "The discipline of quality management complements the discipline of project management. Both recognize the importance of:",
-      "options": {
-        "A": "Customer satisfaction, prevention over inspection, continuous improvement, and management responsibility",
-        "B": "Company satisfaction, prevention over inspection, continuous improvement, and management responsibility",
-        "C": "Customer satisfaction, prevention over inspection, continuous improvement, and project manager's responsibility",
-        "D": "Customer satisfaction, inspection over prevention, continuous improvement, and management responsibility",
-        "E": "Customer satisfaction, prevention over inspection, continuous improvement, and project team responsibility",
-        "F": "Customer satisfaction, inspection over prevention, continuous improvement, and project team responsibility"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Both disciplines emphasize customer satisfaction, prevention over inspection, continuous improvement, and management responsibility."
-    },
-    {
-      "number": 49,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "You have a project to build a new fence. The fence will form a square. Each side is to take one day to build, and $1,000 has been budgeted per side. The sides are planned to be completed one after the other. Today is the end of day 3. Using the following project status chart to calculate project current PV.",
-      "options": {
-        "A": "PV = $3,000",
-        "B": "PV = $3,100",
-        "C": "PV = $2,500",
-        "D": "PV = $3,250",
-        "E": "PV = $2,650",
-        "F": "PV = $2,200"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "At the end of day 3, three sides (Day 1, Day 2, Day 3) were planned to be completed at $1,000 per side. Planned Value (PV) = 3 * $1,000 = $3,000."
-    },
-    {
-      "number": 50,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: The term resources only refers to people, it does not include money or materials or equipment.",
-      "options": {
-        "A": "True",
-        "B": "False"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "Resources include people, equipment, materials, facilities, and funding—not just people."
-    }
-  ],
+],
   "PMG201c_ALL_TRUE_FALSE": [
     {
       "number": 1,
