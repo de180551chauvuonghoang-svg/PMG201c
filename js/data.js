@@ -406,9 +406,9 @@ const APP_DATA = {
     },
     {
       "id": "PMG201c_ALL_CALC",
-      "title": "🔢 ĐỀ TÍNH TOÁN: Toàn Bộ 29 Câu Tính Số & Công Thức",
+      "title": "🔢 ĐỀ TÍNH TOÁN: Toàn Bộ 22 Câu Tính Số & Công Thức",
       "folder": "FE",
-      "totalQuestions": 29,
+      "totalQuestions": 22,
       "questions": [
               "PMG201c_FA26_FE_228696/Cau_49.webp",
               "PMG201c_SP26_FE_6358/Cau_04.webp",
@@ -431,14 +431,7 @@ const APP_DATA = {
               "PMG201c_SU26_RE_7305/Cau_50.webp",
               "PMG201c_SP26_FE_6358/Cau_37.webp",
               "PMG201c_FA26_FE_228696/Cau_13.webp",
-              "PMG201c_SU26_RE_7305/Cau_48.webp",
-              "PMG201c_FA26_FE_228696/Cau_35.webp",
-              "PMG201c_SP26_RE_6506/Cau_15.webp",
-              "PMG201c_FA25_FE_5632/Cau_16.webp",
-              "PMG201c_SU26_RE_7305/Cau_17.webp",
-              "PMG201c_SP26_FE_6358/Cau_19.webp",
-              "PMG201c_SU26_FE_7251/Cau_15.webp",
-              "PMG201c_SP2025_C2FE_3821/Cau_19.webp"
+              "PMG201c_SU26_RE_7305/Cau_48.webp"
       ]
     },
     {
