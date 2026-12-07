@@ -1576,7 +1576,8 @@ Roles: PM (Project Manager), BA (Business Analyst), DEV (Developers), QA (Tester
     // Custom Practice Subset (Wrong / Flagged / All)
     if (elements.fePracticeSubsetSelect) {
       elements.fePracticeSubsetSelect.addEventListener('change', () => {
-        setPracticeSubset(elements.fePracticeSubsetSelect.value, false);
+        const val = elements.fePracticeSubsetSelect.value;
+        setPracticeSubset(val, val !== 'all');
       });
     }
 
@@ -2502,13 +2503,18 @@ Roles: PM (Project Manager), BA (Business Analyst), DEV (Developers), QA (Tester
     const exam = APP_DATA.feExams.find(e => e.id === state.feExamId);
     if (!exam) return;
 
-    state.fePracticeSubset = subset;
-    if (elements.fePracticeSubsetSelect) {
-      elements.fePracticeSubsetSelect.value = subset;
+    const total = exam.questions.length;
+    const all = Array.from({ length: total }, (_, i) => i);
+    let matchedSubset = all;
+    if (subset === 'wrong') {
+      matchedSubset = all.filter(i => state.feExamResults[state.feExamId]?.[i] === 'wrong');
+    } else if (subset === 'flagged') {
+      matchedSubset = all.filter(i => !!state.feFlags[state.feExamId]?.[i]);
+    } else if (subset === 'wrong_flagged') {
+      matchedSubset = all.filter(i => state.feExamResults[state.feExamId]?.[i] === 'wrong' || !!state.feFlags[state.feExamId]?.[i]);
     }
 
-    const active = getActiveQuestionIndices();
-    if (subset !== 'all' && active.length === 0) {
+    if (subset !== 'all' && matchedSubset.length === 0) {
       showToast('Hiện chưa có câu nào trong nhóm này!', 'info');
       state.fePracticeSubset = 'all';
       if (elements.fePracticeSubsetSelect) elements.fePracticeSubsetSelect.value = 'all';
@@ -2517,13 +2523,26 @@ Roles: PM (Project Manager), BA (Business Analyst), DEV (Developers), QA (Tester
       return;
     }
 
-    // Optional: Reset answers for wrong questions so user can re-attempt cleanly
-    if (resetAnswersForTarget && subset === 'wrong') {
+    state.fePracticeSubset = subset;
+    if (elements.fePracticeSubsetSelect) {
+      elements.fePracticeSubsetSelect.value = subset;
+    }
+
+    const active = matchedSubset;
+
+    // Reset answers for target questions (wrong / flagged / wrong_flagged) so user can re-attempt cleanly
+    if (resetAnswersForTarget && subset !== 'all') {
+      if (!state.feAnswers[state.feExamId]) state.feAnswers[state.feExamId] = {};
       active.forEach(idx => {
         delete state.feAnswers[state.feExamId][idx];
       });
       saveFEPersistence();
-      showToast(`Đã làm mới ${active.length} câu sai để bạn tự chọn lại từ đầu!`, 'info');
+      const labelMap = {
+        wrong: 'câu sai',
+        flagged: 'câu đánh dấu',
+        wrong_flagged: 'câu sai & đánh dấu'
+      };
+      showToast(`Đã reset đáp án ${active.length} ${labelMap[subset] || 'câu'} để bạn chọn lại từ đầu!`, 'info');
     }
 
     // Switch to first item in active subset if current is not in it
@@ -3057,7 +3076,7 @@ Roles: PM (Project Manager), BA (Business Analyst), DEV (Developers), QA (Tester
     if (btnFlagged) {
       btnFlagged.addEventListener('click', () => {
         elements.submitModal.classList.remove('active');
-        setPracticeSubset('flagged', false);
+        setPracticeSubset('flagged', true);
       });
     }
 
@@ -3065,7 +3084,7 @@ Roles: PM (Project Manager), BA (Business Analyst), DEV (Developers), QA (Tester
     if (btnCombined) {
       btnCombined.addEventListener('click', () => {
         elements.submitModal.classList.remove('active');
-        setPracticeSubset('wrong_flagged', false);
+        setPracticeSubset('wrong_flagged', true);
       });
     }
 
