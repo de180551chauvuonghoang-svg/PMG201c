@@ -6423,17 +6423,17 @@ const FE_QUESTIONS_TEXT = {
       "number": 14,
       "type": "single",
       "instruction": "(Choose 1 answer)",
-      "question": "If \"review online modules\" needs to begin before \"develop online modules” can finish, that is called a:",
+      "question": "If \"develop online modules\" needs to begin before \"review online modules\" can begin, that is called a:",
       "options": {
-        "A": "Finish to start relationship. 2",
+        "A": "Finish to start relationship.",
         "B": "Start to finish relationship.",
         "C": "Finish to finish relationship.",
         "D": "Start to start relationship."
       },
       "answer": [
-        "B"
+        "D"
       ],
-      "explanation": "Verified from image Đáp án: B"
+      "explanation": "Start-to-Start (SS): \"develop online modules\" must BEGIN before \"review online modules\" can BEGIN. (D)"
     },
     {
       "number": 15,
