@@ -21957,11 +21957,9 @@ const FE_QUESTIONS_TEXT = {
         "imagePath": "PMG201c_FA2024_FE_3127/Cau_20.webp",
         "sourceExam": "PMG201c_FA2024_FE_3127",
         "sourceIndex": 20
-    }
-],
-  "PMG201c_ALL_FORMULAS": [
+    },
     {
-        "number": 1,
+        "number": 16,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "In Earned Value Management Technique, you can compute the Schedule Performance Index (SPI) by applying which of following formula?",
@@ -21980,7 +21978,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 21
     },
     {
-        "number": 2,
+        "number": 17,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "In Earned Value Management Technique, you can compute the Cost Performance Index (CPI) by applying which of following formula?",
@@ -21999,7 +21997,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 50
     },
     {
-        "number": 3,
+        "number": 18,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "In Earned Value Management Technique, you can compute the Schedule Variance (SV) by applying which of following formula?",
@@ -22018,7 +22016,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 50
     },
     {
-        "number": 4,
+        "number": 19,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "In Earned Value Management Technique, you can compute the Cost Variance (CV) by applying which of following formula?",
@@ -22037,7 +22035,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 50
     },
     {
-        "number": 5,
+        "number": 20,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "In Earned Value Management Technique, you can compute the Estimate To Completion (ETC) by applying which of following formula? (Notes: EAC: Estimate At Completion)",
@@ -22057,7 +22055,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 37
     },
     {
-        "number": 6,
+        "number": 21,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "Given Cm is the most likely of the estimated cost, Co is the optimistic value and Cp is the pessimistic one. The PERT (Program Evaluation and Review Technique) analysis calculates the expected cost (Ce) using which of the weighted average of these three estimates?",
@@ -22076,7 +22074,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 13
     },
     {
-        "number": 7,
+        "number": 22,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "Given Tm is the most likely of the estimated duration of the activity, To is the optimistic value and Tp is the pessimistic one. The PERT (Program Evaluation and Review Technique) analysis calculates the expected activity duration (Te) using which of the weighted average of these three estimates?",
@@ -22095,7 +22093,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 48
     },
     {
-        "number": 8,
+        "number": 23,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "To calculate late finish (LF) and late start (LS) perform a:",
@@ -22114,7 +22112,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 35
     },
     {
-        "number": 9,
+        "number": 24,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "To calculate early finish (EF) of an activity, you will:",
@@ -22133,7 +22131,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 15
     },
     {
-        "number": 10,
+        "number": 25,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "To calculate late start (LS) of an activity, you will:",
@@ -22152,7 +22150,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 16
     },
     {
-        "number": 11,
+        "number": 26,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "To calculate early start (ES) of an activity which has only one predecessor, you will",
@@ -22171,7 +22169,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 17
     },
     {
-        "number": 12,
+        "number": 27,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "To calculate early start (ES) of an activity which has more than one immediate predecessors, you will",
@@ -22190,7 +22188,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 19
     },
     {
-        "number": 13,
+        "number": 28,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "To calculate late finish (LF) of an activity which has only one successor, you will",
@@ -22209,7 +22207,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 15
     },
     {
-        "number": 14,
+        "number": 29,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "To calculate late finish (LF) of an activity which has more than one successor, you will",
