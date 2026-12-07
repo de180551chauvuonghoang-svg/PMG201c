@@ -21437,3 +21437,18 @@ const FE_QUESTIONS_TEXT = {
     }
   ]
 };
+
+function getFEQuestionText(examId, index) {
+  if (!FE_QUESTIONS_TEXT) return null;
+  const exam = FE_QUESTIONS_TEXT[examId];
+  if (!exam || !exam[index]) {
+    const fallback = FE_QUESTIONS_TEXT['default_pmg201c'];
+    if (fallback && fallback[index]) return fallback[index];
+    return null;
+  }
+  return exam[index];
+}
+
+function hasFEExamText(examId) {
+  return !!(FE_QUESTIONS_TEXT && FE_QUESTIONS_TEXT[examId] && FE_QUESTIONS_TEXT[examId].length > 0);
+}

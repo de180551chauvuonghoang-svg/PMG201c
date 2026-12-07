@@ -1953,6 +1953,10 @@ Roles: PM (Project Manager), BA (Business Analyst), DEV (Developers), QA (Tester
     }
 
     elements.feQuestionNumber.textContent = qIndex + 1;
+    const totalLabel = document.getElementById('feTotalQuestionsLabel');
+    if (totalLabel) totalLabel.textContent = `/ ${totalQ}`;
+    const paletteTitle = document.getElementById('fePaletteTitle');
+    if (paletteTitle) paletteTitle.textContent = `Bảng Câu Hỏi (${totalQ} Câu)`;
     elements.feQuestionImage.src = imagePath;
     elements.feQuestionImage.alt = `Câu ${qIndex + 1}`;
 
