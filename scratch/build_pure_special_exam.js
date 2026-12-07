@@ -611,8 +611,8 @@ fs.writeFileSync('js/fe_questions.js', feJs, 'utf8');
 console.log('Updated js/fe_questions.js successfully.');
 
 // Now generate meo_nho_cum_cau_hoi_fe.md
-let mdContent = `# BẢNG TỔNG HỢP MẸO NHỚ 18 CỤM CÂU HỎI FE DỄ NHẦM LẪN (PMG201c)
-> **Dành cho sinh viên ôn thi FE PMG201c**: Tổng hợp đầy đủ **18 Cụm câu hỏi** có **bộ đáp án giống nhau nhưng câu hỏi khác nhau thì đáp án sẽ khác nhau**. Toàn bộ 50 câu này đã được tích hợp thành **⭐ ĐỀ ĐẶC BIỆT: 50 Câu Mẹo Nhớ Cụm Dễ Nhầm** trên hệ thống thi thử (riêng Câu 23 đã được bỏ qua không tính điểm).
+let mdContent = `# BẢNG TỔNG HỢP MẸO NHỚ 19 CỤM CÂU HỎI FE DỄ NHẦM LẪN (PMG201c)
+> **Dành cho sinh viên ôn thi FE PMG201c**: Tổng hợp đầy đủ **19 Cụm câu hỏi** có **bộ đáp án giống nhau nhưng câu hỏi khác nhau thì đáp án sẽ khác nhau**. Toàn bộ 55 câu này đã được tích hợp thành **⭐ ĐỀ ĐẶC BIỆT: 55 Câu Mẹo Nhớ Cụm Dễ Nhầm** trên hệ thống thi thử (riêng Câu 23 đã được bỏ qua không tính điểm).
 
 ---
 
