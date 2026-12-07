@@ -22293,6 +22293,645 @@ const FE_QUESTIONS_TEXT = {
       "sourceExam": "PMG201c_SU26_FE_7251",
       "sourceIndex": 40
     }
+  ],
+  "PMG201c_ALL_CALC": [
+    {
+      "number": 1,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "You have a project to build a new fence. The fence will form a square. Each side is to take one day to build, and $1,000 has been budgeted per side. The sides are planned to be completed one after the other. Today is the end of day 3. Using the following project status chart to calculate project current PV.",
+      "options": {
+        "A": "PV = $3,000",
+        "B": "PV = $3,100",
+        "C": "PV = $2,500",
+        "D": "PV = $3,250",
+        "E": "PV = $2,650",
+        "F": "PV = $2,200"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📐 [EVM Hàng rào - PV]: Cuối ngày 3, theo kế hoạch xong 3 cạnh × $1,000 = $3,000.\n• Nguồn đề gốc: FA26 FE 228696 (Câu 49)",
+      "imagePath": "PMG201c_FA26_FE_228696/Cau_49.webp",
+      "sourceExam": "PMG201c_FA26_FE_228696",
+      "sourceIndex": 49
+    },
+    {
+      "number": 2,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "You have a project to build a new fence. The fence will form a square. Each side is to take one day to build, and $1,000 has been budgeted per side. The sides are planned to be completed one after the other. Today is the end of day 3. Using the following project status chart to calculate project current BAC:",
+      "options": {
+        "A": "BAC = $2,500",
+        "B": "BAC = $2,200",
+        "C": "BAC = $3,100",
+        "D": "BAC = $4,000",
+        "E": "BAC = $3,250",
+        "F": "BAC = $3,000"
+      },
+      "answer": [
+        "D"
+      ],
+      "explanation": "📐 [EVM Hàng rào - BAC]: Tổng ngân sách 4 cạnh × $1,000 = $4,000.\n• Nguồn đề gốc: SP26 FE 6358 (Câu 4)",
+      "imagePath": "PMG201c_SP26_FE_6358/Cau_04.webp",
+      "sourceExam": "PMG201c_SP26_FE_6358",
+      "sourceIndex": 4
+    },
+    {
+      "number": 3,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "You have a project to build a new fence. The fence will form a square. Each side is to take one day to build, and $1,000 has been budgeted per side. The sides are planned to be completed one after the other. Today is the end of day 3.\nUsing the following project status chart to calculate project current CV:\n(Table: Side 1: Complete, spent $1,000; Side 2: Complete, spent $900; Side 3: 50% done, spent $600; Side 4: 75% done, spent $600)",
+      "options": {
+        "A": "CV = $150",
+        "B": "CV = $250",
+        "C": "CV = $100",
+        "D": "CV = $200",
+        "E": "CV = $50",
+        "F": "CV = $300"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📐 [EVM Hàng rào Bảng A - CV]: EV = (1 + 1 + 0.5 + 0.75)×1000 = $3,250; AC = 1000+900+600+600 = $3,100 ➔ CV = EV - AC = +$150.\n• Nguồn đề gốc: SU25 FE 4759 (Câu 49)",
+      "imagePath": "PMG201c_SU25_FE_4759/Cau_49.webp",
+      "sourceExam": "PMG201c_SU25_FE_4759",
+      "sourceIndex": 49
+    },
+    {
+      "number": 4,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "You have a project to build a new fence. The fence will form a square. Each side is to take one day to build, and $1,000 has been budgeted per side. The sides are planned to be completed one after the other. Today is the end of day 3. Using the following project status chart to calculate project current SV:\n(Side 1: Complete, spent $1,000; Side 2: Complete, spent $900; Side 3: 50% done, spent $600; Side 4: 75% done, spent $600)",
+      "options": {
+        "A": "SV = $250",
+        "B": "SV = $300",
+        "C": "SV = $150",
+        "D": "SV = $200",
+        "E": "SV = $50",
+        "F": "SV = $100"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📐 [EVM Hàng rào Bảng A - SV]: EV = $3,250; PV = $3,000 ➔ SV = EV - PV = +$250.\n• Nguồn đề gốc: FESP24 1814 (Câu 35)",
+      "imagePath": "PMG201c_FESP24_1814/Cau_35.webp",
+      "sourceExam": "PMG201c_FESP24_1814",
+      "sourceIndex": 35
+    },
+    {
+      "number": 5,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "You have a project to build a new fence. The fence will form a square. Each side is to take one day to build, and $1,000 has been budgeted per side. The sides are planned to be completed one after the other. Today is the end of day 3. Using the following project status chart to calculate project current CV: [Status at End of Day 3: - Side 1: Complete, spent $1,000 - Side 2: Complete, spent $1,200 - Side 3: 50% done, spent $600 - Side 4: Not yet started]",
+      "options": {
+        "A": "CV = -$500",
+        "B": "CV = -$300",
+        "C": "CV = -$200",
+        "D": "CV = $200",
+        "E": "CV = $500",
+        "F": "CV = $300"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📐 [EVM Hàng rào Bảng B (Cạnh 4 chưa làm) - CV]: EV = (1+1+0.5+0)×1000 = $2,500; AC = 1000+1200+600 = $2,800 ➔ CV = 2500 - 2800 = -$300.\n• Nguồn đề gốc: FA25 FE 5632 (Câu 49)",
+      "imagePath": "PMG201c_FA25_FE_5632/Cau_49.webp",
+      "sourceExam": "PMG201c_FA25_FE_5632",
+      "sourceIndex": 49
+    },
+    {
+      "number": 6,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "You have a project to build a new fence. The fence will form a square. Each side is to take one day to build, and $1,000 has been budgeted per side. The sides are planned to be completed one after the other. Today is the end of day 3. Using the following project status chart to calculate project current SV:",
+      "options": {
+        "A": "SV = -$500",
+        "B": "SV = -$300",
+        "C": "SV = -$200",
+        "D": "SV = $200",
+        "E": "SV = $500",
+        "F": "SV = $300"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📐 [EVM Hàng rào Bảng B (Cạnh 4 chưa làm) - SV]: EV = $2,500; PV = $3,000 ➔ SV = 2500 - 3000 = -$500.\n• Nguồn đề gốc: SU26 FE 7251 (Câu 49)",
+      "imagePath": "PMG201c_SU26_FE_7251/Cau_49.webp",
+      "sourceExam": "PMG201c_SU26_FE_7251",
+      "sourceIndex": 49
+    },
+    {
+      "number": 7,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "A project manager is currently managing a manufacturing process improvement project that will be completed in five phases. The project manager has prepared the following status chart of the project by the end of 10/31. Based on the information provided, what is the actual cost of the project? [Status Chart at 10/31: - Define: Planned Value = $2,000, Actual Cost = $2,100, Percent Complete = 100% - Measure: Planned Value = $3,000, Actual Cost = $2,900, Percent Complete = 100% - Analyze: Planned Value = $3,000, Actual Cost = $2,750, Percent Complete = 75% - Improve: Planned Value = $4,000, Actual Cost = $0, Percent Complete = 0% - Control: Planned Value = $2,000, Actual Cost = $0, Percent Complete = 0%]",
+      "options": {
+        "A": "AC = $7,750",
+        "B": "AC= $9,000",
+        "C": "AC = $7,025",
+        "D": "AC= $8,000",
+        "E": "AC = $5,200"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📐 [EVM 5 pha 10/31 - AC]: Cộng cột Actual Cost = $2,100 + $2,900 + $2,750 = $7,750.\n• Nguồn đề gốc: SP26 RE 6506 (Câu 49)",
+      "imagePath": "PMG201c_SP26_RE_6506/Cau_49.webp",
+      "sourceExam": "PMG201c_SP26_RE_6506",
+      "sourceIndex": 49
+    },
+    {
+      "number": 8,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "A project manager is currently managing a manufacturing process improvement project that will be completed in five phases. The project manager has prepared the following status chart of the project by the end of 10/31. Based on the information provided, what is the planned value of the project?",
+      "options": {
+        "A": "PV = $7,750",
+        "B": "PV = $9,000",
+        "C": "PV = $7,025",
+        "D": "PV = $8,000"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📐 [EVM 5 pha 10/31 - PV]: Cộng Planned Value các pha đến hạn 10/31 = $9,000.\n• Nguồn đề gốc: TE2 SU2023 676 (Câu 38)",
+      "imagePath": "PMG201_TE2_SU2023_676/Cau_38.webp",
+      "sourceExam": "PMG201_TE2_SU2023_676",
+      "sourceIndex": 38
+    },
+    {
+      "number": 9,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "A project manager is currently managing a manufacturing process improvement project that will be completed in five phases. The project manager has prepared the following status chart of the project by the end of 10/31. Based on the information provided, what is the planned value of the project?",
+      "options": {
+        "A": "PV = $7,750",
+        "B": "PV= $9,000",
+        "C": "PV = $7,025",
+        "D": "PV= $8,000"
+      },
+      "answer": [
+        "D"
+      ],
+      "explanation": "📐 [EVM 5 pha 10/31 - PV]: Cộng Planned Value các pha đến hạn 10/31 = $8,000.\n• Nguồn đề gốc: SU26 RE 7305 (Câu 49)",
+      "imagePath": "PMG201c_SU26_RE_7305/Cau_49.webp",
+      "sourceExam": "PMG201c_SU26_RE_7305",
+      "sourceIndex": 49
+    },
+    {
+      "number": 10,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "In Earned Value Management Technique, you can compute the Schedule Performance Index (SPI) by applying which of following formula?",
+      "options": {
+        "A": "SPI = EV / PV",
+        "B": "SPI = SV / PV",
+        "C": "SPI = CV / PV",
+        "D": "SPI = AC / PV"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📐 [Công thức EVM]: SPI = EV / PV.\n• Nguồn đề gốc: FA26 FE 228696 (Câu 21)",
+      "imagePath": "PMG201c_FA26_FE_228696/Cau_21.webp",
+      "sourceExam": "PMG201c_FA26_FE_228696",
+      "sourceIndex": 21
+    },
+    {
+      "number": 11,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "In Earned Value Management Technique, you can compute the Cost Performance Index (CPI) by applying which of following formula?",
+      "options": {
+        "A": "CPI=PV/AC",
+        "B": "CPI=CV/AC",
+        "C": "CPI=SV/AC",
+        "D": "CPI=EV/AC"
+      },
+      "answer": [
+        "D"
+      ],
+      "explanation": "📐 [Công thức EVM]: CPI = EV / AC.\n• Nguồn đề gốc: SU26 FE 7251 (Câu 50)",
+      "imagePath": "PMG201c_SU26_FE_7251/Cau_50.webp",
+      "sourceExam": "PMG201c_SU26_FE_7251",
+      "sourceIndex": 50
+    },
+    {
+      "number": 12,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "In Earned Value Management Technique, you can compute the Schedule Variance (SV) by applying which of following formula?",
+      "options": {
+        "B": "SV=EV-AC",
+        "C": "SV=EV-PV",
+        "D": "SV=PV-EV",
+        "A": "SV = EV / PV"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": "📐 [Công thức EVM]: SV = EV - PV.\n• Nguồn đề gốc: FA25 RE 5711 (Câu 50)",
+      "imagePath": "PMG201c_FA25_RE_5711/Cau_50.webp",
+      "sourceExam": "PMG201c_FA25_RE_5711",
+      "sourceIndex": 50
+    },
+    {
+      "number": 13,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "In Earned Value Management Technique, you can compute the Cost Variance (CV) by applying which of following formula?",
+      "options": {
+        "A": "CV=AC-EV",
+        "B": "CV=EV-AC",
+        "C": "CV=EV-PV",
+        "D": "CV=PV-EV"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📐 [Công thức EVM]: CV = EV - AC.\n• Nguồn đề gốc: SU26 RE 7305 (Câu 50)",
+      "imagePath": "PMG201c_SU26_RE_7305/Cau_50.webp",
+      "sourceExam": "PMG201c_SU26_RE_7305",
+      "sourceIndex": 50
+    },
+    {
+      "number": 14,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "In Earned Value Management Technique, you can compute the Estimate To Completion (ETC) by applying which of following formula? (Notes: EAC: Estimate At Completion)",
+      "options": {
+        "A": "ETC = EAC - AC",
+        "B": "ETC = EAC - EV",
+        "C": "ETC = EAC - PV",
+        "D": "ETC = EAC - SV",
+        "E": "ETC = EAC - CV"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📐 [Công thức EVM]: ETC (Ước tính chi phí còn lại) = EAC - AC.\n• Nguồn đề gốc: SP26 FE 6358 (Câu 37)",
+      "imagePath": "PMG201c_SP26_FE_6358/Cau_37.webp",
+      "sourceExam": "PMG201c_SP26_FE_6358",
+      "sourceIndex": 37
+    },
+    {
+      "number": 15,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "Your Schedule Performance Index (SPI) is greater than 1 means you are:",
+      "options": {
+        "A": "on schedule.",
+        "B": "behind schedule.",
+        "C": "ahead of schedule."
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": "📐 [Ý nghĩa SPI]: SPI > 1 ➔ ahead of schedule (Nhanh hơn tiến độ).\n• Nguồn đề gốc: FA26 FE 228696 (Câu 7)",
+      "imagePath": "PMG201c_FA26_FE_228696/Cau_7.webp",
+      "sourceExam": "PMG201c_FA26_FE_228696",
+      "sourceIndex": 7
+    },
+    {
+      "number": 16,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "Your Schedule Performance Index (SPI) is lesser than 1 means you are:",
+      "options": {
+        "A": "on schedule.",
+        "B": "behind schedule.",
+        "C": "ahead of schedule."
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📐 [Ý nghĩa SPI]: SPI < 1 ➔ behind schedule (Chậm tiến độ).\n• Nguồn đề gốc: TE2 SU2023 676 (Câu 33)",
+      "imagePath": "PMG201_TE2_SU2023_676/Cau_33.webp",
+      "sourceExam": "PMG201_TE2_SU2023_676",
+      "sourceIndex": 33
+    },
+    {
+      "number": 17,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "Your Cost Performance Index (CPI) is greater than 1 means you are:",
+      "options": {
+        "A": "on budget",
+        "B": "under budget",
+        "C": "over budget"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📐 [Ý nghĩa CPI]: CPI > 1 ➔ under budget (Tiết kiệm / dưới ngân sách).\n• Nguồn đề gốc: FE FA2023 1189 (Câu 50)",
+      "imagePath": "PMG201c_FE_FA2023_1189/Cau_50.webp",
+      "sourceExam": "PMG201c_FE_FA2023_1189",
+      "sourceIndex": 50
+    },
+    {
+      "number": 18,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "Your Cost Performance Index (CPI) is lesser than 1 means you are:",
+      "options": {
+        "A": "on budget.",
+        "B": "under budget.",
+        "C": "over budget."
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": "📐 [Ý nghĩa CPI]: CPI < 1 ➔ over budget (Vượt ngân sách).\n• Nguồn đề gốc: SU26 RE 7305 (Câu 26)",
+      "imagePath": "PMG201c_SU26_RE_7305/Cau_26.webp",
+      "sourceExam": "PMG201c_SU26_RE_7305",
+      "sourceIndex": 26
+    },
+    {
+      "number": 19,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "Given Cm is the most likely of the estimated cost, Co is the optimistic value and Cp is the pessimistic one. The PERT (Program Evaluation and Review Technique) analysis calculates the expected cost (Ce) using which of the weighted average of these three estimates?",
+      "options": {
+        "A": "Ce = (Co + 4*Cm + Cp)/6",
+        "B": "Ce = (Cm + 4*Cp + Co)/6",
+        "C": "Ce = (Cp + 4*Co + Cm)/6",
+        "D": "Ce = (Co + Cm + Cp)/3"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📐 [Công thức PERT]: Ce = (Co + 4*Cm + Cp) / 6 (luôn nhân 4 với Most Likely).\n• Nguồn đề gốc: FA26 FE 228696 (Câu 13)",
+      "imagePath": "PMG201c_FA26_FE_228696/Cau_13.webp",
+      "sourceExam": "PMG201c_FA26_FE_228696",
+      "sourceIndex": 13
+    },
+    {
+      "number": 20,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "Given Tm is the most likely of the estimated duration of the activity, To is the optimistic value and Tp is the pessimistic one. The PERT (Program Evaluation and Review Technique) analysis calculates the expected activity duration (Te) using which of the weighted average of these three estimates?",
+      "options": {
+        "A": "Te = (Tm + 4*To + Tp)/6",
+        "B": "Te = (To + 4*Tp + Tm)/6",
+        "C": "Te = (Tp + 4*Tm + To)/6",
+        "D": "Te = (Tm + To + Tp)/3"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": "📐 [Công thức PERT]: Te = (Tp + 4*Tm + To) / 6.\n• Nguồn đề gốc: SU26 RE 7305 (Câu 48)",
+      "imagePath": "PMG201c_SU26_RE_7305/Cau_48.webp",
+      "sourceExam": "PMG201c_SU26_RE_7305",
+      "sourceIndex": 48
+    },
+    {
+      "number": 21,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "Given 14.000 USD is the most likely of the estimated cost of the activity, 8 000USD is the optimistic value and 26.000USD is the pessimistic one. By using the PERT (Program Evaluation and Review Technique) analysis to calculate the expected activity cost, which of the following is the result?",
+      "options": {
+        "A": "16.000 USD",
+        "B": "12.000 USD",
+        "C": "15.000 USD",
+        "D": "21.000 USD"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": "📐 [Tính PERT Chi phí]: (8,000 + 4×14,000 + 26,000) / 6 = 90,000 / 6 = 15,000 USD.\n• Nguồn đề gốc: SP26 FE 6358 (Câu 30)",
+      "imagePath": "PMG201c_SP26_FE_6358/Cau_30.webp",
+      "sourceExam": "PMG201c_SP26_FE_6358",
+      "sourceIndex": 30
+    },
+    {
+      "number": 22,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "Given 7 days is the most likely of the estimated duration of the activity, 4 days is the optimistic value and 22 days is the pessimistic one. By using the PERT (Program Evaluation and Review Technique) analysis to calculate the expected activity duration, which of the following is the result?",
+      "options": {
+        "A": "11 days",
+        "B": "7.5 days",
+        "C": "6 days",
+        "D": "16.5 days"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📐 [Tính PERT Thời gian]: Te = (To + 4×Tm + Tp) / 6 (xem số cụ thể trên ảnh chụp).\n• Nguồn đề gốc: SP26 RE 6506 (Câu 48)",
+      "imagePath": "PMG201c_SP26_RE_6506/Cau_48.webp",
+      "sourceExam": "PMG201c_SP26_RE_6506",
+      "sourceIndex": 48
+    },
+    {
+      "number": 23,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "Your project has a team of which consists of yourself, a tester, five developers and a communicator. How many communication channels on your team?",
+      "options": {
+        "A": "8",
+        "B": "9",
+        "C": "28",
+        "D": "36"
+      },
+      "answer": [
+        "C"
+      ],
+      "explanation": "📐 [Kênh giao tiếp]: N = 8 người ➔ 8 × 7 / 2 = 28 kênh.\n• Nguồn đề gốc: SU26 RE 7305 (Câu 39)",
+      "imagePath": "PMG201c_SU26_RE_7305/Cau_39.webp",
+      "sourceExam": "PMG201c_SU26_RE_7305",
+      "sourceIndex": 39
+    },
+    {
+      "number": 24,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "Your project had a team of which consists of yourself, a tester, five developers and a communicator. As the project is behind schedule so one more developer has been assigned to your team. How many communication channels on your team now?",
+      "options": {
+        "A": "8",
+        "B": "9",
+        "C": "28",
+        "D": "36"
+      },
+      "answer": [
+        "D"
+      ],
+      "explanation": "📐 [Kênh giao tiếp]: Thêm 1 người ➔ N = 9 người ➔ 9 × 8 / 2 = 36 kênh.\n• Nguồn đề gốc: SP26 RE 6506 (Câu 37)",
+      "imagePath": "PMG201c_SP26_RE_6506/Cau_37.webp",
+      "sourceExam": "PMG201c_SP26_RE_6506",
+      "sourceIndex": 37
+    },
+    {
+      "number": 25,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "Your project had a team of which consists of yourself, a tester, five developers and a communicator. As the project is behind schedule so one more developer has been assigned to your team. How many communication channels increased on your team?",
+      "options": {
+        "A": "8",
+        "B": "9",
+        "C": "28",
+        "D": "36"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📐 [Kênh giao tiếp - INCREASED]: Hỏi số kênh TĂNG THÊM ➔ 36 - 28 = 8 kênh.\n• Nguồn đề gốc: FA26 FE 228696 (Câu 24)",
+      "imagePath": "PMG201c_FA26_FE_228696/Cau_24.webp",
+      "sourceExam": "PMG201c_FA26_FE_228696",
+      "sourceIndex": 24
+    },
+    {
+      "number": 26,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "The following table is an activity list that includes the duration and predecessor for a series of project activities. What is the duration of the critical path? (A=2 [Start], B=4 [A,E], C=6 [A], D=3 [B,C], E=7 [Start], F=2 [E], End=- [D,F])",
+      "options": {
+        "A": "13",
+        "B": "9",
+        "C": "11",
+        "D": "14"
+      },
+      "answer": [
+        "D"
+      ],
+      "explanation": "📐 [Critical Path]: Đường dài nhất Start ➔ E(7) ➔ B(4) ➔ D(3) ➔ End = 14 ngày.\n• Nguồn đề gốc: FA2024 FE 3127 (Câu 20)",
+      "imagePath": "PMG201c_FA2024_FE_3127/Cau_20.webp",
+      "sourceExam": "PMG201c_FA2024_FE_3127",
+      "sourceIndex": 20
+    },
+    {
+      "number": 27,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "To calculate late finish (LF) and late start (LS) perform a:",
+      "options": {
+        "A": "Critical pass",
+        "B": "Backward pass",
+        "C": "Forward pass",
+        "D": "Lateral pass"
+      },
+      "answer": [
+        "B"
+      ],
+      "explanation": "📐 [CPM]: Tính LF và LS dùng Backward pass (duyệt lùi).\n• Nguồn đề gốc: FA26 FE 228696 (Câu 35)",
+      "imagePath": "PMG201c_FA26_FE_228696/Cau_35.webp",
+      "sourceExam": "PMG201c_FA26_FE_228696",
+      "sourceIndex": 35
+    },
+    {
+      "number": 28,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "To calculate early finish (EF) of an activity, you will:",
+      "options": {
+        "A": "Take its early start plus its estimated duration.",
+        "B": "Take its late start plus its estimated duration.",
+        "C": "Take its late finish minus its estimated duration.",
+        "D": "Take its late finish."
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📐 [CPM - EF]: Early Finish = Early Start + Duration.\n• Nguồn đề gốc: SP26 RE 6506 (Câu 15)",
+      "imagePath": "PMG201c_SP26_RE_6506/Cau_15.webp",
+      "sourceExam": "PMG201c_SP26_RE_6506",
+      "sourceIndex": 15
+    },
+    {
+      "number": 29,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "To calculate late start (LS) of an activity, you will:",
+      "options": {
+        "A": "Take its late finish minus its estimated duration.",
+        "B": "Take ts early finish minus its estimated duration.",
+        "C": "Take ts early start plus its estimated duration.",
+        "D": "Take ts early start."
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📐 [CPM - LS]: Late Start = Late Finish - Duration.\n• Nguồn đề gốc: FA25 FE 5632 (Câu 16)",
+      "imagePath": "PMG201c_FA25_FE_5632/Cau_16.webp",
+      "sourceExam": "PMG201c_FA25_FE_5632",
+      "sourceIndex": 16
+    },
+    {
+      "number": 30,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "To calculate early start (ES) of an activity which has only one predecessor, you will",
+      "options": {
+        "A": "Take the early finish of its immediate predecessor.",
+        "B": "Take the early start of its immediate predecessor.",
+        "C": "Take the late finish of its immediate predecessor.",
+        "D": "Take the late start of its inmediate predecessor."
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📐 [CPM - ES 1 nhánh]: Lấy Early Finish của công việc liền trước.\n• Nguồn đề gốc: SU26 RE 7305 (Câu 17)",
+      "imagePath": "PMG201c_SU26_RE_7305/Cau_17.webp",
+      "sourceExam": "PMG201c_SU26_RE_7305",
+      "sourceIndex": 17
+    },
+    {
+      "number": 31,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "To calculate early start (ES) of an activity which has more than one immediate predecessors, you will",
+      "options": {
+        "A": "Take the latest early finish of its immediate predecessors.",
+        "B": "Take the latest early start of its immediate predecessors",
+        "C": "Take the latest late finish of its immediate predecessors",
+        "D": "Take the latest late start of its immediate predecessors"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📐 [CPM - ES nhiều nhánh]: Lấy MAX (latest early finish) của các công việc liền trước.\n• Nguồn đề gốc: SP26 FE 6358 (Câu 19)",
+      "imagePath": "PMG201c_SP26_FE_6358/Cau_19.webp",
+      "sourceExam": "PMG201c_SP26_FE_6358",
+      "sourceIndex": 19
+    },
+    {
+      "number": 32,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "To calculate late finish (LF) of an activity which has only one successor, you will",
+      "options": {
+        "A": "Take the late start of its immediate successor.",
+        "B": "Take the early start of its immediate successor.",
+        "C": "Take the late finish of its immediate successor.",
+        "D": "Take the early finish of its immediate successor."
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📐 [CPM - LF 1 nhánh]: Lấy Late Start của công việc liền sau.\n• Nguồn đề gốc: SU26 FE 7251 (Câu 15)",
+      "imagePath": "PMG201c_SU26_FE_7251/Cau_15.webp",
+      "sourceExam": "PMG201c_SU26_FE_7251",
+      "sourceIndex": 15
+    },
+    {
+      "number": 33,
+      "type": "single",
+      "instruction": "(Choose 1 answer)",
+      "question": "To calculate late finish (LF) of an activity which has more than one successor, you will",
+      "options": {
+        "A": "Take the earliest late start of its immediate successors",
+        "B": "Take the earliest early start of its immediate successors",
+        "C": "Take the earliest late finish of its immediate successors",
+        "D": "Take the earliest early finish of its immediate successors"
+      },
+      "answer": [
+        "A"
+      ],
+      "explanation": "📐 [CPM - LF nhiều nhánh]: Lấy MIN (earliest late start) của các công việc liền sau.\n• Nguồn đề gốc: SP2025 C2FE 3821 (Câu 19)",
+      "imagePath": "PMG201c_SP2025_C2FE_3821/Cau_19.webp",
+      "sourceExam": "PMG201c_SP2025_C2FE_3821",
+      "sourceIndex": 19
+    }
   ]
 };
 
