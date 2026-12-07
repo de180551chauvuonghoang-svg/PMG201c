@@ -6800,15 +6800,15 @@ const FE_QUESTIONS_TEXT = {
       "number": 39,
       "type": "single",
       "instruction": "(Choose 1 answer)",
-      "question": "True or False: A positive risk is an opportunity; a negative risk is a threat",
+      "question": "True or False: A positive risk is a threat; a negative risk is an opportunity.",
       "options": {
         "A": "False",
         "B": "True"
       },
       "answer": [
-        "B"
+        "A"
       ],
-      "explanation": "A positive risk is an opportunity and a negative risk is a threat."
+      "explanation": "Reversed definition: a positive risk is an opportunity, and a negative risk is a threat. (False - A)"
     },
     {
       "number": 40,
@@ -7426,17 +7426,17 @@ const FE_QUESTIONS_TEXT = {
       "number": 30,
       "type": "single",
       "instruction": "(Choose 1 answer)",
-      "question": "Which one of these should be the view of conflict?",
+      "question": "Which one of these is correct view of conflict?",
       "options": {
         "A": "Caused by troublemakers",
-        "B": "Aways bad",
+        "B": "Always bad",
         "C": "Should be avoided",
         "D": "Can (and should) be managed"
       },
       "answer": [
-        "B"
+        "D"
       ],
-      "explanation": "In modern project management, conflict is viewed as natural and often beneficial when managed constructively."
+      "explanation": "Modern PM view recognizes conflict as natural and inevitable, and it can (and should) be managed."
     },
     {
       "number": 31,
@@ -8179,17 +8179,17 @@ const FE_QUESTIONS_TEXT = {
       "number": 29,
       "type": "single",
       "instruction": "(Choose 1 answer)",
-      "question": "Which one of these should be the view of conflict?",
+      "question": "Which one of these is correct view of conflict?",
       "options": {
         "A": "Caused by troublemakers",
-        "B": "Aways bad",
+        "B": "Always bad",
         "C": "Should be avoided",
         "D": "Can (and should) be managed"
       },
       "answer": [
-        "B"
+        "D"
       ],
-      "explanation": "In modern project management, conflict is viewed as natural and often beneficial when managed constructively."
+      "explanation": "Modern PM view recognizes conflict as natural and inevitable, and it can (and should) be managed."
     },
     {
       "number": 30,
@@ -17524,13 +17524,13 @@ const FE_QUESTIONS_TEXT = {
       "instruction": "(Choose 1 answer)",
       "question": "True or False: If you want to identify who your stakeholders are, asking who will not be impacted by the product or service being created can be helpful",
       "options": {
-        "A": "False",
-        "B": "True"
+        "A": "True",
+        "B": "False"
       },
       "answer": [
         "B"
       ],
-      "explanation": "Considering who is not impacted can help delineate project boundaries and identify overlooked stakeholders."
+      "explanation": "To identify stakeholders, ask who WILL be impacted (not who will NOT be impacted). (False - B)"
     },
     {
       "number": 32,
