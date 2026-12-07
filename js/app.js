@@ -1960,6 +1960,12 @@ Roles: PM (Project Manager), BA (Business Analyst), DEV (Developers), QA (Tester
     if (paletteTitle) paletteTitle.textContent = `Bảng Câu Hỏi (${totalQ} Câu)`;
     elements.feQuestionImage.src = imagePath;
     elements.feQuestionImage.alt = `Câu ${qIndex + 1}`;
+    const hasBottomAnswerSpoil =
+      imagePath.includes('PMG201c_FA26_FE_228696/') ||
+      imagePath.includes('PMG201c_SU26_FEHCM_7269/') ||
+      imagePath.includes('PMG201c_SU26_RE_7305/');
+    const spoilMask = document.getElementById('feAnswerSpoilMask');
+    if (spoilMask) spoilMask.style.display = hasBottomAnswerSpoil ? 'block' : 'none';
 
     // Reset zoom
     state.feZoomLevel = 1.0;
@@ -2581,11 +2587,21 @@ Roles: PM (Project Manager), BA (Business Analyst), DEV (Developers), QA (Tester
   }
 
   function applyFEZoom() {
-    elements.feQuestionImage.style.transform = `scale(${state.feZoomLevel})`;
+    const stage = document.getElementById('feImageStage');
+    if (stage) {
+      stage.style.transform = `scale(${state.feZoomLevel})`;
+    } else {
+      elements.feQuestionImage.style.transform = `scale(${state.feZoomLevel})`;
+    }
   }
 
   function openFullscreenImage() {
     elements.fullscreenImg.src = elements.feQuestionImage.src;
+    const spoilMask = document.getElementById('feAnswerSpoilMask');
+    const fsMask = document.getElementById('fullscreenAnswerMask');
+    if (fsMask && spoilMask) {
+      fsMask.style.display = spoilMask.style.display;
+    }
     elements.fullscreenImgModal.classList.add('active');
   }
 

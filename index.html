@@ -365,7 +365,10 @@ PROJECT CHARTER
 
               <!-- Mode 2: Original Image Wrapper -->
               <div class="question-img-wrapper" id="feImageWrapper" style="display:none;">
-                <img id="feQuestionImage" src="" alt="Đang tải câu hỏi..." class="question-img">
+                <div id="feImageStage" class="question-img-stage">
+                  <img id="feQuestionImage" src="" alt="Đang tải câu hỏi..." class="question-img">
+                  <div id="feAnswerSpoilMask" class="answer-spoil-mask" style="display:none;" title="Đã che dòng Đáp án gốc để bạn tự làm bài"></div>
+                </div>
                 <div class="img-controls">
                   <button class="img-ctrl-btn" id="feZoomInBtn" title="Phóng to">+</button>
                   <button class="img-ctrl-btn" id="feZoomOutBtn" title="Thu nhỏ">-</button>
@@ -606,8 +609,9 @@ PROJECT CHARTER
 
   <!-- Fullscreen Image Modal -->
   <div class="modal-overlay" id="fullscreenImgModal">
-    <div class="img-modal-content">
+    <div class="img-modal-content" style="position:relative; display:inline-flex;">
       <img id="fullscreenImg" src="" alt="Fullscreen view">
+      <div id="fullscreenAnswerMask" class="answer-spoil-mask" style="display:none;"></div>
     </div>
   </div>
 
@@ -778,8 +782,8 @@ D. Indefinite in scope
   <div class="toast-container" id="toastContainer"></div>
 
   <!-- SCRIPTS -->
-  <script src="js/data.js?v=7.9"></script>
-  <script src="js/fe_questions.js?v=7.9"></script>
-  <script src="js/app.js?v=7.9"></script>
+  <script src="js/data.js?v=8.0"></script>
+  <script src="js/fe_questions.js?v=8.0"></script>
+  <script src="js/app.js?v=8.0"></script>
 </body>
 </html>
