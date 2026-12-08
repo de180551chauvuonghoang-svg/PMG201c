@@ -1561,11 +1561,8 @@ Roles: PM (Project Manager), BA (Business Analyst), DEV (Developers), QA (Tester
 
     APP_DATA.feExams.sort((a, b) => getExamChronologicalScore(a) - getExamChronologicalScore(b));
 
-    // Populate FE Exams
-    elements.feExamSelect.innerHTML = APP_DATA.feExams.map(e => {
-      const cleanTitle = (e.title || '').replace(/\s*\(\d+\s*câu\)/gi, '').trim();
-      return `<option value="${e.id}">${cleanTitle} (${e.totalQuestions} câu)</option>`;
-    }).join('');
+    // Populate FE Exams grouped by Chưa làm / Đã làm
+    renderFEExamDropdown();
 
     elements.feExamSelect.addEventListener('change', () => {
       state.fePracticeSubset = 'all';
@@ -2717,6 +2714,40 @@ Roles: PM (Project Manager), BA (Business Analyst), DEV (Developers), QA (Tester
     }
   }
 
+  function renderFEExamDropdown() {
+    if (!elements.feExamSelect) return;
+    const currentVal = state.feExamId || elements.feExamSelect.value;
+    const doneList = [];
+    const todoList = [];
+
+    APP_DATA.feExams.forEach(e => {
+      const ansObj = state.feAnswers[e.id] || {};
+      const ansCount = Object.keys(ansObj).filter(k => Array.isArray(ansObj[k]) && ansObj[k].length > 0).length;
+      const hasResult = !!(state.feExamResults[e.id] && Object.keys(state.feExamResults[e.id]).length > 0);
+      const cleanTitle = (e.title || '').replace(/\s*\(\d+\s*câu\)/gi, '').trim();
+
+      if (ansCount > 0 || hasResult) {
+        const icon = ansCount >= e.totalQuestions ? '✅' : '📝';
+        const badge = `${ansCount}/${e.totalQuestions} câu`;
+        doneList.push(`<option value="${e.id}">${icon} ${cleanTitle} (${badge})</option>`);
+      } else {
+        todoList.push(`<option value="${e.id}">${cleanTitle} (${e.totalQuestions} câu)</option>`);
+      }
+    });
+
+    let html = '';
+    if (todoList.length > 0) {
+      html += `<optgroup label="📌 Chưa làm (${todoList.length} đề)">${todoList.join('')}</optgroup>`;
+    }
+    if (doneList.length > 0) {
+      html += `<optgroup label="✅ Đã làm (${doneList.length} đề)">${doneList.join('')}</optgroup>`;
+    }
+    elements.feExamSelect.innerHTML = html;
+    if (currentVal && APP_DATA.feExams.some(e => e.id === currentVal)) {
+      elements.feExamSelect.value = currentVal;
+    }
+  }
+
   function saveFEPersistence() {
     try {
       localStorage.setItem('pmg_fe_answers', JSON.stringify(state.feAnswers));
@@ -2724,6 +2755,7 @@ Roles: PM (Project Manager), BA (Business Analyst), DEV (Developers), QA (Tester
       localStorage.setItem('pmg_fe_flags', JSON.stringify(state.feFlags));
       localStorage.setItem('pmg_fe_notes', JSON.stringify(state.feNotes));
       localStorage.setItem('pmg_fe_results', JSON.stringify(state.feExamResults));
+      renderFEExamDropdown();
 
       if (elements.feSaveIndicator && elements.feSaveText) {
         const now = new Date();
