@@ -3554,9 +3554,9 @@ const FE_QUESTIONS_TEXT = {
             "B": "True"
         },
         "answer": [
-            "B"
+            "A"
         ],
-        "explanation": "In this course framework, performing quality assurance involves taking actions to eliminate causes of unsatisfactory project performance."
+        "explanation": "✅ Đáp án chuẩn PMBOK là [A] False (một số ảnh HAWK/FUO ghi nhầm B).\n• Giải thích: \"taking actions to eliminate causes of unsatisfactory project performance\" là định nghĩa của Quality CONTROL (QC), KHÔNG phải Quality ASSURANCE (QA). Đồng bộ với SU2024 1, SP2025 RE & Đề Toàn False."
     },
     {
         "number": 26,
@@ -4457,9 +4457,9 @@ const FE_QUESTIONS_TEXT = {
             "B": "True"
         },
         "answer": [
-            "B"
+            "A"
         ],
-        "explanation": "Verified from image Đáp án: B"
+        "explanation": "✅ Đáp án chuẩn PMBOK là [A] False (một số ảnh HAWK/FUO ghi nhầm B).\n• Giải thích: \"taking actions to eliminate causes of unsatisfactory project performance\" là định nghĩa của Quality CONTROL (QC), KHÔNG phải Quality ASSURANCE (QA). Đồng bộ với SU2024 1, SP2025 RE & Đề Toàn False."
     },
     {
         "number": 32,
@@ -8741,786 +8741,786 @@ const FE_QUESTIONS_TEXT = {
   ],
   "PMG201c_FA25_RE_5711": [
     {
-      "number": 1,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: A Project is defined as being unique and temporary, with a defined start and finish.",
-      "options": {
-        "A": "True",
-        "B": "False"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "By PMBOK definition, a project is a temporary endeavor (has a definite beginning and end) undertaken to create a unique product, service, or result."
+        "number": 1,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: A Project is defined as being unique and temporary, with a defined start and finish.",
+        "options": {
+            "A": "True",
+            "B": "False"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "By PMBOK definition, a project is a temporary endeavor (has a definite beginning and end) undertaken to create a unique product, service, or result."
     },
     {
-      "number": 2,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "In a matrix-based organization:",
-      "options": {
-        "A": "Functional, Matrix-Based, Projectized and Composite",
-        "B": "Weak, Medium, Strong and Projectized",
-        "C": "Weak, Balanced, Strong and Projectized",
-        "D": "Functional, Weak, Strong and Composite",
-        "E": "The power of project manager and the power of managers of teams are depending on the organization's specific matrix type."
-      },
-      "answer": [
-        "E"
-      ],
-      "explanation": "In a matrix organization, the balance of power between the project manager and functional manager depends on whether it is a weak, balanced, or strong matrix."
+        "number": 2,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "In a matrix-based organization:",
+        "options": {
+            "A": "Functional, Matrix-Based, Projectized and Composite",
+            "B": "Weak, Medium, Strong and Projectized",
+            "C": "Weak, Balanced, Strong and Projectized",
+            "D": "Functional, Weak, Strong and Composite",
+            "E": "The power of project manager and the power of managers of teams are depending on the organization's specific matrix type."
+        },
+        "answer": [
+            "E"
+        ],
+        "explanation": "In a matrix organization, the balance of power between the project manager and functional manager depends on whether it is a weak, balanced, or strong matrix."
     },
     {
-      "number": 3,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "A project manager's primary responsibility is to deliver the product of the project within project constraints. Actions taken and changes made to the benefit of one constraint could negatively affect another. Which of the following best describes the major constraints on a project?",
-      "options": {
-        "A": "Scope, number of resources, and cost",
-        "B": "Scope, cost, and schedule",
-        "C": "Scope, schedule, cost, quality, risk, resources, and customer satisfaction",
-        "D": "Schedule, cost, and number of changes"
-      },
-      "answer": [
-        "C"
-      ],
-      "explanation": "PMBOK competing project constraints include scope, schedule, cost, quality, risk, resources, and customer satisfaction."
+        "number": 3,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "A project manager's primary responsibility is to deliver the product of the project within project constraints. Actions taken and changes made to the benefit of one constraint could negatively affect another. Which of the following best describes the major constraints on a project?",
+        "options": {
+            "A": "Scope, number of resources, and cost",
+            "B": "Scope, cost, and schedule",
+            "C": "Scope, schedule, cost, quality, risk, resources, and customer satisfaction",
+            "D": "Schedule, cost, and number of changes"
+        },
+        "answer": [
+            "C"
+        ],
+        "explanation": "PMBOK competing project constraints include scope, schedule, cost, quality, risk, resources, and customer satisfaction."
     },
     {
-      "number": 4,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "The best time to assign a project manager to a project is during:",
-      "options": {
-        "A": "Initiating",
-        "B": "Planning",
-        "C": "Executing",
-        "D": "Integration",
-        "E": "Project selection"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "A project manager should be assigned as early in the project as feasible, preferably during project initiating while the project charter is being developed."
+        "number": 4,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "The best time to assign a project manager to a project is during:",
+        "options": {
+            "A": "Initiating",
+            "B": "Planning",
+            "C": "Executing",
+            "D": "Integration",
+            "E": "Project selection"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "A project manager should be assigned as early in the project as feasible, preferably during project initiating while the project charter is being developed."
     },
     {
-      "number": 5,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "An output of the Close Project or Close Phase process is the creation of:",
-      "options": {
-        "B": "A project charter",
-        "C": "A project management plan",
-        "D": "Arisk management plan",
-        "E": "A communication plan",
-        "A": "Project archives"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Verified from image Đáp án: A"
+        "number": 5,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "An output of the Close Project or Close Phase process is the creation of:",
+        "options": {
+            "B": "A project charter",
+            "C": "A project management plan",
+            "D": "Arisk management plan",
+            "E": "A communication plan",
+            "A": "Project archives"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Verified from image Đáp án: A"
     },
     {
-      "number": 6,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Which of the following is true about the development of a project charter?",
-      "options": {
-        "A": "The sponsor creates the project charter, and the project manager approves it",
-        "B": "The project team creates the project charter, and the PMO (Project Management Office) approves it",
-        "C": "The executive manager creates the project charter, and the functional manager approves it",
-        "D": "The project manager creates the project charter, and the sponsor approves it"
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "Verified from image Đáp án: D"
+        "number": 6,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which of the following is true about the development of a project charter?",
+        "options": {
+            "A": "The sponsor creates the project charter, and the project manager approves it",
+            "B": "The project team creates the project charter, and the PMO (Project Management Office) approves it",
+            "C": "The executive manager creates the project charter, and the functional manager approves it",
+            "D": "The project manager creates the project charter, and the sponsor approves it"
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "Verified from image Đáp án: D"
     },
     {
-      "number": 7,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "One of the stakeholders of the project contacts the project manager to discuss some additional scope they would like to add to the project. The project manager asks for details in writing and then works through the Control Scope process. What should the project manager do next when the evaluation of the requested scope is complete?",
-      "options": {
-        "A": "Ask the stakeholder if any more changes are expected",
-        "B": "Complete integrated change control",
-        "C": "Make sure the impact of the change is understood by the stakeholder",
-        "D": "Find out the root cause of why the scope was not identified during project planning"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "After evaluating a requested scope change in Control Scope, the change request must go through Perform Integrated Change Control for formal approval or rejection."
+        "number": 7,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "One of the stakeholders of the project contacts the project manager to discuss some additional scope they would like to add to the project. The project manager asks for details in writing and then works through the Control Scope process. What should the project manager do next when the evaluation of the requested scope is complete?",
+        "options": {
+            "A": "Ask the stakeholder if any more changes are expected",
+            "B": "Complete integrated change control",
+            "C": "Make sure the impact of the change is understood by the stakeholder",
+            "D": "Find out the root cause of why the scope was not identified during project planning"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "After evaluating a requested scope change in Control Scope, the change request must go through Perform Integrated Change Control for formal approval or rejection."
     },
     {
-      "number": 8,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Consider a scenario in which you learn that your project is running two weeks behind schedule. How would you know if it is acceptable to be two weeks late?",
-      "options": {
-        "A": "Ask your executive management team",
-        "B": "If the schedule baseline shows you are two weeks late, then itis not acceptable",
-        "C": "Ifthe team tells you the work cannot be completes any earlier than itis acceptable",
-        "D": "Your variance thresholds should be documented in your project management pian, look there for guidance."
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "Control/variance thresholds are documented in the project management plan (specifically the schedule management plan)."
+        "number": 8,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Consider a scenario in which you learn that your project is running two weeks behind schedule. How would you know if it is acceptable to be two weeks late?",
+        "options": {
+            "A": "Ask your executive management team",
+            "B": "If the schedule baseline shows you are two weeks late, then itis not acceptable",
+            "C": "Ifthe team tells you the work cannot be completes any earlier than itis acceptable",
+            "D": "Your variance thresholds should be documented in your project management pian, look there for guidance."
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "Control/variance thresholds are documented in the project management plan (specifically the schedule management plan)."
     },
     {
-      "number": 9,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "The Project Scope Statement should include the following:",
-      "options": {
-        "A": "Prepare a project scope statement based upon the project charter.",
-        "B": "Enable the creation and maintenance of the project work breakdown structure (WBS).",
-        "C": "Define how format verification and acceptance of the completed project deliverables will be accomplished.",
-        "D": "Control how requests for changes to the project scope will be processed.",
-        "E": "Define how to identify and manage triple constraints"
-      },
-      "answer": [
-        "C"
-      ],
-      "explanation": "Verified from image Đáp án: C"
+        "number": 9,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "The Project Scope Statement should include the following:",
+        "options": {
+            "A": "Prepare a project scope statement based upon the project charter.",
+            "B": "Enable the creation and maintenance of the project work breakdown structure (WBS).",
+            "C": "Define how format verification and acceptance of the completed project deliverables will be accomplished.",
+            "D": "Control how requests for changes to the project scope will be processed.",
+            "E": "Define how to identify and manage triple constraints"
+        },
+        "answer": [
+            "C"
+        ],
+        "explanation": "Verified from image Đáp án: C"
     },
     {
-      "number": 10,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: An important part of the project scope statement is exclusions or out of scope items.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "Explicitly stating project exclusions (out-of-scope items) in the project scope statement helps manage stakeholder expectations and prevent scope creep."
+        "number": 10,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: An important part of the project scope statement is exclusions or out of scope items.",
+        "options": {
+            "A": "False",
+            "B": "True"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "Explicitly stating project exclusions (out-of-scope items) in the project scope statement helps manage stakeholder expectations and prevent scope creep."
     },
     {
-      "number": 11,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: A Work Breakdown Structure (WBS) is a deliverable-oriented hierarchical decomposition of the work to be executed just by the Project Manager.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Verified from image Đáp án: A"
+        "number": 11,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: A Work Breakdown Structure (WBS) is a deliverable-oriented hierarchical decomposition of the work to be executed just by the Project Manager.",
+        "options": {
+            "A": "False",
+            "B": "True"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Verified from image Đáp án: A"
     },
     {
-      "number": 12,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "A work package is a/an:",
-      "options": {
-        "A": "The project scope statement",
-        "B": "The product scope",
-        "C": "The WBS dictionary",
-        "D": "The WBS"
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "Verified from image Đáp án: A"
+        "number": 12,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "A work package is a/an:",
+        "options": {
+            "A": "The project scope statement",
+            "B": "The product scope",
+            "C": "The WBS dictionary",
+            "D": "The WBS"
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "Verified from image Đáp án: A"
     },
     {
-      "number": 13,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "The network diagram can be used to:",
-      "options": {
-        "A": "Control the cost performance of the project",
-        "B": "Show project schedule performance over time",
-        "C": "Identify project resource requirements",
-        "D": "Identify opportunities to compress the project schedule",
-        "E": "Help to justify project quality metrics"
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "A network diagram shows activity dependencies and helps identify opportunities to compress the schedule."
+        "number": 13,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "The network diagram can be used to:",
+        "options": {
+            "A": "Control the cost performance of the project",
+            "B": "Show project schedule performance over time",
+            "C": "Identify project resource requirements",
+            "D": "Identify opportunities to compress the project schedule",
+            "E": "Help to justify project quality metrics"
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "A network diagram shows activity dependencies and helps identify opportunities to compress the schedule."
     },
     {
-      "number": 14,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "If \"develop online modules\" needs to begin before \"review online modules\" can begin, that is called a",
-      "options": {
-        "A": "Finish to start relationship.",
-        "B": "Start to finish relationship.",
-        "C": "Finish to finish relationship.",
-        "D": "Start to start relationship."
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "In a Start-to-Start (SS) relationship, a successor activity cannot start until a predecessor activity has started."
+        "number": 14,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "If \"develop online modules\" needs to begin before \"review online modules\" can begin, that is called a",
+        "options": {
+            "A": "Finish to start relationship.",
+            "B": "Start to finish relationship.",
+            "C": "Finish to finish relationship.",
+            "D": "Start to start relationship."
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "In a Start-to-Start (SS) relationship, a successor activity cannot start until a predecessor activity has started."
     },
     {
-      "number": 15,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "To calculate early start (ES) of an activity which has only one predecessor, you will",
-      "options": {
-        "A": "Take the early finish of its immediate predecessor.",
-        "B": "Take the early start of ts immediate predecessor",
-        "C": "Take the late finish of ts immediate predecessor",
-        "D": "Take the late start of ts immediate predecessor"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Verified from image Đáp án: A"
+        "number": 15,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "To calculate early start (ES) of an activity which has only one predecessor, you will",
+        "options": {
+            "A": "Take the early finish of its immediate predecessor.",
+            "B": "Take the early start of ts immediate predecessor",
+            "C": "Take the late finish of ts immediate predecessor",
+            "D": "Take the late start of ts immediate predecessor"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Verified from image Đáp án: A"
     },
     {
-      "number": 16,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Once the logic of a network is laid out, the project manager will conduct a forward pass and a backward pass through the network. This will provide information regarding and will identify the .",
-      "options": {
-        "A": "Resource shortages, high risk activities",
-        "B": "The total duration of the project, critical path",
-        "C": "The slack for each activity, high risk activities",
-        "D": "The high risk activities, non-critical path"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "Verified from image Đáp án: B"
+        "number": 16,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Once the logic of a network is laid out, the project manager will conduct a forward pass and a backward pass through the network. This will provide information regarding and will identify the .",
+        "options": {
+            "A": "Resource shortages, high risk activities",
+            "B": "The total duration of the project, critical path",
+            "C": "The slack for each activity, high risk activities",
+            "D": "The high risk activities, non-critical path"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "Verified from image Đáp án: B"
     },
     {
-      "number": 17,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: The Fast Tracking is the approach to add more resources (labor, overtime, etc.) into the activities to reduce their durations.",
-      "options": {
-        "A": "True",
-        "B": "False"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "Verified from image Đáp án: B"
+        "number": 17,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: The Fast Tracking is the approach to add more resources (labor, overtime, etc.) into the activities to reduce their durations.",
+        "options": {
+            "A": "True",
+            "B": "False"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "Verified from image Đáp án: B"
     },
     {
-      "number": 18,
-      "type": "multi",
-      "instruction": "(Choose 2 answers)",
-      "question": "A cost can be either variable or fixed. Which of the following statements are correct ?",
-      "options": {
-        "A": "Variable costs: These costs change with the amount of production. Examples include the cost of material, supplies, and wages.",
-        "B": "Fixed costs: These costs do not change as production changes. Examples include the cost of setup, rent, utilities, etc.",
-        "C": "Fixed costs: These costs change with the amount of production. Examples include the cost of material, supplies, and wages.",
-        "D": "Variable costs: These costs do not change as production changes. Examples include the cost of setup, rent, utilities, etc."
-      },
-      "answer": [
-        "A",
-        "B"
-      ],
-      "explanation": "Variable costs change with the amount of production/work (materials, wages). Fixed costs remain constant regardless of production volume (rent, setup costs)."
+        "number": 18,
+        "type": "multi",
+        "instruction": "(Choose 2 answers)",
+        "question": "A cost can be either variable or fixed. Which of the following statements are correct ?",
+        "options": {
+            "A": "Variable costs: These costs change with the amount of production. Examples include the cost of material, supplies, and wages.",
+            "B": "Fixed costs: These costs do not change as production changes. Examples include the cost of setup, rent, utilities, etc.",
+            "C": "Fixed costs: These costs change with the amount of production. Examples include the cost of material, supplies, and wages.",
+            "D": "Variable costs: These costs do not change as production changes. Examples include the cost of setup, rent, utilities, etc."
+        },
+        "answer": [
+            "A",
+            "B"
+        ],
+        "explanation": "Variable costs change with the amount of production/work (materials, wages). Fixed costs remain constant regardless of production volume (rent, setup costs)."
     },
     {
-      "number": 19,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Which of the following is NOT the advantages of top-down estimating?",
-      "options": {
-        "B": "Activities do not need to be identified",
-        "C": "Less costly to create",
-        "D": "More accurate",
-        "A": "Quick"
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "Top-down (analogous) estimating is quick and less costly without needing detailed activities, but it is generally less accurate than bottom-up estimating."
+        "number": 19,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which of the following is NOT the advantages of top-down estimating?",
+        "options": {
+            "B": "Activities do not need to be identified",
+            "C": "Less costly to create",
+            "D": "More accurate",
+            "A": "Quick"
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "Top-down (analogous) estimating is quick and less costly without needing detailed activities, but it is generally less accurate than bottom-up estimating."
     },
     {
-      "number": 20,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Which of the following is the most correct statement regarding management and contingency reserves?",
-      "options": {
-        "A": "Both of them are included into the cost baseline of the project",
-        "B": "Both of them are not included into the cost baseline of the project.",
-        "C": "Management reserve is included into the cost baseline but contingency reserve is not",
-        "D": "Contingency reserve is included into the cost baseline but management reserve is not."
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Both contingency reserve (in the cost baseline) and management reserve (added on top) are part of the total project cost budget."
+        "number": 20,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which of the following is the most correct statement regarding management and contingency reserves?",
+        "options": {
+            "A": "Both of them are included into the cost baseline of the project",
+            "B": "Both of them are not included into the cost baseline of the project.",
+            "C": "Management reserve is included into the cost baseline but contingency reserve is not",
+            "D": "Contingency reserve is included into the cost baseline but management reserve is not."
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Both contingency reserve (in the cost baseline) and management reserve (added on top) are part of the total project cost budget."
     },
     {
-      "number": 21,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: Earned value integrates budget, quality and scope and uses monetary values to assess project status.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Verified from image Đáp án: A"
+        "number": 21,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: Earned value integrates budget, quality and scope and uses monetary values to assess project status.",
+        "options": {
+            "A": "False",
+            "B": "True"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Verified from image Đáp án: A"
     },
     {
-      "number": 22,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "The discipline of quality management complements the discipline of project management. Both recognize all but one of the following:",
-      "options": {
-        "A": "Customer satisfaction",
-        "B": "Prevention over inspection",
-        "C": "One-time improvement",
-        "D": "Management responsibilty"
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "Quality management and project management both recognize customer satisfaction, prevention over inspection, continuous improvement, and management responsibility (not project team responsibility)."
+        "number": 22,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "The discipline of quality management complements the discipline of project management. Both recognize all but one of the following:",
+        "options": {
+            "A": "Customer satisfaction",
+            "B": "Prevention over inspection",
+            "C": "One-time improvement",
+            "D": "Management responsibilty"
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "Quality management and project management both recognize customer satisfaction, prevention over inspection, continuous improvement, and management responsibility (not project team responsibility)."
     },
     {
-      "number": 23,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: Project quality focuses on the project management processes used to meet project objectives.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "Project quality focuses on the project management processes used to meet project objectives."
+        "number": 23,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: Project quality focuses on the project management processes used to meet project objectives.",
+        "options": {
+            "A": "False",
+            "B": "True"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "Project quality focuses on the project management processes used to meet project objectives."
     },
     {
-      "number": 24,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "The Process Improvement Plan is:",
-      "options": {
-        "A": "The number one component of the project management plan.",
-        "B": "A subsidiary, or component of the project management plan."
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "The Process Improvement Plan is a subsidiary component of the Project Management Plan."
+        "number": 24,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "The Process Improvement Plan is:",
+        "options": {
+            "A": "The number one component of the project management plan.",
+            "B": "A subsidiary, or component of the project management plan."
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "The Process Improvement Plan is a subsidiary component of the Project Management Plan."
     },
     {
-      "number": 25,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: Performing quality assurance within the context of a project involves taking actions to eliminate causes of unsatisfactory project performance.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "In this course framework, performing quality assurance involves taking actions to eliminate causes of unsatisfactory project performance."
+        "number": 25,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: Performing quality assurance within the context of a project involves taking actions to eliminate causes of unsatisfactory project performance.",
+        "options": {
+            "A": "False",
+            "B": "True"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "✅ Đáp án chuẩn PMBOK là [A] False (một số ảnh HAWK/FUO ghi nhầm B).\n• Giải thích: \"taking actions to eliminate causes of unsatisfactory project performance\" là định nghĩa của Quality CONTROL (QC), KHÔNG phải Quality ASSURANCE (QA). Đồng bộ với SU2024 1, SP2025 RE & Đề Toàn False."
     },
     {
-      "number": 26,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: Performing quality control within the context of a project involves applying the planned, systematic quality activities to ensure that the project correctly employs all processes needed to meet project objectives and product requirements.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Applying planned, systematic quality activities to ensure processes are followed describes Quality Assurance, not Quality Control."
+        "number": 26,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: Performing quality control within the context of a project involves applying the planned, systematic quality activities to ensure that the project correctly employs all processes needed to meet project objectives and product requirements.",
+        "options": {
+            "A": "False",
+            "B": "True"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Applying planned, systematic quality activities to ensure processes are followed describes Quality Assurance, not Quality Control."
     },
     {
-      "number": 27,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: Authority means you have the right to apply resources, make decisions and give approvals",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "Authority is the right to apply project resources, expend funds, make decisions, or give approvals."
+        "number": 27,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: Authority means you have the right to apply resources, make decisions and give approvals",
+        "options": {
+            "A": "False",
+            "B": "True"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "Authority is the right to apply project resources, expend funds, make decisions, or give approvals."
     },
     {
-      "number": 28,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: Project Human Resource Management includes the processes that define the tasks and assign them to suitable resources, and motivate project team to complete the tasks.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "Project Human Resource Management includes processes to organize, manage, and lead the project team, including defining roles/tasks, assigning resources, and motivating the team."
+        "number": 28,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: Project Human Resource Management includes the processes that define the tasks and assign them to suitable resources, and motivate project team to complete the tasks.",
+        "options": {
+            "A": "False",
+            "B": "True"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "Project Human Resource Management includes processes to organize, manage, and lead the project team, including defining roles/tasks, assigning resources, and motivating the team."
     },
     {
-      "number": 29,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Which one of these should be the view of conflict?",
-      "options": {
-        "A": "Caused by troublemakers",
-        "B": "Often beneficial",
-        "C": "Should be avoided",
-        "D": "Must be suppressed"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "In modern project management, conflict is viewed as natural and often beneficial when managed constructively."
+        "number": 29,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which one of these should be the view of conflict?",
+        "options": {
+            "A": "Caused by troublemakers",
+            "B": "Often beneficial",
+            "C": "Should be avoided",
+            "D": "Must be suppressed"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "In modern project management, conflict is viewed as natural and often beneficial when managed constructively."
     },
     {
-      "number": 30,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Which one of these is an example of role conflict:",
-      "options": {
-        "A": "When a team member does not know why he or she should do something,",
-        "B": "When a team member does not know how to do his or her job.",
-        "C": "When two team members are trying to complete the same task.",
-        "D": "When a team member is late completing a task"
-      },
-      "answer": [
-        "C"
-      ],
-      "explanation": "Verified from image Đáp án: C"
+        "number": 30,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which one of these is an example of role conflict:",
+        "options": {
+            "A": "When a team member does not know why he or she should do something,",
+            "B": "When a team member does not know how to do his or her job.",
+            "C": "When two team members are trying to complete the same task.",
+            "D": "When a team member is late completing a task"
+        },
+        "answer": [
+            "C"
+        ],
+        "explanation": "Verified from image Đáp án: C"
     },
     {
-      "number": 31,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Which one of these is not the major source of conflict that a project manager may influence?",
-      "options": {
-        "A": "Project management",
-        "B": "Project priorities",
-        "C": "Project team",
-        "D": "Project resources"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Major sources of conflict include priorities, schedules, resources, technical opinions, administrative procedures, cost, and personality—not \"Project management\" itself."
+        "number": 31,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which one of these is not the major source of conflict that a project manager may influence?",
+        "options": {
+            "A": "Project management",
+            "B": "Project priorities",
+            "C": "Project team",
+            "D": "Project resources"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Major sources of conflict include priorities, schedules, resources, technical opinions, administrative procedures, cost, and personality—not \"Project management\" itself."
     },
     {
-      "number": 32,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Which one of these is not the approaches to conflict discussed in the Project Human Resources Management Lesson?",
-      "options": {
-        "B": "Compromising",
-        "C": "Smoothing",
-        "D": "Forcing",
-        "E": "Avoiding",
-        "F": "Uninteresting",
-        "A": "Confronting"
-      },
-      "answer": [
-        "F"
-      ],
-      "explanation": "Verified from image Đáp án: F"
+        "number": 32,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which one of these is not the approaches to conflict discussed in the Project Human Resources Management Lesson?",
+        "options": {
+            "B": "Compromising",
+            "C": "Smoothing",
+            "D": "Forcing",
+            "E": "Avoiding",
+            "F": "Uninteresting",
+            "A": "Confronting"
+        },
+        "answer": [
+            "F"
+        ],
+        "explanation": "Verified from image Đáp án: F"
     },
     {
-      "number": 33,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "When you use the RACI or Responsible, Accountable, Consult, Inform version of the RAM, those responsible persons are:",
-      "options": {
-        "A": "Providing subject matter expertise",
-        "B": "Making the final decision",
-        "C": "Being kept updated about project progress",
-        "D": "Completing the work"
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "Verified from image Đáp án: D"
+        "number": 33,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "When you use the RACI or Responsible, Accountable, Consult, Inform version of the RAM, those responsible persons are:",
+        "options": {
+            "A": "Providing subject matter expertise",
+            "B": "Making the final decision",
+            "C": "Being kept updated about project progress",
+            "D": "Completing the work"
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "Verified from image Đáp án: D"
     },
     {
-      "number": 34,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "true or false, a project manager spend most of his/her time communicating.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "A project manager spends the majority (around 90%) of their time communicating."
+        "number": 34,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "true or false, a project manager spend most of his/her time communicating.",
+        "options": {
+            "A": "False",
+            "B": "True"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "A project manager spends the majority (around 90%) of their time communicating."
     },
     {
-      "number": 35,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Which item would most likely NOT be part of a basic communication plan:",
-      "options": {
-        "C": "With whom to communicate.",
-        "D": "The best medium for the communication",
-        "A": "What they need to know.",
-        "B": "The amount of their annual bonus."
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "Verified from image Đáp án: B"
+        "number": 35,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which item would most likely NOT be part of a basic communication plan:",
+        "options": {
+            "C": "With whom to communicate.",
+            "D": "The best medium for the communication",
+            "A": "What they need to know.",
+            "B": "The amount of their annual bonus."
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "Verified from image Đáp án: B"
     },
     {
-      "number": 36,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Upward communication is communication to/from",
-      "options": {
-        "A": "Your senior management",
-        "B": "Your social groups.",
-        "C": "Your direct reports.",
-        "D": "Your peers. Ve"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Upward communication flows to and from senior management (higher levels in the organizational hierarchy)."
+        "number": 36,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Upward communication is communication to/from",
+        "options": {
+            "A": "Your senior management",
+            "B": "Your social groups.",
+            "C": "Your direct reports.",
+            "D": "Your peers. Ve"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Upward communication flows to and from senior management (higher levels in the organizational hierarchy)."
     },
     {
-      "number": 37,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Which one is the correct matching of communication methods and the explanations? Communication methods: (1) Interactive (2) Push (3) Pull Explanations: (a) Between two or more parties and multidirectional; the most efficient way to ensure common understanding. (b) Sent to recipients; does not ensure it was actually received and understood. (c) Recipients must access the information; works for large amounts of information or large audiences, each recipient accesses at their own discretion.",
-      "options": {
-        "C": "(M&(b), (2&(c), (3)&(a)",
-        "B": "(1)&(a), (2)&(c), (3)&(b)",
-        "D": "()&(b), (2&(a), (3)&(c)",
-        "E": "(1)&(c), (2)&(a), (3)&(b)",
-        "F": "(1)&c), (2)&(b), (3)&(a)",
-        "A": "(1)&(a), (2)&(b), (3)&(c)"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Interactive is multidirectional (a), Push is sent to specific recipients without guaranteeing receipt/understanding (b), and Pull requires recipients to access information at their discretion (c)."
+        "number": 37,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which one is the correct matching of communication methods and the explanations? Communication methods: (1) Interactive (2) Push (3) Pull Explanations: (a) Between two or more parties and multidirectional; the most efficient way to ensure common understanding. (b) Sent to recipients; does not ensure it was actually received and understood. (c) Recipients must access the information; works for large amounts of information or large audiences, each recipient accesses at their own discretion.",
+        "options": {
+            "C": "(M&(b), (2&(c), (3)&(a)",
+            "B": "(1)&(a), (2)&(c), (3)&(b)",
+            "D": "()&(b), (2&(a), (3)&(c)",
+            "E": "(1)&(c), (2)&(a), (3)&(b)",
+            "F": "(1)&c), (2)&(b), (3)&(a)",
+            "A": "(1)&(a), (2)&(b), (3)&(c)"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Interactive is multidirectional (a), Push is sent to specific recipients without guaranteeing receipt/understanding (b), and Pull requires recipients to access information at their discretion (c)."
     },
     {
-      "number": 38,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "During status review meetings to evaluate project performance and progress, which tool or technique is NOT preferred to use?",
-      "options": {
-        "B": "Progress report",
-        "C": "Forecasting report",
-        "D": "Test report",
-        "A": "Variance analysis"
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "Verified from image Đáp án: D"
+        "number": 38,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "During status review meetings to evaluate project performance and progress, which tool or technique is NOT preferred to use?",
+        "options": {
+            "B": "Progress report",
+            "C": "Forecasting report",
+            "D": "Test report",
+            "A": "Variance analysis"
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "Verified from image Đáp án: D"
     },
     {
-      "number": 39,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "The purpose of project risk management is to:",
-      "options": {
-        "A": "Minimize the likelihood or the impact of negative events or threats to your project and to increase the (Choose 1 answer) likelihood or impact of positive events.",
-        "B": "Neutralize the likelihood or the impact of negative events or threats to your project and to neutralize the likelihood or impact of positive events",
-        "C": "Minimize the likelihood of the impact of positive events or threats to your project and to increase the likelihood or impact of negative events.",
-        "D": "Eliminate the likelihood or the impact of negative events or threats to your project and to decrease the likelihood or impact of positive events"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Verified from image Đáp án: A"
+        "number": 39,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "The purpose of project risk management is to:",
+        "options": {
+            "A": "Minimize the likelihood or the impact of negative events or threats to your project and to increase the (Choose 1 answer) likelihood or impact of positive events.",
+            "B": "Neutralize the likelihood or the impact of negative events or threats to your project and to neutralize the likelihood or impact of positive events",
+            "C": "Minimize the likelihood of the impact of positive events or threats to your project and to increase the likelihood or impact of negative events.",
+            "D": "Eliminate the likelihood or the impact of negative events or threats to your project and to decrease the likelihood or impact of positive events"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Verified from image Đáp án: A"
     },
     {
-      "number": 40,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: The primary output from the identification of risks is the stakeholder register.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "False. The primary output of Identify Risks is the risk register."
+        "number": 40,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: The primary output from the identification of risks is the stakeholder register.",
+        "options": {
+            "A": "False",
+            "B": "True"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "False. The primary output of Identify Risks is the risk register."
     },
     {
-      "number": 41,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "If the response you choose is to accept a risk this means that:",
-      "options": {
-        "A": "You simply do not consider the risk.",
-        "B": "You change your plans so that you eliminate the risk.",
-        "C": "You note the risk but do not talk about it.",
-        "D": "You cancel the entire project."
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Active risk acceptance means acknowledging the risk without changing the plan, while establishing a contingency plan/reserve."
+        "number": 41,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "If the response you choose is to accept a risk this means that:",
+        "options": {
+            "A": "You simply do not consider the risk.",
+            "B": "You change your plans so that you eliminate the risk.",
+            "C": "You note the risk but do not talk about it.",
+            "D": "You cancel the entire project."
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Active risk acceptance means acknowledging the risk without changing the plan, while establishing a contingency plan/reserve."
     },
     {
-      "number": 42,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: During a risk brainstorming session, a team member identifies a risk. This particular risk does not seem to belong to any of the categories in your Risk Breakdown Structure (RBS). You thank him for his work, but inform him that the risk cannot be included because it does not fit any of the categories defined in the RBS.",
-      "options": {
-        "A": "True",
-        "B": "False"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "A valid identified risk should never be rejected simply because it doesn't fit existing RBS categories; the RBS can be updated or categories expanded."
+        "number": 42,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: During a risk brainstorming session, a team member identifies a risk. This particular risk does not seem to belong to any of the categories in your Risk Breakdown Structure (RBS). You thank him for his work, but inform him that the risk cannot be included because it does not fit any of the categories defined in the RBS.",
+        "options": {
+            "A": "True",
+            "B": "False"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "A valid identified risk should never be rejected simply because it doesn't fit existing RBS categories; the RBS can be updated or categories expanded."
     },
     {
-      "number": 43,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: If you are not certain who your stakeholders are, asking who will use the product or service being created can be helpful.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "Verified from image Đáp án: B"
+        "number": 43,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: If you are not certain who your stakeholders are, asking who will use the product or service being created can be helpful.",
+        "options": {
+            "A": "False",
+            "B": "True"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "Verified from image Đáp án: B"
     },
     {
-      "number": 44,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "If a difficult stakeholder has low interest and low power then as the project manager you:",
-      "options": {
-        "A": "Can try to move them to be low interest and low power so that they do not take up too much of your time.",
-        "B": "Can try to move them to be high interest and low power so they do not get in your way.",
-        "C": "Focus your time and attention on them, they are very impactful to your project and you want to keep them engaged and positive.",
-        "D": "Can ignore them, they are as you need them to be."
-      },
-      "answer": [
-        "C"
-      ],
-      "explanation": "Verified from image Đáp án: C"
+        "number": 44,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "If a difficult stakeholder has low interest and low power then as the project manager you:",
+        "options": {
+            "A": "Can try to move them to be low interest and low power so that they do not take up too much of your time.",
+            "B": "Can try to move them to be high interest and low power so they do not get in your way.",
+            "C": "Focus your time and attention on them, they are very impactful to your project and you want to keep them engaged and positive.",
+            "D": "Can ignore them, they are as you need them to be."
+        },
+        "answer": [
+            "C"
+        ],
+        "explanation": "Verified from image Đáp án: C"
     },
     {
-      "number": 45,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "You just came from a meeting with one of your project stakeholders, he knew about your project and was not against it, but did not seem to be particularly interested in it either. How would you classify him?",
-      "options": {
-        "B": "Neutral",
-        "C": "Unaware",
-        "D": "Resistant",
-        "A": "Supportive"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "Verified from image Đáp án: B"
+        "number": 45,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "You just came from a meeting with one of your project stakeholders, he knew about your project and was not against it, but did not seem to be particularly interested in it either. How would you classify him?",
+        "options": {
+            "B": "Neutral",
+            "C": "Unaware",
+            "D": "Resistant",
+            "A": "Supportive"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "Verified from image Đáp án: B"
     },
     {
-      "number": 46,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: The Project Sponsor is responsible for stakeholder expectations management.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "The Project Manager (not the Project Sponsor) is responsible for managing stakeholder expectations."
+        "number": 46,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: The Project Sponsor is responsible for stakeholder expectations management.",
+        "options": {
+            "A": "False",
+            "B": "True"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "The Project Manager (not the Project Sponsor) is responsible for managing stakeholder expectations."
     },
     {
-      "number": 47,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Your stakeholder register is your primary output and should at least contain:",
-      "options": {
-        "A": "Job descriptions, identification information, and stakeholder classification",
-        "B": "Assessment information, scope information, and stakeholder classification",
-        "C": "Assessment information, identification information, and stakeholder classification",
-        "D": "Assessment information, identification information, and risk classification"
-      },
-      "answer": [
-        "C"
-      ],
-      "explanation": "The stakeholder register contains identification information, assessment information, and stakeholder classification."
+        "number": 47,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Your stakeholder register is your primary output and should at least contain:",
+        "options": {
+            "A": "Job descriptions, identification information, and stakeholder classification",
+            "B": "Assessment information, scope information, and stakeholder classification",
+            "C": "Assessment information, identification information, and stakeholder classification",
+            "D": "Assessment information, identification information, and risk classification"
+        },
+        "answer": [
+            "C"
+        ],
+        "explanation": "The stakeholder register contains identification information, assessment information, and stakeholder classification."
     },
     {
-      "number": 48,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "The team is helping the project manager to estimate activities on their project. There are several activities they need to estimate that have not been previously done by the company. What is the best method of estimating these activities?",
-      "options": {
-        "A": "Top-down estimating",
-        "B": "Three-point estimating",
-        "C": "Parametric estimating",
-        "D": "Bottom-up estimating"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "Three-point estimating (PERT) is best when activities have not been done before and uncertainty is high."
+        "number": 48,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "The team is helping the project manager to estimate activities on their project. There are several activities they need to estimate that have not been previously done by the company. What is the best method of estimating these activities?",
+        "options": {
+            "A": "Top-down estimating",
+            "B": "Three-point estimating",
+            "C": "Parametric estimating",
+            "D": "Bottom-up estimating"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "Three-point estimating (PERT) is best when activities have not been done before and uncertainty is high."
     },
     {
-      "number": 49,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "You have a project to build a new fence. The fence will form a square. Each side is to take one day to build, and $1,000 has been budgeted per side. The sides are planned to be completed one after the other. Today is the end of day 3. Using the following project status chart to calculate project current SV:",
-      "options": {
-        "B": "EV = $2500",
-        "C": "EV=$3100",
-        "D": "EV = $2,200",
-        "E": "EV =$2650",
-        "F": "EV = $3,250 | 10D RUC",
-        "A": "SV = -$500"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "At the end of Day 3: PV = $3,000 (3 sides), EV = $1,000 + $1,000 + 50%($1,000) = $2,500, so SV = EV - PV = -$500."
+        "number": 49,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "You have a project to build a new fence. The fence will form a square. Each side is to take one day to build, and $1,000 has been budgeted per side. The sides are planned to be completed one after the other. Today is the end of day 3. Using the following project status chart to calculate project current SV:",
+        "options": {
+            "B": "EV = $2500",
+            "C": "EV=$3100",
+            "D": "EV = $2,200",
+            "E": "EV =$2650",
+            "F": "EV = $3,250 | 10D RUC",
+            "A": "SV = -$500"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "At the end of Day 3: PV = $3,000 (3 sides), EV = $1,000 + $1,000 + 50%($1,000) = $2,500, so SV = EV - PV = -$500."
     },
     {
-      "number": 50,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "In Earned Value Management Technique, you can compute the Schedule Variance (SV) by applying which of following formula?",
-      "options": {
-        "B": "SV=EV-AC",
-        "C": "SV=EV-PV",
-        "D": "SV=PV-EV",
-        "A": "SV = EV / PV"
-      },
-      "answer": [
-        "C"
-      ],
-      "explanation": "Schedule Variance (SV) is calculated as Earned Value minus Planned Value: SV = EV - PV."
+        "number": 50,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "In Earned Value Management Technique, you can compute the Schedule Variance (SV) by applying which of following formula?",
+        "options": {
+            "B": "SV=EV-AC",
+            "C": "SV=EV-PV",
+            "D": "SV=PV-EV",
+            "A": "SV = EV / PV"
+        },
+        "answer": [
+            "C"
+        ],
+        "explanation": "Schedule Variance (SV) is calculated as Earned Value minus Planned Value: SV = EV - PV."
     }
-  ],
+],
   "PMG201c_SU25_FE_4759": [
     {
       "number": 1,
@@ -22571,914 +22571,914 @@ const FE_QUESTIONS_TEXT = {
 ],
   "PMG201c_FA26_RE_MOCK_1": [
     {
-      "number": 1,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "A market demand, a business need, and a legal requirement are examples of:",
-      "options": {
-        "A": "Reasons to hire a project manager",
-        "B": "Reasons projects are initiated",
-        "C": "Reasons people or businesses become stakeholders",
-        "D": "Reasons to sponsor a project"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "Verified from image Đáp án: B\n• Nguồn đề: SU26 FEHCM 7269 (Câu 1)",
-      "imagePath": "PMG201c_SU26_FEHCM_7269/Cau_01.webp",
-      "sourceExam": "PMG201c_SU26_FEHCM_7269",
-      "sourceIndex": 1
+        "number": 1,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "A market demand, a business need, and a legal requirement are examples of:",
+        "options": {
+            "A": "Reasons to hire a project manager",
+            "B": "Reasons projects are initiated",
+            "C": "Reasons people or businesses become stakeholders",
+            "D": "Reasons to sponsor a project"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "Verified from image Đáp án: B\n• Nguồn đề: SU26 FEHCM 7269 (Câu 1)",
+        "imagePath": "PMG201c_SU26_FEHCM_7269/Cau_01.webp",
+        "sourceExam": "PMG201c_SU26_FEHCM_7269",
+        "sourceIndex": 1
     },
     {
-      "number": 2,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "All the following occur during the planning process group EXCEPT:",
-      "options": {
-        "A": "Develop Project Charter",
-        "B": "Create WBS",
-        "C": "Estimate Costs",
-        "D": "Sequence Activities"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Verified from image Đáp án: A\n• Nguồn đề: SU26 FEHCM 7269 (Câu 5)",
-      "imagePath": "PMG201c_SU26_FEHCM_7269/Cau_05.webp",
-      "sourceExam": "PMG201c_SU26_FEHCM_7269",
-      "sourceIndex": 5
+        "number": 2,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "All the following occur during the planning process group EXCEPT:",
+        "options": {
+            "A": "Develop Project Charter",
+            "B": "Create WBS",
+            "C": "Estimate Costs",
+            "D": "Sequence Activities"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Verified from image Đáp án: A\n• Nguồn đề: SU26 FEHCM 7269 (Câu 5)",
+        "imagePath": "PMG201c_SU26_FEHCM_7269/Cau_05.webp",
+        "sourceExam": "PMG201c_SU26_FEHCM_7269",
+        "sourceIndex": 5
     },
     {
-      "number": 3,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Which of the following is true about the development of a project charter?",
-      "options": {
-        "A": "The sponsor creates the project charter, and the project manager approves it",
-        "B": "The project team creates the project charter, and the PMO (Project Management Office) approves it",
-        "C": "The executive manager creates the project charter, and the functional manager approves it",
-        "D": "The project manager creates the project charter, and the sponsor approves it"
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "Verified from image Đáp án: D\n• Nguồn đề: SU26 FEHCM 7269 (Câu 6)",
-      "imagePath": "PMG201c_SU26_FEHCM_7269/Cau_06.webp",
-      "sourceExam": "PMG201c_SU26_FEHCM_7269",
-      "sourceIndex": 6
+        "number": 3,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which of the following is true about the development of a project charter?",
+        "options": {
+            "A": "The sponsor creates the project charter, and the project manager approves it",
+            "B": "The project team creates the project charter, and the PMO (Project Management Office) approves it",
+            "C": "The executive manager creates the project charter, and the functional manager approves it",
+            "D": "The project manager creates the project charter, and the sponsor approves it"
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "Verified from image Đáp án: D\n• Nguồn đề: SU26 FEHCM 7269 (Câu 6)",
+        "imagePath": "PMG201c_SU26_FEHCM_7269/Cau_06.webp",
+        "sourceExam": "PMG201c_SU26_FEHCM_7269",
+        "sourceIndex": 6
     },
     {
-      "number": 4,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Some of the major sources of conflict that a project manager may influence are:",
-      "options": {
-        "A": "Project management, project priorities, project team",
-        "B": "Priorities, schedules, resources",
-        "C": "Project charter, schedules, resources",
-        "D": "Personality conflict, network diagram, resources"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "Major sources of conflict in projects include schedules, project priorities, resources, technical opinions, administrative procedures, cost, and personality.\n• Nguồn đề: SP26 RE 6506 (Câu 31)",
-      "imagePath": "PMG201c_SP26_RE_6506/Cau_31.webp",
-      "sourceExam": "PMG201c_SP26_RE_6506",
-      "sourceIndex": 31
+        "number": 4,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Some of the major sources of conflict that a project manager may influence are:",
+        "options": {
+            "A": "Project management, project priorities, project team",
+            "B": "Priorities, schedules, resources",
+            "C": "Project charter, schedules, resources",
+            "D": "Personality conflict, network diagram, resources"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "Major sources of conflict in projects include schedules, project priorities, resources, technical opinions, administrative procedures, cost, and personality.\n• Nguồn đề: SP26 RE 6506 (Câu 31)",
+        "imagePath": "PMG201c_SP26_RE_6506/Cau_31.webp",
+        "sourceExam": "PMG201c_SP26_RE_6506",
+        "sourceIndex": 31
     },
     {
-      "number": 5,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: Influence means you have the right to apply resources, make decisions and give approvals.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Having the right to apply resources, make decisions, and give approvals describes Authority, not Influence.\n• Nguồn đề: SU26 FE 7251 (Câu 27)",
-      "imagePath": "PMG201c_SU26_FE_7251/Cau_27.webp",
-      "sourceExam": "PMG201c_SU26_FE_7251",
-      "sourceIndex": 27
+        "number": 5,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: Influence means you have the right to apply resources, make decisions and give approvals.",
+        "options": {
+            "A": "False",
+            "B": "True"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Having the right to apply resources, make decisions, and give approvals describes Authority, not Influence.\n• Nguồn đề: SU26 FE 7251 (Câu 27)",
+        "imagePath": "PMG201c_SU26_FE_7251/Cau_27.webp",
+        "sourceExam": "PMG201c_SU26_FE_7251",
+        "sourceIndex": 27
     },
     {
-      "number": 6,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: A Work Breakdown Structure (WBS) is a deliverable-oriented hierarchical decomposition of the work to be executed just by the Project Manager.",
-      "options": {
-        "A": "False",
-        "B": "True 20 i 1B) Ei"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Verified from image Đáp án: A\n• Nguồn đề: SP26 RE 6506 (Câu 11)",
-      "imagePath": "PMG201c_SP26_RE_6506/Cau_11.webp",
-      "sourceExam": "PMG201c_SP26_RE_6506",
-      "sourceIndex": 11
+        "number": 6,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: A Work Breakdown Structure (WBS) is a deliverable-oriented hierarchical decomposition of the work to be executed just by the Project Manager.",
+        "options": {
+            "A": "False",
+            "B": "True 20 i 1B) Ei"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Verified from image Đáp án: A\n• Nguồn đề: SP26 RE 6506 (Câu 11)",
+        "imagePath": "PMG201c_SP26_RE_6506/Cau_11.webp",
+        "sourceExam": "PMG201c_SP26_RE_6506",
+        "sourceIndex": 11
     },
     {
-      "number": 7,
-      "type": "multi",
-      "instruction": "(Choose 2 answers)",
-      "question": "Which of the following is NOT the output of Plan Scope Management process?",
-      "options": {
-        "A": "Scope Management Plan",
-        "B": "Requirement Management Plan",
-        "C": "Quality Management Plan",
-        "D": "Time Management Plan"
-      },
-      "answer": [
-        "C",
-        "D"
-      ],
-      "explanation": "Plan Scope Management outputs only the Scope Management Plan and Requirements Management Plan.\n• Nguồn đề: SP26 FE 6358 (Câu 27)",
-      "imagePath": "PMG201c_SP26_FE_6358/Cau_27.webp",
-      "sourceExam": "PMG201c_SP26_FE_6358",
-      "sourceIndex": 27
+        "number": 7,
+        "type": "multi",
+        "instruction": "(Choose 2 answers)",
+        "question": "Which of the following is NOT the output of Plan Scope Management process?",
+        "options": {
+            "A": "Scope Management Plan",
+            "B": "Requirement Management Plan",
+            "C": "Quality Management Plan",
+            "D": "Time Management Plan"
+        },
+        "answer": [
+            "C",
+            "D"
+        ],
+        "explanation": "Plan Scope Management outputs only the Scope Management Plan and Requirements Management Plan.\n• Nguồn đề: SP26 FE 6358 (Câu 27)",
+        "imagePath": "PMG201c_SP26_FE_6358/Cau_27.webp",
+        "sourceExam": "PMG201c_SP26_FE_6358",
+        "sourceIndex": 27
     },
     {
-      "number": 8,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Should the Project Scope Statement document include?",
-      "options": {
-        "A": "Acceptance criteria",
-        "B": "Milestones",
-        "C": "WBS (Work Breakdown Structure)",
-        "D": "WBS Dictionary"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "The Project Scope Statement includes acceptance criteria, deliverables, and exclusions.\n• Nguồn đề: SU26 FE 7251 (Câu 10)",
-      "imagePath": "PMG201c_SU26_FE_7251/Cau_10.webp",
-      "sourceExam": "PMG201c_SU26_FE_7251",
-      "sourceIndex": 10
+        "number": 8,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Should the Project Scope Statement document include?",
+        "options": {
+            "A": "Acceptance criteria",
+            "B": "Milestones",
+            "C": "WBS (Work Breakdown Structure)",
+            "D": "WBS Dictionary"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "The Project Scope Statement includes acceptance criteria, deliverables, and exclusions.\n• Nguồn đề: SU26 FE 7251 (Câu 10)",
+        "imagePath": "PMG201c_SU26_FE_7251/Cau_10.webp",
+        "sourceExam": "PMG201c_SU26_FE_7251",
+        "sourceIndex": 10
     },
     {
-      "number": 9,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: Project scope statement is better to define inclusions (in-scope items) than identify only exclusions (out of scope items).",
-      "options": {
-        "A": "False",
-        "B": "True 20 lexan"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "Verified from image Đáp án: B\n• Nguồn đề: SP26 RE 6506 (Câu 10)",
-      "imagePath": "PMG201c_SP26_RE_6506/Cau_10.webp",
-      "sourceExam": "PMG201c_SP26_RE_6506",
-      "sourceIndex": 10
+        "number": 9,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: Project scope statement is better to define inclusions (in-scope items) than identify only exclusions (out of scope items).",
+        "options": {
+            "A": "False",
+            "B": "True 20 lexan"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "Verified from image Đáp án: B\n• Nguồn đề: SP26 RE 6506 (Câu 10)",
+        "imagePath": "PMG201c_SP26_RE_6506/Cau_10.webp",
+        "sourceExam": "PMG201c_SP26_RE_6506",
+        "sourceIndex": 10
     },
     {
-      "number": 10,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Which one is not the causes of scope creep?",
-      "options": {
-        "A": "Poorly defined objectives",
-        "B": "Lack of defined change control process",
-        "C": "Changing stakeholder perspectives",
-        "D": "Increased understanding of what is takes to get it done",
-        "E": "Ability to say “NO”"
-      },
-      "answer": [
-        "E"
-      ],
-      "explanation": "Verified from image Đáp án: E\n• Nguồn đề: SU26 RE 7305 (Câu 8)",
-      "imagePath": "PMG201c_SU26_RE_7305/Cau_08.webp",
-      "sourceExam": "PMG201c_SU26_RE_7305",
-      "sourceIndex": 8
+        "number": 10,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which one is not the causes of scope creep?",
+        "options": {
+            "A": "Poorly defined objectives",
+            "B": "Lack of defined change control process",
+            "C": "Changing stakeholder perspectives",
+            "D": "Increased understanding of what is takes to get it done",
+            "E": "Ability to say “NO”"
+        },
+        "answer": [
+            "E"
+        ],
+        "explanation": "Verified from image Đáp án: E\n• Nguồn đề: SU26 RE 7305 (Câu 8)",
+        "imagePath": "PMG201c_SU26_RE_7305/Cau_08.webp",
+        "sourceExam": "PMG201c_SU26_RE_7305",
+        "sourceIndex": 8
     },
     {
-      "number": 11,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "All of the following are inputs to estimating activity durations except:",
-      "options": {
-        "A": "Enterprise Environmental Factors & Organizational Process Assets",
-        "B": "Risk Register & Scope Statement",
-        "C": "Project Documents Updates & Requirements Specifications",
-        "D": "Resource Calendars & Resource Breakdown Structure"
-      },
-      "answer": [
-        "C"
-      ],
-      "explanation": "Verified from image Đáp án: C\n• Nguồn đề: SU26 FEHCM 7269 (Câu 15)",
-      "imagePath": "PMG201c_SU26_FEHCM_7269/Cau_15.webp",
-      "sourceExam": "PMG201c_SU26_FEHCM_7269",
-      "sourceIndex": 15
+        "number": 11,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "All of the following are inputs to estimating activity durations except:",
+        "options": {
+            "A": "Enterprise Environmental Factors & Organizational Process Assets",
+            "B": "Risk Register & Scope Statement",
+            "C": "Project Documents Updates & Requirements Specifications",
+            "D": "Resource Calendars & Resource Breakdown Structure"
+        },
+        "answer": [
+            "C"
+        ],
+        "explanation": "Verified from image Đáp án: C\n• Nguồn đề: SU26 FEHCM 7269 (Câu 15)",
+        "imagePath": "PMG201c_SU26_FEHCM_7269/Cau_15.webp",
+        "sourceExam": "PMG201c_SU26_FEHCM_7269",
+        "sourceIndex": 15
     },
     {
-      "number": 12,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Which of the following is NOT the disadvantages of top-down estimating?",
-      "options": {
-        "A": "Costly to create",
-        "B": "Less accurate",
-        "C": "Requires considerable experience to do well",
-        "D": "Does not take into account the differences between projects"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Top-down estimating is quick and inexpensive to create; being costly to create is a disadvantage of bottom-up estimating.\n• Nguồn đề: SP26 FE 6358 (Câu 48)",
-      "imagePath": "PMG201c_SP26_FE_6358/Cau_48.webp",
-      "sourceExam": "PMG201c_SP26_FE_6358",
-      "sourceIndex": 48
+        "number": 12,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which of the following is NOT the disadvantages of top-down estimating?",
+        "options": {
+            "A": "Costly to create",
+            "B": "Less accurate",
+            "C": "Requires considerable experience to do well",
+            "D": "Does not take into account the differences between projects"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Top-down estimating is quick and inexpensive to create; being costly to create is a disadvantage of bottom-up estimating.\n• Nguồn đề: SP26 FE 6358 (Câu 48)",
+        "imagePath": "PMG201c_SP26_FE_6358/Cau_48.webp",
+        "sourceExam": "PMG201c_SP26_FE_6358",
+        "sourceIndex": 48
     },
     {
-      "number": 13,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: The Backward Pass is used through the activities to determine the critical path & available float of the project.",
-      "options": {
-        "A": "True",
-        "B": "False"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Verified from image Đáp án: A\n• Nguồn đề: SU26 RE 7305 (Câu 19)",
-      "imagePath": "PMG201c_SU26_RE_7305/Cau_19.webp",
-      "sourceExam": "PMG201c_SU26_RE_7305",
-      "sourceIndex": 19
+        "number": 13,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: The Backward Pass is used through the activities to determine the critical path & available float of the project.",
+        "options": {
+            "A": "True",
+            "B": "False"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Verified from image Đáp án: A\n• Nguồn đề: SU26 RE 7305 (Câu 19)",
+        "imagePath": "PMG201c_SU26_RE_7305/Cau_19.webp",
+        "sourceExam": "PMG201c_SU26_RE_7305",
+        "sourceIndex": 19
     },
     {
-      "number": 14,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Which of the following is NOT the advantages of top-down estimating?",
-      "options": {
-        "A": "Quick",
-        "B": "Activities do not need to be identified",
-        "C": "Less costly to create",
-        "D": "More accurate"
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "Top-down (analogous) estimating is quick and less costly without needing detailed activities, but it is generally less accurate than bottom-up estimating.\n• Nguồn đề: SP26 RE 6506 (Câu 19)",
-      "imagePath": "PMG201c_SP26_RE_6506/Cau_19.webp",
-      "sourceExam": "PMG201c_SP26_RE_6506",
-      "sourceIndex": 19
+        "number": 14,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which of the following is NOT the advantages of top-down estimating?",
+        "options": {
+            "A": "Quick",
+            "B": "Activities do not need to be identified",
+            "C": "Less costly to create",
+            "D": "More accurate"
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "Top-down (analogous) estimating is quick and less costly without needing detailed activities, but it is generally less accurate than bottom-up estimating.\n• Nguồn đề: SP26 RE 6506 (Câu 19)",
+        "imagePath": "PMG201c_SP26_RE_6506/Cau_19.webp",
+        "sourceExam": "PMG201c_SP26_RE_6506",
+        "sourceIndex": 19
     },
     {
-      "number": 15,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: Project Manager should consider using milestones for high level reporting",
-      "options": {
-        "A": "True",
-        "B": "False"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Milestones are ideal for high-level executive and stakeholder reporting.\n• Nguồn đề: SP2025 C2FE 3821 (Câu 16)",
-      "imagePath": "PMG201c_SP2025_C2FE_3821/Cau_16.webp",
-      "sourceExam": "PMG201c_SP2025_C2FE_3821",
-      "sourceIndex": 16
+        "number": 15,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: Project Manager should consider using milestones for high level reporting",
+        "options": {
+            "A": "True",
+            "B": "False"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Milestones are ideal for high-level executive and stakeholder reporting.\n• Nguồn đề: SP2025 C2FE 3821 (Câu 16)",
+        "imagePath": "PMG201c_SP2025_C2FE_3821/Cau_16.webp",
+        "sourceExam": "PMG201c_SP2025_C2FE_3821",
+        "sourceIndex": 16
     },
     {
-      "number": 16,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Once the logic of a network is laid out, the project manager will conduct a forward pass and a backward pass through the network. This will provide information regarding and will identify the .",
-      "options": {
-        "A": "Resource shortages, high risk activities",
-        "B": "The total duration of the project, critical path",
-        "C": "The slack for each activity, high risk activities",
-        "D": "The high risk activities, non-critical path"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "Verified from image Đáp án: B\n• Nguồn đề: SU26 FEHCM 7269 (Câu 21)",
-      "imagePath": "PMG201c_SU26_FEHCM_7269/Cau_21.webp",
-      "sourceExam": "PMG201c_SU26_FEHCM_7269",
-      "sourceIndex": 21
+        "number": 16,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Once the logic of a network is laid out, the project manager will conduct a forward pass and a backward pass through the network. This will provide information regarding and will identify the .",
+        "options": {
+            "A": "Resource shortages, high risk activities",
+            "B": "The total duration of the project, critical path",
+            "C": "The slack for each activity, high risk activities",
+            "D": "The high risk activities, non-critical path"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "Verified from image Đáp án: B\n• Nguồn đề: SU26 FEHCM 7269 (Câu 21)",
+        "imagePath": "PMG201c_SU26_FEHCM_7269/Cau_21.webp",
+        "sourceExam": "PMG201c_SU26_FEHCM_7269",
+        "sourceIndex": 21
     },
     {
-      "number": 17,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "You are building an apartment complex with four, 10,000 square foot buildings based on the same drawings you used in another city two years ago. What is the danger of estimating using the same parametric model of $50 per square foot?",
-      "options": {
-        "A": "The technical design is unstable.",
-        "B": "It's not very easy to scale.",
-        "C": "Historical cost relationships may no longer be applicable.",
-        "D": "It will take much more time than a bottoms up estimating."
-      },
-      "answer": [
-        "C"
-      ],
-      "explanation": "Verified from image Đáp án: C\n• Nguồn đề: SU26 FEHCM 7269 (Câu 24)",
-      "imagePath": "PMG201c_SU26_FEHCM_7269/Cau_24.webp",
-      "sourceExam": "PMG201c_SU26_FEHCM_7269",
-      "sourceIndex": 24
+        "number": 17,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "You are building an apartment complex with four, 10,000 square foot buildings based on the same drawings you used in another city two years ago. What is the danger of estimating using the same parametric model of $50 per square foot?",
+        "options": {
+            "A": "The technical design is unstable.",
+            "B": "It's not very easy to scale.",
+            "C": "Historical cost relationships may no longer be applicable.",
+            "D": "It will take much more time than a bottoms up estimating."
+        },
+        "answer": [
+            "C"
+        ],
+        "explanation": "Verified from image Đáp án: C\n• Nguồn đề: SU26 FEHCM 7269 (Câu 24)",
+        "imagePath": "PMG201c_SU26_FEHCM_7269/Cau_24.webp",
+        "sourceExam": "PMG201c_SU26_FEHCM_7269",
+        "sourceIndex": 24
     },
     {
-      "number": 18,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: If \"develop online modules\" needs to finish before \"review online modules\" can finish, that is called a finish to finish relationship.",
-      "options": {
-        "A": "True",
-        "B": "False"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Verified from image Đáp án: A\n• Nguồn đề: SU26 RE 7305 (Câu 16)",
-      "imagePath": "PMG201c_SU26_RE_7305/Cau_16.webp",
-      "sourceExam": "PMG201c_SU26_RE_7305",
-      "sourceIndex": 16
+        "number": 18,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: If \"develop online modules\" needs to finish before \"review online modules\" can finish, that is called a finish to finish relationship.",
+        "options": {
+            "A": "True",
+            "B": "False"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Verified from image Đáp án: A\n• Nguồn đề: SU26 RE 7305 (Câu 16)",
+        "imagePath": "PMG201c_SU26_RE_7305/Cau_16.webp",
+        "sourceExam": "PMG201c_SU26_RE_7305",
+        "sourceIndex": 16
     },
     {
-      "number": 19,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: The Fast Tracking is the approach to add more resources (labor, overtime, etc.) into the activities to reduce their durations.",
-      "options": {
-        "A": "True",
-        "B": "False"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "Verified from image Đáp án: B\n• Nguồn đề: SU26 RE 7305 (Câu 20)",
-      "imagePath": "PMG201c_SU26_RE_7305/Cau_20.webp",
-      "sourceExam": "PMG201c_SU26_RE_7305",
-      "sourceIndex": 20
+        "number": 19,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: The Fast Tracking is the approach to add more resources (labor, overtime, etc.) into the activities to reduce their durations.",
+        "options": {
+            "A": "True",
+            "B": "False"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "Verified from image Đáp án: B\n• Nguồn đề: SU26 RE 7305 (Câu 20)",
+        "imagePath": "PMG201c_SU26_RE_7305/Cau_20.webp",
+        "sourceExam": "PMG201c_SU26_RE_7305",
+        "sourceIndex": 20
     },
     {
-      "number": 20,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "You have finished planning and have begun executing the project when the client asks if you would shorten the project duration so that the project can finish 2 weeks earlier than the original plan. How are the triple constraints affected?",
-      "options": {
-        "A": "Scope and cost may both be affected",
-        "B": "Neither scope nor cost will be affected in any situation",
-        "C": "Costwill reduce as the project duration is shortened and scope is not changed",
-        "D": "There is no relevant option except the project must be cut down on scope"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Under the triple constraint (scope, time, cost), shortening the schedule typically requires increasing cost (crashing/fast tracking) and/or reducing scope.\n• Nguồn đề: FA25 FE 5632 (Câu 4)",
-      "imagePath": "PMG201c_FA25_FE_5632/Cau_04.webp",
-      "sourceExam": "PMG201c_FA25_FE_5632",
-      "sourceIndex": 4
+        "number": 20,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "You have finished planning and have begun executing the project when the client asks if you would shorten the project duration so that the project can finish 2 weeks earlier than the original plan. How are the triple constraints affected?",
+        "options": {
+            "A": "Scope and cost may both be affected",
+            "B": "Neither scope nor cost will be affected in any situation",
+            "C": "Costwill reduce as the project duration is shortened and scope is not changed",
+            "D": "There is no relevant option except the project must be cut down on scope"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Under the triple constraint (scope, time, cost), shortening the schedule typically requires increasing cost (crashing/fast tracking) and/or reducing scope.\n• Nguồn đề: FA25 FE 5632 (Câu 4)",
+        "imagePath": "PMG201c_FA25_FE_5632/Cau_04.webp",
+        "sourceExam": "PMG201c_FA25_FE_5632",
+        "sourceIndex": 4
     },
     {
-      "number": 21,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "The discipline of quality management complements the discipline of project management. Both recognize all but one of the following:",
-      "options": {
-        "A": "Management satisfaction",
-        "B": "Prevention over inspection",
-        "C": "Continuous improvement",
-        "D": "Management responsibility"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Both quality management and project management recognize customer satisfaction (not management satisfaction), prevention over inspection, continuous improvement, and management responsibility.\n• Nguồn đề: SP26 FE 6358 (Câu 20)",
-      "imagePath": "PMG201c_SP26_FE_6358/Cau_20.webp",
-      "sourceExam": "PMG201c_SP26_FE_6358",
-      "sourceIndex": 20
+        "number": 21,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "The discipline of quality management complements the discipline of project management. Both recognize all but one of the following:",
+        "options": {
+            "A": "Management satisfaction",
+            "B": "Prevention over inspection",
+            "C": "Continuous improvement",
+            "D": "Management responsibility"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Both quality management and project management recognize customer satisfaction (not management satisfaction), prevention over inspection, continuous improvement, and management responsibility.\n• Nguồn đề: SP26 FE 6358 (Câu 20)",
+        "imagePath": "PMG201c_SP26_FE_6358/Cau_20.webp",
+        "sourceExam": "PMG201c_SP26_FE_6358",
+        "sourceIndex": 20
     },
     {
-      "number": 22,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: Project quality focuses on the project management processes used to meet project objectives.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "Project quality focuses on the project management processes used to meet project objectives.\n• Nguồn đề: SU26 FE 7251 (Câu 23)",
-      "imagePath": "PMG201c_SU26_FE_7251/Cau_23.webp",
-      "sourceExam": "PMG201c_SU26_FE_7251",
-      "sourceIndex": 23
+        "number": 22,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: Project quality focuses on the project management processes used to meet project objectives.",
+        "options": {
+            "A": "False",
+            "B": "True"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "Project quality focuses on the project management processes used to meet project objectives.\n• Nguồn đề: SU26 FE 7251 (Câu 23)",
+        "imagePath": "PMG201c_SU26_FE_7251/Cau_23.webp",
+        "sourceExam": "PMG201c_SU26_FE_7251",
+        "sourceIndex": 23
     },
     {
-      "number": 23,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "The Process Improvement Plan is:",
-      "options": {
-        "A": "The number one component of the project management plan.",
-        "B": "A subsidiary, or component of the project management plan."
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "The Process Improvement Plan is a subsidiary component of the Project Management Plan.\n• Nguồn đề: SU26 FE 7251 (Câu 24)",
-      "imagePath": "PMG201c_SU26_FE_7251/Cau_24.webp",
-      "sourceExam": "PMG201c_SU26_FE_7251",
-      "sourceIndex": 24
+        "number": 23,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "The Process Improvement Plan is:",
+        "options": {
+            "A": "The number one component of the project management plan.",
+            "B": "A subsidiary, or component of the project management plan."
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "The Process Improvement Plan is a subsidiary component of the Project Management Plan.\n• Nguồn đề: SU26 FE 7251 (Câu 24)",
+        "imagePath": "PMG201c_SU26_FE_7251/Cau_24.webp",
+        "sourceExam": "PMG201c_SU26_FE_7251",
+        "sourceIndex": 24
     },
     {
-      "number": 24,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: Performing quality control within the context of a project involves taking actions to eliminate causes of unsatisfactory project performance.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "Verified from image Đáp án: B\n• Nguồn đề: SU26 RE 7305 (Câu 30)",
-      "imagePath": "PMG201c_SU26_RE_7305/Cau_30.webp",
-      "sourceExam": "PMG201c_SU26_RE_7305",
-      "sourceIndex": 30
+        "number": 24,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: Performing quality control within the context of a project involves taking actions to eliminate causes of unsatisfactory project performance.",
+        "options": {
+            "A": "False",
+            "B": "True"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "Verified from image Đáp án: B\n• Nguồn đề: SU26 RE 7305 (Câu 30)",
+        "imagePath": "PMG201c_SU26_RE_7305/Cau_30.webp",
+        "sourceExam": "PMG201c_SU26_RE_7305",
+        "sourceIndex": 30
     },
     {
-      "number": 25,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: The Process Improvement Plan is a component of the project management plan that details how project management and development processes are to be analyzed in order to identify how to increase their value.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "The Process Improvement Plan is a component of the project management plan detailing how processes are analyzed to identify activities that enhance value.\n• Nguồn đề: SP26 RE 6506 (Câu 24)",
-      "imagePath": "PMG201c_SP26_RE_6506/Cau_24.webp",
-      "sourceExam": "PMG201c_SP26_RE_6506",
-      "sourceIndex": 24
+        "number": 25,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: The Process Improvement Plan is a component of the project management plan that details how project management and development processes are to be analyzed in order to identify how to increase their value.",
+        "options": {
+            "A": "False",
+            "B": "True"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "The Process Improvement Plan is a component of the project management plan detailing how processes are analyzed to identify activities that enhance value.\n• Nguồn đề: SP26 RE 6506 (Câu 24)",
+        "imagePath": "PMG201c_SP26_RE_6506/Cau_24.webp",
+        "sourceExam": "PMG201c_SP26_RE_6506",
+        "sourceIndex": 24
     },
     {
-      "number": 26,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: Product quality focuses on the project management processes used to meet project objectives.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Verified from image Đáp án: A\n• Nguồn đề: SU26 RE 7305 (Câu 28)",
-      "imagePath": "PMG201c_SU26_RE_7305/Cau_28.webp",
-      "sourceExam": "PMG201c_SU26_RE_7305",
-      "sourceIndex": 28
+        "number": 26,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: Product quality focuses on the project management processes used to meet project objectives.",
+        "options": {
+            "A": "False",
+            "B": "True"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Verified from image Đáp án: A\n• Nguồn đề: SU26 RE 7305 (Câu 28)",
+        "imagePath": "PMG201c_SU26_RE_7305/Cau_28.webp",
+        "sourceExam": "PMG201c_SU26_RE_7305",
+        "sourceIndex": 28
     },
     {
-      "number": 27,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: Your role as the project manager during quality control is to work with a representative of quality control department who will create a test plan and test cases which will be used to test the product you are creating in order to prevent defects from reaching your customer.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "During quality control, the PM works with QC representatives to create test plans/cases to prevent defects from reaching the customer.\n• Nguồn đề: SP26 FE 6358 (Câu 18)",
-      "imagePath": "PMG201c_SP26_FE_6358/Cau_18.webp",
-      "sourceExam": "PMG201c_SP26_FE_6358",
-      "sourceIndex": 18
+        "number": 27,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: Your role as the project manager during quality control is to work with a representative of quality control department who will create a test plan and test cases which will be used to test the product you are creating in order to prevent defects from reaching your customer.",
+        "options": {
+            "A": "False",
+            "B": "True"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "During quality control, the PM works with QC representatives to create test plans/cases to prevent defects from reaching the customer.\n• Nguồn đề: SP26 FE 6358 (Câu 18)",
+        "imagePath": "PMG201c_SP26_FE_6358/Cau_18.webp",
+        "sourceExam": "PMG201c_SP26_FE_6358",
+        "sourceIndex": 18
     },
     {
-      "number": 28,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: Performing quality assurance within the context of a project involves taking actions to eliminate causes of unsatisfactory project performance.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "In this course framework, performing quality assurance involves taking actions to eliminate causes of unsatisfactory project performance.\n• Nguồn đề: SU26 FE 7251 (Câu 25)",
-      "imagePath": "PMG201c_SU26_FE_7251/Cau_25.webp",
-      "sourceExam": "PMG201c_SU26_FE_7251",
-      "sourceIndex": 25
+        "number": 28,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: Performing quality assurance within the context of a project involves taking actions to eliminate causes of unsatisfactory project performance.",
+        "options": {
+            "A": "False",
+            "B": "True"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "✅ Đáp án chuẩn PMBOK là [A] False (một số ảnh HAWK/FUO ghi nhầm B).\n• Giải thích: \"taking actions to eliminate causes of unsatisfactory project performance\" là định nghĩa của Quality CONTROL (QC), KHÔNG phải Quality ASSURANCE (QA). Đồng bộ với SU2024 1, SP2025 RE & Đề Toàn False.",
+        "imagePath": "PMG201c_SU26_FE_7251/Cau_25.webp",
+        "sourceExam": "PMG201c_SU26_FE_7251",
+        "sourceIndex": 25
     },
     {
-      "number": 29,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: Performing quality control within the context of a project involves applying the planned, systematic quality activities to ensure that the project correctly employs all processes needed to meet project objectives and product requirements.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Applying planned, systematic quality activities to ensure processes are followed describes Quality Assurance, not Quality Control.\n• Nguồn đề: SU26 FE 7251 (Câu 26)",
-      "imagePath": "PMG201c_SU26_FE_7251/Cau_26.webp",
-      "sourceExam": "PMG201c_SU26_FE_7251",
-      "sourceIndex": 26
+        "number": 29,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: Performing quality control within the context of a project involves applying the planned, systematic quality activities to ensure that the project correctly employs all processes needed to meet project objectives and product requirements.",
+        "options": {
+            "A": "False",
+            "B": "True"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Applying planned, systematic quality activities to ensure processes are followed describes Quality Assurance, not Quality Control.\n• Nguồn đề: SU26 FE 7251 (Câu 26)",
+        "imagePath": "PMG201c_SU26_FE_7251/Cau_26.webp",
+        "sourceExam": "PMG201c_SU26_FE_7251",
+        "sourceIndex": 26
     },
     {
-      "number": 30,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Which one of these most correctly defines management reserve?",
-      "options": {
-        "A": "Per our lesson, management reserve and contingency are exactly the same.",
-        "B": "Management reserve is not tied to specific work packages it is for the entire project.",
-        "C": "Management reserve is tied to specific work packages.",
-        "D": "Management reserve is tied to a specific milestone or event."
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "Verified from image Đáp án: B\n• Nguồn đề: SU26 RE 7305 (Câu 25)",
-      "imagePath": "PMG201c_SU26_RE_7305/Cau_25.webp",
-      "sourceExam": "PMG201c_SU26_RE_7305",
-      "sourceIndex": 25
+        "number": 30,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which one of these most correctly defines management reserve?",
+        "options": {
+            "A": "Per our lesson, management reserve and contingency are exactly the same.",
+            "B": "Management reserve is not tied to specific work packages it is for the entire project.",
+            "C": "Management reserve is tied to specific work packages.",
+            "D": "Management reserve is tied to a specific milestone or event."
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "Verified from image Đáp án: B\n• Nguồn đề: SU26 RE 7305 (Câu 25)",
+        "imagePath": "PMG201c_SU26_RE_7305/Cau_25.webp",
+        "sourceExam": "PMG201c_SU26_RE_7305",
+        "sourceIndex": 25
     },
     {
-      "number": 31,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Downward communication is communication to/from:",
-      "options": {
-        "A": "Your senior management.",
-        "B": "Your social groups.",
-        "C": "Your direct reports.",
-        "D": "Your peers."
-      },
-      "answer": [
-        "C"
-      ],
-      "explanation": "Verified from image Đáp án: C\n• Nguồn đề: SU26 FEHCM 7269 (Câu 40)",
-      "imagePath": "PMG201c_SU26_FEHCM_7269/Cau_40.webp",
-      "sourceExam": "PMG201c_SU26_FEHCM_7269",
-      "sourceIndex": 40
+        "number": 31,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Downward communication is communication to/from:",
+        "options": {
+            "A": "Your senior management.",
+            "B": "Your social groups.",
+            "C": "Your direct reports.",
+            "D": "Your peers."
+        },
+        "answer": [
+            "C"
+        ],
+        "explanation": "Verified from image Đáp án: C\n• Nguồn đề: SU26 FEHCM 7269 (Câu 40)",
+        "imagePath": "PMG201c_SU26_FEHCM_7269/Cau_40.webp",
+        "sourceExam": "PMG201c_SU26_FEHCM_7269",
+        "sourceIndex": 40
     },
     {
-      "number": 32,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: Project Human Resource Management includes the processes that define the tasks and assign them to suitable resources, and motivate project team to complete the tasks.",
-      "options": {
-        "A": "False",
-        "B": "True 5"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "Project Human Resource Management includes processes to organize, manage, and lead the project team, including defining roles/tasks, assigning resources, and motivating the team.\n• Nguồn đề: SP26 RE 6506 (Câu 28)",
-      "imagePath": "PMG201c_SP26_RE_6506/Cau_28.webp",
-      "sourceExam": "PMG201c_SP26_RE_6506",
-      "sourceIndex": 28
+        "number": 32,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: Project Human Resource Management includes the processes that define the tasks and assign them to suitable resources, and motivate project team to complete the tasks.",
+        "options": {
+            "A": "False",
+            "B": "True 5"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "Project Human Resource Management includes processes to organize, manage, and lead the project team, including defining roles/tasks, assigning resources, and motivating the team.\n• Nguồn đề: SP26 RE 6506 (Câu 28)",
+        "imagePath": "PMG201c_SP26_RE_6506/Cau_28.webp",
+        "sourceExam": "PMG201c_SP26_RE_6506",
+        "sourceIndex": 28
     },
     {
-      "number": 33,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Which item would most likely NOT be part of a basic communication plan:",
-      "options": {
-        "A": "What they need to know.",
-        "B": "The amount of their annual bonus.",
-        "C": "With whom to communicate.",
-        "D": "The best medium for the communication."
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "Verified from image Đáp án: B\n• Nguồn đề: SP26 RE 6506 (Câu 35)",
-      "imagePath": "PMG201c_SP26_RE_6506/Cau_35.webp",
-      "sourceExam": "PMG201c_SP26_RE_6506",
-      "sourceIndex": 35
+        "number": 33,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which item would most likely NOT be part of a basic communication plan:",
+        "options": {
+            "A": "What they need to know.",
+            "B": "The amount of their annual bonus.",
+            "C": "With whom to communicate.",
+            "D": "The best medium for the communication."
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "Verified from image Đáp án: B\n• Nguồn đề: SP26 RE 6506 (Câu 35)",
+        "imagePath": "PMG201c_SP26_RE_6506/Cau_35.webp",
+        "sourceExam": "PMG201c_SP26_RE_6506",
+        "sourceIndex": 35
     },
     {
-      "number": 34,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: Project Human Resource Management includes the processes that organize, manage, and lead the project team.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "Project Human Resource Management includes the processes that organize, manage, and lead the project team.\n• Nguồn đề: SU26 FE 7251 (Câu 28)",
-      "imagePath": "PMG201c_SU26_FE_7251/Cau_28.webp",
-      "sourceExam": "PMG201c_SU26_FE_7251",
-      "sourceIndex": 28
+        "number": 34,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: Project Human Resource Management includes the processes that organize, manage, and lead the project team.",
+        "options": {
+            "A": "False",
+            "B": "True"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "Project Human Resource Management includes the processes that organize, manage, and lead the project team.\n• Nguồn đề: SU26 FE 7251 (Câu 28)",
+        "imagePath": "PMG201c_SU26_FE_7251/Cau_28.webp",
+        "sourceExam": "PMG201c_SU26_FE_7251",
+        "sourceIndex": 28
     },
     {
-      "number": 35,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "What are the 5 approaches to conflict discussed in the Project Human Resources Management Lesson?",
-      "options": {
-        "A": "Confronting, Compromising, Smoothing, Uninterested, Challenging. <",
-        "B": "Communicating, Compromising, Smoothing, Forcing, Avoiding.",
-        "C": "Confronting, Compromising, Smoothing, Forcing, Avoiding.",
-        "D": "Confronting, Challenging, Smoothing, Forcing, Avoiding. p((Exan"
-      },
-      "answer": [
-        "C"
-      ],
-      "explanation": "The 5 conflict resolution approaches are Confronting, Compromising, Smoothing, Forcing, and Avoiding.\n• Nguồn đề: SP26 RE 6506 (Câu 32)",
-      "imagePath": "PMG201c_SP26_RE_6506/Cau_32.webp",
-      "sourceExam": "PMG201c_SP26_RE_6506",
-      "sourceIndex": 32
+        "number": 35,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "What are the 5 approaches to conflict discussed in the Project Human Resources Management Lesson?",
+        "options": {
+            "A": "Confronting, Compromising, Smoothing, Uninterested, Challenging. <",
+            "B": "Communicating, Compromising, Smoothing, Forcing, Avoiding.",
+            "C": "Confronting, Compromising, Smoothing, Forcing, Avoiding.",
+            "D": "Confronting, Challenging, Smoothing, Forcing, Avoiding. p((Exan"
+        },
+        "answer": [
+            "C"
+        ],
+        "explanation": "The 5 conflict resolution approaches are Confronting, Compromising, Smoothing, Forcing, and Avoiding.\n• Nguồn đề: SP26 RE 6506 (Câu 32)",
+        "imagePath": "PMG201c_SP26_RE_6506/Cau_32.webp",
+        "sourceExam": "PMG201c_SP26_RE_6506",
+        "sourceIndex": 32
     },
     {
-      "number": 36,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: Conflict management is the process by which the project manager uses appropriate managerial techniques to deal with the inevitable disagreements that develop among those working toward project accomplishment.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "Conflict management is the process of using managerial techniques to resolve disagreements among team members.\n• Nguồn đề: SP26 FE 6358 (Câu 45)",
-      "imagePath": "PMG201c_SP26_FE_6358/Cau_45.webp",
-      "sourceExam": "PMG201c_SP26_FE_6358",
-      "sourceIndex": 45
+        "number": 36,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: Conflict management is the process by which the project manager uses appropriate managerial techniques to deal with the inevitable disagreements that develop among those working toward project accomplishment.",
+        "options": {
+            "A": "False",
+            "B": "True"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "Conflict management is the process of using managerial techniques to resolve disagreements among team members.\n• Nguồn đề: SP26 FE 6358 (Câu 45)",
+        "imagePath": "PMG201c_SP26_FE_6358/Cau_45.webp",
+        "sourceExam": "PMG201c_SP26_FE_6358",
+        "sourceIndex": 45
     },
     {
-      "number": 37,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Which one of these should be the view of conflict?",
-      "options": {
-        "A": "Caused by troublemakers",
-        "B": "Often beneficial",
-        "C": "Should be avoided",
-        "D": "Must be suppressed"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "In modern project management, conflict is viewed as natural and often beneficial when managed constructively.\n• Nguồn đề: SU26 FE 7251 (Câu 29)",
-      "imagePath": "PMG201c_SU26_FE_7251/Cau_29.webp",
-      "sourceExam": "PMG201c_SU26_FE_7251",
-      "sourceIndex": 29
+        "number": 37,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which one of these should be the view of conflict?",
+        "options": {
+            "A": "Caused by troublemakers",
+            "B": "Often beneficial",
+            "C": "Should be avoided",
+            "D": "Must be suppressed"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "In modern project management, conflict is viewed as natural and often beneficial when managed constructively.\n• Nguồn đề: SU26 FE 7251 (Câu 29)",
+        "imagePath": "PMG201c_SU26_FE_7251/Cau_29.webp",
+        "sourceExam": "PMG201c_SU26_FE_7251",
+        "sourceIndex": 29
     },
     {
-      "number": 38,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Lateral communication is NOT communication to/from:",
-      "options": {
-        "A": "Your customers.",
-        "B": "Your friends.",
-        "C": "Your subordinates.",
-        "D": "Your peers."
-      },
-      "answer": [
-        "C"
-      ],
-      "explanation": "Lateral communication is horizontal communication with peers/friends/customers; communication with subordinates is vertical.\n• Nguồn đề: SU26 FE 7251 (Câu 36)",
-      "imagePath": "PMG201c_SU26_FE_7251/Cau_36.webp",
-      "sourceExam": "PMG201c_SU26_FE_7251",
-      "sourceIndex": 36
+        "number": 38,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Lateral communication is NOT communication to/from:",
+        "options": {
+            "A": "Your customers.",
+            "B": "Your friends.",
+            "C": "Your subordinates.",
+            "D": "Your peers."
+        },
+        "answer": [
+            "C"
+        ],
+        "explanation": "Lateral communication is horizontal communication with peers/friends/customers; communication with subordinates is vertical.\n• Nguồn đề: SU26 FE 7251 (Câu 36)",
+        "imagePath": "PMG201c_SU26_FE_7251/Cau_36.webp",
+        "sourceExam": "PMG201c_SU26_FE_7251",
+        "sourceIndex": 36
     },
     {
-      "number": 39,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: Performance reporting aims to inform stakeholders the good achievements of the project's objectives weekly or monthly.",
-      "options": {
-        "A": "True",
-        "B": "False"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "Performance reporting communicates actual performance vs. baseline (both good and bad), not only good achievements.\n• Nguồn đề: SU26 FE 7251 (Câu 38)",
-      "imagePath": "PMG201c_SU26_FE_7251/Cau_38.webp",
-      "sourceExam": "PMG201c_SU26_FE_7251",
-      "sourceIndex": 38
+        "number": 39,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: Performance reporting aims to inform stakeholders the good achievements of the project's objectives weekly or monthly.",
+        "options": {
+            "A": "True",
+            "B": "False"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "Performance reporting communicates actual performance vs. baseline (both good and bad), not only good achievements.\n• Nguồn đề: SU26 FE 7251 (Câu 38)",
+        "imagePath": "PMG201c_SU26_FE_7251/Cau_38.webp",
+        "sourceExam": "PMG201c_SU26_FE_7251",
+        "sourceIndex": 38
     },
     {
-      "number": 40,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Which one of these is an example of role conflict:",
-      "options": {
-        "A": "When a team member does not know why he or she should do something.",
-        "B": "When a team member does not know how to do his or her job.",
-        "C": "When two team members are trying to complete the same task.",
-        "D": "When a team member is late completing a task."
-      },
-      "answer": [
-        "C"
-      ],
-      "explanation": "Verified from image Đáp án: C\n• Nguồn đề: SU26 RE 7305 (Câu 33)",
-      "imagePath": "PMG201c_SU26_RE_7305/Cau_33.webp",
-      "sourceExam": "PMG201c_SU26_RE_7305",
-      "sourceIndex": 33
+        "number": 40,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which one of these is an example of role conflict:",
+        "options": {
+            "A": "When a team member does not know why he or she should do something.",
+            "B": "When a team member does not know how to do his or her job.",
+            "C": "When two team members are trying to complete the same task.",
+            "D": "When a team member is late completing a task."
+        },
+        "answer": [
+            "C"
+        ],
+        "explanation": "Verified from image Đáp án: C\n• Nguồn đề: SU26 RE 7305 (Câu 33)",
+        "imagePath": "PMG201c_SU26_RE_7305/Cau_33.webp",
+        "sourceExam": "PMG201c_SU26_RE_7305",
+        "sourceIndex": 33
     },
     {
-      "number": 41,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "You just came from a meeting with one of your project stakeholders, he knew about your project and also its potential impacts, and he always supported for the work and its outcomes. How would you classify him?",
-      "options": {
-        "A": "Supportive",
-        "B": "Neutral",
-        "C": "Unaware",
-        "D": "Leading"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "A stakeholder who is aware of the project and supportive of its work and outcomes is classified as Supportive.\n• Nguồn đề: SU26 FE 7251 (Câu 45)",
-      "imagePath": "PMG201c_SU26_FE_7251/Cau_45.webp",
-      "sourceExam": "PMG201c_SU26_FE_7251",
-      "sourceIndex": 45
+        "number": 41,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "You just came from a meeting with one of your project stakeholders, he knew about your project and also its potential impacts, and he always supported for the work and its outcomes. How would you classify him?",
+        "options": {
+            "A": "Supportive",
+            "B": "Neutral",
+            "C": "Unaware",
+            "D": "Leading"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "A stakeholder who is aware of the project and supportive of its work and outcomes is classified as Supportive.\n• Nguồn đề: SU26 FE 7251 (Câu 45)",
+        "imagePath": "PMG201c_SU26_FE_7251/Cau_45.webp",
+        "sourceExam": "PMG201c_SU26_FE_7251",
+        "sourceIndex": 45
     },
     {
-      "number": 42,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: The Project Sponsor is responsible for stakeholder expectations management.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "The Project Manager (not the Project Sponsor) is responsible for managing stakeholder expectations.\n• Nguồn đề: SP26 RE 6506 (Câu 46)",
-      "imagePath": "PMG201c_SP26_RE_6506/Cau_46.webp",
-      "sourceExam": "PMG201c_SP26_RE_6506",
-      "sourceIndex": 46
+        "number": 42,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: The Project Sponsor is responsible for stakeholder expectations management.",
+        "options": {
+            "A": "False",
+            "B": "True"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "The Project Manager (not the Project Sponsor) is responsible for managing stakeholder expectations.\n• Nguồn đề: SP26 RE 6506 (Câu 46)",
+        "imagePath": "PMG201c_SP26_RE_6506/Cau_46.webp",
+        "sourceExam": "PMG201c_SP26_RE_6506",
+        "sourceIndex": 46
     },
     {
-      "number": 43,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: The Project Manager is responsible for stakeholder expectations management.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "The Project Manager is responsible for managing stakeholder expectations.\n• Nguồn đề: SU26 FE 7251 (Câu 46)",
-      "imagePath": "PMG201c_SU26_FE_7251/Cau_46.webp",
-      "sourceExam": "PMG201c_SU26_FE_7251",
-      "sourceIndex": 46
+        "number": 43,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: The Project Manager is responsible for stakeholder expectations management.",
+        "options": {
+            "A": "False",
+            "B": "True"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "The Project Manager is responsible for managing stakeholder expectations.\n• Nguồn đề: SU26 FE 7251 (Câu 46)",
+        "imagePath": "PMG201c_SU26_FE_7251/Cau_46.webp",
+        "sourceExam": "PMG201c_SU26_FE_7251",
+        "sourceIndex": 46
     },
     {
-      "number": 44,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "You just came from a meeting with one of your project stakeholders, he knew well about your project and also its potential impacts, and actively engaged in ensuring that the project is a success. How would you classify him?",
-      "options": {
-        "A": "Supportive",
-        "B": "Neutral",
-        "C": "Unaware",
-        "D": "Leading"
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "A stakeholder who is aware and actively engaged in ensuring project success is classified as Leading.\n• Nguồn đề: SP26 FE 6358 (Câu 14)",
-      "imagePath": "PMG201c_SP26_FE_6358/Cau_14.webp",
-      "sourceExam": "PMG201c_SP26_FE_6358",
-      "sourceIndex": 14
+        "number": 44,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "You just came from a meeting with one of your project stakeholders, he knew well about your project and also its potential impacts, and actively engaged in ensuring that the project is a success. How would you classify him?",
+        "options": {
+            "A": "Supportive",
+            "B": "Neutral",
+            "C": "Unaware",
+            "D": "Leading"
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "A stakeholder who is aware and actively engaged in ensuring project success is classified as Leading.\n• Nguồn đề: SP26 FE 6358 (Câu 14)",
+        "imagePath": "PMG201c_SP26_FE_6358/Cau_14.webp",
+        "sourceExam": "PMG201c_SP26_FE_6358",
+        "sourceIndex": 14
     },
     {
-      "number": 45,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: The primary goal of project risk management is to maximize the likelihood and impact of negative events or threats and to minimize the likelihood and impact of positive events or opportunities.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Project risk management aims to minimize threats and maximize opportunities, not the reverse.\n• Nguồn đề: SU26 FE 7251 (Câu 39)",
-      "imagePath": "PMG201c_SU26_FE_7251/Cau_39.webp",
-      "sourceExam": "PMG201c_SU26_FE_7251",
-      "sourceIndex": 39
+        "number": 45,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: The primary goal of project risk management is to maximize the likelihood and impact of negative events or threats and to minimize the likelihood and impact of positive events or opportunities.",
+        "options": {
+            "A": "False",
+            "B": "True"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Project risk management aims to minimize threats and maximize opportunities, not the reverse.\n• Nguồn đề: SU26 FE 7251 (Câu 39)",
+        "imagePath": "PMG201c_SU26_FE_7251/Cau_39.webp",
+        "sourceExam": "PMG201c_SU26_FE_7251",
+        "sourceIndex": 39
     },
     {
-      "number": 46,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "The purpose of project risk management is to:",
-      "options": {
-        "A": "Minimize the likelihood or the impact of negative events or threats to your project and to increase the likelihood or impact of positive events.",
-        "B": "Neutralize the likelihood or the impact of negative events or threats to your project and to neutralize the likelihood or impact of positive events.",
-        "C": "Minimize the likelihood or the impact of positive events or threats to your project and to increase the likelihood or impact of negative events.",
-        "D": "Eliminate the likelihood or the impact of negative events or threats to your project and to decrease the likelihood or impact of positive events."
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Verified from image Đáp án: A\n• Nguồn đề: SU26 RE 7305 (Câu 41)",
-      "imagePath": "PMG201c_SU26_RE_7305/Cau_41.webp",
-      "sourceExam": "PMG201c_SU26_RE_7305",
-      "sourceIndex": 41
+        "number": 46,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "The purpose of project risk management is to:",
+        "options": {
+            "A": "Minimize the likelihood or the impact of negative events or threats to your project and to increase the likelihood or impact of positive events.",
+            "B": "Neutralize the likelihood or the impact of negative events or threats to your project and to neutralize the likelihood or impact of positive events.",
+            "C": "Minimize the likelihood or the impact of positive events or threats to your project and to increase the likelihood or impact of negative events.",
+            "D": "Eliminate the likelihood or the impact of negative events or threats to your project and to decrease the likelihood or impact of positive events."
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Verified from image Đáp án: A\n• Nguồn đề: SU26 RE 7305 (Câu 41)",
+        "imagePath": "PMG201c_SU26_RE_7305/Cau_41.webp",
+        "sourceExam": "PMG201c_SU26_RE_7305",
+        "sourceIndex": 41
     },
     {
-      "number": 47,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "All of the following tools and techniques can be valuable in risk identification, EXCEPT:",
-      "options": {
-        "A": "SWOT (Strengths, Opportunities, Weaknesses, Threats)",
-        "B": "Reviewing and evaluating project documents",
-        "C": "Reviewing similar projects executed in past",
-        "D": "EVM (Earned Value Management)"
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "EVM is used for cost/schedule performance monitoring, not risk identification.\n• Nguồn đề: SP2025 C2FE 3821 (Câu 44)",
-      "imagePath": "PMG201c_SP2025_C2FE_3821/Cau_44.webp",
-      "sourceExam": "PMG201c_SP2025_C2FE_3821",
-      "sourceIndex": 44
+        "number": 47,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "All of the following tools and techniques can be valuable in risk identification, EXCEPT:",
+        "options": {
+            "A": "SWOT (Strengths, Opportunities, Weaknesses, Threats)",
+            "B": "Reviewing and evaluating project documents",
+            "C": "Reviewing similar projects executed in past",
+            "D": "EVM (Earned Value Management)"
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "EVM is used for cost/schedule performance monitoring, not risk identification.\n• Nguồn đề: SP2025 C2FE 3821 (Câu 44)",
+        "imagePath": "PMG201c_SP2025_C2FE_3821/Cau_44.webp",
+        "sourceExam": "PMG201c_SP2025_C2FE_3821",
+        "sourceIndex": 44
     },
     {
-      "number": 48,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "If the response you choose is to exploit a risk this means that:",
-      "options": {
-        "A": "You actively do not consider the risk but establish contingency plan. 2",
-        "B": "You add steps to your plans to make certain the opportunity is captured.",
-        "C": "You change your plan so that another party will be responsible for a partial amount of ownership of the opportunity.",
-        "D": "You create your plan to increase the probability and/or the impact of the opportunity. 50 FEXai"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "Exploiting a positive risk (opportunity) means taking steps to ensure the opportunity definitely happens (100% probability).\n• Nguồn đề: SP26 RE 6506 (Câu 41)",
-      "imagePath": "PMG201c_SP26_RE_6506/Cau_41.webp",
-      "sourceExam": "PMG201c_SP26_RE_6506",
-      "sourceIndex": 41
+        "number": 48,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "If the response you choose is to exploit a risk this means that:",
+        "options": {
+            "A": "You actively do not consider the risk but establish contingency plan. 2",
+            "B": "You add steps to your plans to make certain the opportunity is captured.",
+            "C": "You change your plan so that another party will be responsible for a partial amount of ownership of the opportunity.",
+            "D": "You create your plan to increase the probability and/or the impact of the opportunity. 50 FEXai"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "Exploiting a positive risk (opportunity) means taking steps to ensure the opportunity definitely happens (100% probability).\n• Nguồn đề: SP26 RE 6506 (Câu 41)",
+        "imagePath": "PMG201c_SP26_RE_6506/Cau_41.webp",
+        "sourceExam": "PMG201c_SP26_RE_6506",
+        "sourceIndex": 41
     },
     {
-      "number": 49,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "You have a project to build a new fence. The fence will form a square. Each side is to take one day to build, and $1,000 has been budgeted per side. The sides are planned to be completed one after the other. Today is the end of day 3. Using the following project status chart to calculate project current SV:",
-      "options": {
-        "A": "SV = -$500",
-        "B": "SV = -$300",
-        "C": "SV = -$200",
-        "D": "SV = $200",
-        "E": "SV = $500",
-        "F": "SV = $300"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "At the end of Day 3: PV = $3,000 (3 sides), EV = $1,000 + $1,000 + 50%($1,000) = $2,500, so SV = EV - PV = -$500.\n• Nguồn đề: SU26 FE 7251 (Câu 49)",
-      "imagePath": "PMG201c_SU26_FE_7251/Cau_49.webp",
-      "sourceExam": "PMG201c_SU26_FE_7251",
-      "sourceIndex": 49
+        "number": 49,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "You have a project to build a new fence. The fence will form a square. Each side is to take one day to build, and $1,000 has been budgeted per side. The sides are planned to be completed one after the other. Today is the end of day 3. Using the following project status chart to calculate project current SV:",
+        "options": {
+            "A": "SV = -$500",
+            "B": "SV = -$300",
+            "C": "SV = -$200",
+            "D": "SV = $200",
+            "E": "SV = $500",
+            "F": "SV = $300"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "At the end of Day 3: PV = $3,000 (3 sides), EV = $1,000 + $1,000 + 50%($1,000) = $2,500, so SV = EV - PV = -$500.\n• Nguồn đề: SU26 FE 7251 (Câu 49)",
+        "imagePath": "PMG201c_SU26_FE_7251/Cau_49.webp",
+        "sourceExam": "PMG201c_SU26_FE_7251",
+        "sourceIndex": 49
     },
     {
-      "number": 50,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: Earned value integrates budget, quality and scope and uses monetary values to assess project status.",
-      "options": {
-        "A": "False",
-        "B": "True K 5 lan"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Verified from image Đáp án: A\n• Nguồn đề: SP26 RE 6506 (Câu 21)",
-      "imagePath": "PMG201c_SP26_RE_6506/Cau_21.webp",
-      "sourceExam": "PMG201c_SP26_RE_6506",
-      "sourceIndex": 21
+        "number": 50,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: Earned value integrates budget, quality and scope and uses monetary values to assess project status.",
+        "options": {
+            "A": "False",
+            "B": "True K 5 lan"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Verified from image Đáp án: A\n• Nguồn đề: SP26 RE 6506 (Câu 21)",
+        "imagePath": "PMG201c_SP26_RE_6506/Cau_21.webp",
+        "sourceExam": "PMG201c_SP26_RE_6506",
+        "sourceIndex": 21
     }
-  ],
+],
   "PMG201c_FA26_RE_MOCK_2": [
     {
       "number": 1,
