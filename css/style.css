@@ -764,6 +764,44 @@ body {
   font-weight: 700;
   line-height: 1.5;
   color: var(--text-main);
+  white-space: pre-wrap;
+}
+
+.q-status-table-wrap {
+  margin-top: 12px;
+  overflow-x: auto;
+}
+
+.q-status-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.q-status-table th,
+.q-status-table td {
+  border: 1px solid var(--border, #cbd5e1);
+  padding: 6px 8px;
+  text-align: center;
+}
+
+.q-status-table th {
+  font-weight: 700;
+  background: rgba(148, 163, 184, 0.14);
+}
+
+.q-status-table td:first-child,
+.q-status-table td:last-child {
+  text-align: left;
+  white-space: nowrap;
+}
+
+.q-table-key {
+  margin-top: 6px;
+  font-size: 0.78rem;
+  font-weight: 500;
+  opacity: 0.85;
 }
 
 .text-options-list {

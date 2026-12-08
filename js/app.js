@@ -2025,9 +2025,43 @@ Roles: PM (Project Manager), BA (Business Analyst), DEV (Developers), QA (Tester
         elements.feTextInstruction.textContent = qData.instruction || (qData.type === 'multi' ? '(Choose 2 answers)' : '(Choose 1 answer)');
       }
 
-      // Set Main question text
+      // Set Main question text (and optional status chart table)
       if (elements.feTextContent) {
         elements.feTextContent.textContent = qData.question;
+        if (qData.table && Array.isArray(qData.table.headers) && Array.isArray(qData.table.rows)) {
+          const wrap = document.createElement('div');
+          wrap.className = 'q-status-table-wrap';
+          const tbl = document.createElement('table');
+          tbl.className = 'q-status-table';
+          const thead = document.createElement('thead');
+          const htr = document.createElement('tr');
+          qData.table.headers.forEach(h => {
+            const th = document.createElement('th');
+            th.textContent = h;
+            htr.appendChild(th);
+          });
+          thead.appendChild(htr);
+          tbl.appendChild(thead);
+          const tbody = document.createElement('tbody');
+          qData.table.rows.forEach(row => {
+            const tr = document.createElement('tr');
+            row.forEach(cell => {
+              const td = document.createElement('td');
+              td.textContent = cell;
+              tr.appendChild(td);
+            });
+            tbody.appendChild(tr);
+          });
+          tbl.appendChild(tbody);
+          wrap.appendChild(tbl);
+          if (qData.table.key) {
+            const keyEl = document.createElement('div');
+            keyEl.className = 'q-table-key';
+            keyEl.textContent = qData.table.key;
+            wrap.appendChild(keyEl);
+          }
+          elements.feTextContent.appendChild(wrap);
+        }
       }
 
       // Render options list

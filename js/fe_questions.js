@@ -3122,768 +3122,813 @@ const FE_QUESTIONS_TEXT = {
   ],
   "PMG201c_SU26_FE_7251": [
     {
-      "number": 1,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: A Project is defined as being unique and temporary, with an undefined start and finish.",
-      "options": {
-        "A": "True",
-        "B": "False"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "A project has a defined start and finish, not an undefined one."
+        "number": 1,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: A Project is defined as being unique and temporary, with an undefined start and finish.",
+        "options": {
+            "A": "True",
+            "B": "False"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "A project has a defined start and finish, not an undefined one."
     },
     {
-      "number": 2,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: In a projectized organization, team members are never assigned to the project full time.",
-      "options": {
-        "A": "True",
-        "B": "False"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "In a projectized organization, team members are often assigned to the project full-time."
+        "number": 2,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: In a projectized organization, team members are never assigned to the project full time.",
+        "options": {
+            "A": "True",
+            "B": "False"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "In a projectized organization, team members are often assigned to the project full-time."
     },
     {
-      "number": 3,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "A project manager's primary responsibility is to deliver the product of the project within project constraints. Actions taken and changes made to the benefit of one constraint could negatively affect another. Which of the following best describes the major constraints on a project?",
-      "options": {
-        "A": "Scope, number of resources, and cost",
-        "B": "Scope, cost, and schedule",
-        "C": "Scope, schedule, cost, quality, risk, resources, and customer satisfaction",
-        "D": "Schedule, cost, and number of changes"
-      },
-      "answer": [
-        "C"
-      ],
-      "explanation": "PMBOK competing project constraints include scope, schedule, cost, quality, risk, resources, and customer satisfaction."
+        "number": 3,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "A project manager's primary responsibility is to deliver the product of the project within project constraints. Actions taken and changes made to the benefit of one constraint could negatively affect another. Which of the following best describes the major constraints on a project?",
+        "options": {
+            "A": "Scope, number of resources, and cost",
+            "B": "Scope, cost, and schedule",
+            "C": "Scope, schedule, cost, quality, risk, resources, and customer satisfaction",
+            "D": "Schedule, cost, and number of changes"
+        },
+        "answer": [
+            "C"
+        ],
+        "explanation": "PMBOK competing project constraints include scope, schedule, cost, quality, risk, resources, and customer satisfaction."
     },
     {
-      "number": 4,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "The person who should be in control of the project during project planning is the:",
-      "options": {
-        "A": "Project manager",
-        "B": "Team member",
-        "C": "Functional manager",
-        "D": "Sponsor"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "The project manager is in control of the project during project planning."
+        "number": 4,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "The person who should be in control of the project during project planning is the:",
+        "options": {
+            "A": "Project manager",
+            "B": "Team member",
+            "C": "Functional manager",
+            "D": "Sponsor"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "The project manager is in control of the project during project planning."
     },
     {
-      "number": 5,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "A project management plan should be realistic in order to be used to manage the project. Which of the following is the best method to achieve a realistic project management plan?",
-      "options": {
-        "A": "The sponsor creates the project management plan based on input from the project manager",
-        "B": "The functional manager creates the project management plan based on input from the project manager",
-        "C": "The project manager creates the project management plan based on input from senior management",
-        "D": "The project manager creates the project management plan based on input from the team"
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "The project manager creates the project management plan with input from the project team to make it realistic."
+        "number": 5,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "A project management plan should be realistic in order to be used to manage the project. Which of the following is the best method to achieve a realistic project management plan?",
+        "options": {
+            "A": "The sponsor creates the project management plan based on input from the project manager",
+            "B": "The functional manager creates the project management plan based on input from the project manager",
+            "C": "The project manager creates the project management plan based on input from senior management",
+            "D": "The project manager creates the project management plan based on input from the team"
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "The project manager creates the project management plan with input from the project team to make it realistic."
     },
     {
-      "number": 6,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: The Project Charter is a document that formally authorizes the existence of a project. It also document initial requirements that satisfy the stakeholder's needs and expectations.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "The Project Charter formally authorizes a project and documents initial requirements satisfying stakeholder needs."
+        "number": 6,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: The Project Charter is a document that formally authorizes the existence of a project. It also document initial requirements that satisfy the stakeholder's needs and expectations.",
+        "options": {
+            "A": "False",
+            "B": "True"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "The Project Charter formally authorizes a project and documents initial requirements satisfying stakeholder needs."
     },
     {
-      "number": 7,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: Scope creep represents the situation that the changes are made with the proper process and authority.",
-      "options": {
-        "A": "True",
-        "B": "False"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "Scope creep refers to uncontrolled changes made without proper process and authority."
+        "number": 7,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: Scope creep represents the situation that the changes are made with the proper process and authority.",
+        "options": {
+            "A": "True",
+            "B": "False"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "Scope creep refers to uncontrolled changes made without proper process and authority."
     },
     {
-      "number": 8,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "A good change process will:",
-      "options": {
-        "A": "Require the same level of approval for all changes.",
-        "B": "Have change thresholds that are appropriate for the type of change.",
-        "C": "Be very complex in order to discourage changes.",
-        "D": "Allow the project manager to approve all changes."
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "A good change control process has change thresholds appropriate for the type of change."
+        "number": 8,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "A good change process will:",
+        "options": {
+            "A": "Require the same level of approval for all changes.",
+            "B": "Have change thresholds that are appropriate for the type of change.",
+            "C": "Be very complex in order to discourage changes.",
+            "D": "Allow the project manager to approve all changes."
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "A good change control process has change thresholds appropriate for the type of change."
     },
     {
-      "number": 9,
-      "type": "multi",
-      "instruction": "(Choose 2 answers)",
-      "question": "Which of the following is NOT the output of Plan Scope Management process?",
-      "options": {
-        "A": "Scope Management Plan",
-        "B": "Requirement Management Plan",
-        "C": "Time Management Plan",
-        "D": "Cost Management Plan"
-      },
-      "answer": [
-        "C",
-        "D"
-      ],
-      "explanation": "Plan Scope Management outputs only the Scope Management Plan and Requirements Management Plan."
+        "number": 9,
+        "type": "multi",
+        "instruction": "(Choose 2 answers)",
+        "question": "Which of the following is NOT the output of Plan Scope Management process?",
+        "options": {
+            "A": "Scope Management Plan",
+            "B": "Requirement Management Plan",
+            "C": "Time Management Plan",
+            "D": "Cost Management Plan"
+        },
+        "answer": [
+            "C",
+            "D"
+        ],
+        "explanation": "Plan Scope Management outputs only the Scope Management Plan and Requirements Management Plan."
     },
     {
-      "number": 10,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Should the Project Scope Statement document include?",
-      "options": {
-        "A": "Acceptance criteria",
-        "B": "Milestones",
-        "C": "WBS (Work Breakdown Structure)",
-        "D": "WBS Dictionary"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "The Project Scope Statement includes acceptance criteria, deliverables, and exclusions."
+        "number": 10,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Should the Project Scope Statement document include?",
+        "options": {
+            "A": "Acceptance criteria",
+            "B": "Milestones",
+            "C": "WBS (Work Breakdown Structure)",
+            "D": "WBS Dictionary"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "The Project Scope Statement includes acceptance criteria, deliverables, and exclusions."
     },
     {
-      "number": 11,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: When creating the WBS of the project, Project Manager decided to not include his management tasks into WBS as those tasks will be done by him and he knows well what he has to do in the project.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Per the 100% rule, the WBS must include all project work, including project management tasks."
+        "number": 11,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: When creating the WBS of the project, Project Manager decided to not include his management tasks into WBS as those tasks will be done by him and he knows well what he has to do in the project.",
+        "options": {
+            "A": "False",
+            "B": "True"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Per the 100% rule, the WBS must include all project work, including project management tasks."
     },
     {
-      "number": 12,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Which one is not included in the Scope Baseline?",
-      "options": {
-        "A": "Scope statement",
-        "B": "WBS",
-        "C": "WBS dictionary",
-        "D": "Project Documents Updates"
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "The Scope Baseline consists of the Project Scope Statement, WBS, and WBS Dictionary."
+        "number": 12,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which one is not included in the Scope Baseline?",
+        "options": {
+            "A": "Scope statement",
+            "B": "WBS",
+            "C": "WBS dictionary",
+            "D": "Project Documents Updates"
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "The Scope Baseline consists of the Project Scope Statement, WBS, and WBS Dictionary."
     },
     {
-      "number": 13,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "The network diagram can be used to:",
-      "options": {
-        "A": "Control the cost performance of the project",
-        "B": "Show project schedule performance over time",
-        "C": "Identify project resource requirements",
-        "D": "Identify opportunities to compress the project schedule",
-        "E": "Help to justify project quality metrics"
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "A network diagram shows activity dependencies and helps identify opportunities to compress the schedule."
+        "number": 13,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "The network diagram can be used to:",
+        "options": {
+            "A": "Control the cost performance of the project",
+            "B": "Show project schedule performance over time",
+            "C": "Identify project resource requirements",
+            "D": "Identify opportunities to compress the project schedule",
+            "E": "Help to justify project quality metrics"
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "A network diagram shows activity dependencies and helps identify opportunities to compress the schedule."
     },
     {
-      "number": 14,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: If \"review online modules\" needs to begin before \"develop online modules” can finish, that is called a start to finish relationship.",
-      "options": {
-        "A": "True",
-        "B": "False"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "A Start-to-Finish (SF) relationship means the predecessor must start before the successor can finish."
+        "number": 14,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: If \"review online modules\" needs to begin before \"develop online modules” can finish, that is called a start to finish relationship.",
+        "options": {
+            "A": "True",
+            "B": "False"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "A Start-to-Finish (SF) relationship means the predecessor must start before the successor can finish."
     },
     {
-      "number": 15,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "To calculate late finish (LF) of an activity which has only one successor, you will",
-      "options": {
-        "A": "Take the late start of its immediate successor.",
-        "B": "Take the early start of its immediate successor.",
-        "C": "Take the late finish of its immediate successor.",
-        "D": "Take the early finish of its immediate successor."
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "In a backward pass, the Late Finish (LF) of an activity with one successor equals the Late Start (LS) of its immediate successor."
+        "number": 15,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "To calculate late finish (LF) of an activity which has only one successor, you will",
+        "options": {
+            "A": "Take the late start of its immediate successor.",
+            "B": "Take the early start of its immediate successor.",
+            "C": "Take the late finish of its immediate successor.",
+            "D": "Take the early finish of its immediate successor."
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "In a backward pass, the Late Finish (LF) of an activity with one successor equals the Late Start (LS) of its immediate successor."
     },
     {
-      "number": 16,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: The Backward Pass is used through the activities to determine the total duration of the project.",
-      "options": {
-        "A": "True",
-        "B": "False"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "The Forward Pass determines the total project duration; the Backward Pass determines late dates and float."
+        "number": 16,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: The Backward Pass is used through the activities to determine the total duration of the project.",
+        "options": {
+            "A": "True",
+            "B": "False"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "The Forward Pass determines the total project duration; the Backward Pass determines late dates and float."
     },
     {
-      "number": 17,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: The Crashing is the approach to add more resources (labor, overtime, etc.) into the activities to reduce their durations.",
-      "options": {
-        "A": "True",
-        "B": "False"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Crashing adds resources (e.g., labor, overtime) to critical path activities to shorten their duration."
+        "number": 17,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: The Crashing is the approach to add more resources (labor, overtime, etc.) into the activities to reduce their durations.",
+        "options": {
+            "A": "True",
+            "B": "False"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Crashing adds resources (e.g., labor, overtime) to critical path activities to shorten their duration."
     },
     {
-      "number": 18,
-      "type": "multi",
-      "instruction": "(Choose 2 answers)",
-      "question": "Different estimating techniques serve different purpose, which of the following statements are correct ?",
-      "options": {
-        "A": "When activity duration or resource quantities are uncertain, use top-down estimating techniques.",
-        "B": "When detail is available and accuracy is needed, use bottom-up estimating techniques.",
-        "C": "When activity duration or resource quantities are uncertain, use bottom-up estimating techniques.",
-        "D": "When detail is available and accuracy is needed, use top-down estimating techniques."
-      },
-      "answer": [
-        "A",
-        "B"
-      ],
-      "explanation": "Top-down estimating is used when details are uncertain; bottom-up estimating is used when detail is available and accuracy is needed."
+        "number": 18,
+        "type": "multi",
+        "instruction": "(Choose 2 answers)",
+        "question": "Different estimating techniques serve different purpose, which of the following statements are correct ?",
+        "options": {
+            "A": "When activity duration or resource quantities are uncertain, use top-down estimating techniques.",
+            "B": "When detail is available and accuracy is needed, use bottom-up estimating techniques.",
+            "C": "When activity duration or resource quantities are uncertain, use bottom-up estimating techniques.",
+            "D": "When detail is available and accuracy is needed, use top-down estimating techniques."
+        },
+        "answer": [
+            "A",
+            "B"
+        ],
+        "explanation": "Top-down estimating is used when details are uncertain; bottom-up estimating is used when detail is available and accuracy is needed."
     },
     {
-      "number": 19,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Which of the following is NOT the disadvantages of top-down estimating?",
-      "options": {
-        "A": "Slow",
-        "B": "Less accurate",
-        "C": "Requires considerable experience to do well",
-        "D": "Does not take into account the differences between projects"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Top-down estimating is fast, not slow (bottom-up estimating is slow)."
+        "number": 19,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which of the following is NOT the disadvantages of top-down estimating?",
+        "options": {
+            "A": "Slow",
+            "B": "Less accurate",
+            "C": "Requires considerable experience to do well",
+            "D": "Does not take into account the differences between projects"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Top-down estimating is fast, not slow (bottom-up estimating is slow)."
     },
     {
-      "number": 20,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Which of the following is the most correct statement regarding management and contingency reserves?",
-      "options": {
-        "A": "Both of them are included into the cost budget of the project.",
-        "B": "Both of them are not included into the cost budget of the project.",
-        "C": "Management reserve is included into the cost budget but contingency reserve is not.",
-        "D": "Contingency reserve is included into the cost budget but management reserve is not."
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Both contingency reserve (in the cost baseline) and management reserve (added on top) are part of the total project cost budget."
+        "number": 20,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which of the following is the most correct statement regarding management and contingency reserves?",
+        "options": {
+            "A": "Both of them are included into the cost budget of the project.",
+            "B": "Both of them are not included into the cost budget of the project.",
+            "C": "Management reserve is included into the cost budget but contingency reserve is not.",
+            "D": "Contingency reserve is included into the cost budget but management reserve is not."
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Both contingency reserve (in the cost baseline) and management reserve (added on top) are part of the total project cost budget."
     },
     {
-      "number": 21,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: Earned value integrates scope, schedule and budget and uses monetary values to assess project status.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "Earned Value Management (EVM) integrates scope, schedule, and cost/budget using monetary values."
+        "number": 21,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: Earned value integrates scope, schedule and budget and uses monetary values to assess project status.",
+        "options": {
+            "A": "False",
+            "B": "True"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "Earned Value Management (EVM) integrates scope, schedule, and cost/budget using monetary values."
     },
     {
-      "number": 22,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "The discipline of quality management complements the discipline of project management. Both recognize all but one of the following:",
-      "options": {
-        "A": "Customer satisfaction",
-        "B": "Prevention over inspection",
-        "C": "Continuous improvement",
-        "D": "Project team responsibility"
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "Quality management and project management both recognize customer satisfaction, prevention over inspection, continuous improvement, and management responsibility (not project team responsibility)."
+        "number": 22,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "The discipline of quality management complements the discipline of project management. Both recognize all but one of the following:",
+        "options": {
+            "A": "Customer satisfaction",
+            "B": "Prevention over inspection",
+            "C": "Continuous improvement",
+            "D": "Project team responsibility"
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "Quality management and project management both recognize customer satisfaction, prevention over inspection, continuous improvement, and management responsibility (not project team responsibility)."
     },
     {
-      "number": 23,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: Project quality focuses on the project management processes used to meet project objectives.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "Project quality focuses on the project management processes used to meet project objectives."
+        "number": 23,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: Project quality focuses on the project management processes used to meet project objectives.",
+        "options": {
+            "A": "False",
+            "B": "True"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "Project quality focuses on the project management processes used to meet project objectives."
     },
     {
-      "number": 24,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "The Process Improvement Plan is:",
-      "options": {
-        "A": "The number one component of the project management plan.",
-        "B": "A subsidiary, or component of the project management plan."
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "The Process Improvement Plan is a subsidiary component of the Project Management Plan."
+        "number": 24,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "The Process Improvement Plan is:",
+        "options": {
+            "A": "The number one component of the project management plan.",
+            "B": "A subsidiary, or component of the project management plan."
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "The Process Improvement Plan is a subsidiary component of the Project Management Plan."
     },
     {
-      "number": 25,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: Performing quality assurance within the context of a project involves taking actions to eliminate causes of unsatisfactory project performance.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "In this course framework, performing quality assurance involves taking actions to eliminate causes of unsatisfactory project performance."
+        "number": 25,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: Performing quality assurance within the context of a project involves taking actions to eliminate causes of unsatisfactory project performance.",
+        "options": {
+            "A": "False",
+            "B": "True"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "In this course framework, performing quality assurance involves taking actions to eliminate causes of unsatisfactory project performance."
     },
     {
-      "number": 26,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: Performing quality control within the context of a project involves applying the planned, systematic quality activities to ensure that the project correctly employs all processes needed to meet project objectives and product requirements.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Applying planned, systematic quality activities to ensure processes are followed describes Quality Assurance, not Quality Control."
+        "number": 26,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: Performing quality control within the context of a project involves applying the planned, systematic quality activities to ensure that the project correctly employs all processes needed to meet project objectives and product requirements.",
+        "options": {
+            "A": "False",
+            "B": "True"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Applying planned, systematic quality activities to ensure processes are followed describes Quality Assurance, not Quality Control."
     },
     {
-      "number": 27,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: Influence means you have the right to apply resources, make decisions and give approvals.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Having the right to apply resources, make decisions, and give approvals describes Authority, not Influence."
+        "number": 27,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: Influence means you have the right to apply resources, make decisions and give approvals.",
+        "options": {
+            "A": "False",
+            "B": "True"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Having the right to apply resources, make decisions, and give approvals describes Authority, not Influence."
     },
     {
-      "number": 28,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: Project Human Resource Management includes the processes that organize, manage, and lead the project team.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "Project Human Resource Management includes the processes that organize, manage, and lead the project team."
+        "number": 28,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: Project Human Resource Management includes the processes that organize, manage, and lead the project team.",
+        "options": {
+            "A": "False",
+            "B": "True"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "Project Human Resource Management includes the processes that organize, manage, and lead the project team."
     },
     {
-      "number": 29,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Which one of these should be the view of conflict?",
-      "options": {
-        "A": "Caused by troublemakers",
-        "B": "Often beneficial",
-        "C": "Should be avoided",
-        "D": "Must be suppressed"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "In modern project management, conflict is viewed as natural and often beneficial when managed constructively."
+        "number": 29,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which one of these should be the view of conflict?",
+        "options": {
+            "A": "Caused by troublemakers",
+            "B": "Often beneficial",
+            "C": "Should be avoided",
+            "D": "Must be suppressed"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "In modern project management, conflict is viewed as natural and often beneficial when managed constructively."
     },
     {
-      "number": 30,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: Each group of persons involved in the project should be assigned, and always needs to know their role and responsibility.",
-      "options": {
-        "A": "True",
-        "B": "False"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Each person or group involved in the project should be assigned and know their role and responsibility."
+        "number": 30,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: Each group of persons involved in the project should be assigned, and always needs to know their role and responsibility.",
+        "options": {
+            "A": "True",
+            "B": "False"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Each person or group involved in the project should be assigned and know their role and responsibility."
     },
     {
-      "number": 31,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Which one of these is not the major source of conflict that a project manager may influence?",
-      "options": {
-        "A": "Project management",
-        "B": "Project priorities",
-        "C": "Project team",
-        "D": "Project resources"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Major sources of conflict include priorities, schedules, resources, technical opinions, administrative procedures, cost, and personality—not \"Project management\" itself."
+        "number": 31,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which one of these is not the major source of conflict that a project manager may influence?",
+        "options": {
+            "A": "Project management",
+            "B": "Project priorities",
+            "C": "Project team",
+            "D": "Project resources"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Major sources of conflict include priorities, schedules, resources, technical opinions, administrative procedures, cost, and personality—not \"Project management\" itself."
     },
     {
-      "number": 32,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "You and another project manager disagree over whether a team member should work on your team or on her team. You decide that the team member can work for the other project manager and suppose that the other project manager will support you in the future. The truth is you wanted this person working on your project. The conflict resolution approach you have used is:",
-      "options": {
-        "A": "Compromising",
-        "B": "Smoothing",
-        "C": "Confronting",
-        "D": "Forcing"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "Smoothing (accommodating) emphasizes agreement and yields to preserve goodwill or future support."
+        "number": 32,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "You and another project manager disagree over whether a team member should work on your team or on her team. You decide that the team member can work for the other project manager and suppose that the other project manager will support you in the future. The truth is you wanted this person working on your project. The conflict resolution approach you have used is:",
+        "options": {
+            "A": "Compromising",
+            "B": "Smoothing",
+            "C": "Confronting",
+            "D": "Forcing"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "Smoothing (accommodating) emphasizes agreement and yields to preserve goodwill or future support."
     },
     {
-      "number": 33,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "In our lessons the acronym RAM stands for:",
-      "options": {
-        "A": "Responsibility Accountability Matrix",
-        "B": "Responsibility Assignment Matrix",
-        "C": "Resource Acquisition Management",
-        "D": "Resource Aligned Management",
-        "E": "Responsible Accountable Manageable"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "RAM stands for Responsibility Assignment Matrix."
+        "number": 33,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "In our lessons the acronym RAM stands for:",
+        "options": {
+            "A": "Responsibility Accountability Matrix",
+            "B": "Responsibility Assignment Matrix",
+            "C": "Resource Acquisition Management",
+            "D": "Resource Aligned Management",
+            "E": "Responsible Accountable Manageable"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "RAM stands for Responsibility Assignment Matrix."
     },
     {
-      "number": 34,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "true or false, a project manager spend most of his/her time communicating.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "A project manager spends the majority (around 90%) of their time communicating."
+        "number": 34,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "true or false, a project manager spend most of his/her time communicating.",
+        "options": {
+            "A": "False",
+            "B": "True"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "A project manager spends the majority (around 90%) of their time communicating."
     },
     {
-      "number": 35,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "A Communications Management Plan does the following:",
-      "options": {
-        "A": "Coordinates an effort to communicate in meetings effectively",
-        "B": "Lays out the approach and method for delivering information effectively and efficiently.",
-        "C": "Lays out a plan on how to communicate with your Project Sponsor and other organizations",
-        "D": "Coordinates the communication between project leaders and uninterested project members"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "The Communications Management Plan lays out the approach and methods for delivering information effectively and efficiently."
+        "number": 35,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "A Communications Management Plan does the following:",
+        "options": {
+            "A": "Coordinates an effort to communicate in meetings effectively",
+            "B": "Lays out the approach and method for delivering information effectively and efficiently.",
+            "C": "Lays out a plan on how to communicate with your Project Sponsor and other organizations",
+            "D": "Coordinates the communication between project leaders and uninterested project members"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "The Communications Management Plan lays out the approach and methods for delivering information effectively and efficiently."
     },
     {
-      "number": 36,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Lateral communication is NOT communication to/from:",
-      "options": {
-        "A": "Your customers.",
-        "B": "Your friends.",
-        "C": "Your subordinates.",
-        "D": "Your peers."
-      },
-      "answer": [
-        "C"
-      ],
-      "explanation": "Lateral communication is horizontal communication with peers/friends/customers; communication with subordinates is vertical."
+        "number": 36,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Lateral communication is NOT communication to/from:",
+        "options": {
+            "A": "Your customers.",
+            "B": "Your friends.",
+            "C": "Your subordinates.",
+            "D": "Your peers."
+        },
+        "answer": [
+            "C"
+        ],
+        "explanation": "Lateral communication is horizontal communication with peers/friends/customers; communication with subordinates is vertical."
     },
     {
-      "number": 37,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Considering a situation in which you need to share an important announcement with your project team. Select the best communication option for the scenario:",
-      "options": {
-        "A": "Send them an instant message with the high-level details of the announcement.",
-        "B": "Invite them to a quick meeting to share the announcement and then follow-up.",
-        "C": "Send a detailed email with tracking turned on so that you know who opened the email and who did not.",
-        "D": "Create a poster which describes the announcement and hang a copy or two in the areas most frequented by your team members."
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "Important announcements are best delivered via a quick interactive meeting followed by written follow-up."
+        "number": 37,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Considering a situation in which you need to share an important announcement with your project team. Select the best communication option for the scenario:",
+        "options": {
+            "A": "Send them an instant message with the high-level details of the announcement.",
+            "B": "Invite them to a quick meeting to share the announcement and then follow-up.",
+            "C": "Send a detailed email with tracking turned on so that you know who opened the email and who did not.",
+            "D": "Create a poster which describes the announcement and hang a copy or two in the areas most frequented by your team members."
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "Important announcements are best delivered via a quick interactive meeting followed by written follow-up."
     },
     {
-      "number": 38,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: Performance reporting aims to inform stakeholders the good achievements of the project's objectives weekly or monthly.",
-      "options": {
-        "A": "True",
-        "B": "False"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "Performance reporting communicates actual performance vs. baseline (both good and bad), not only good achievements."
+        "number": 38,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: Performance reporting aims to inform stakeholders the good achievements of the project's objectives weekly or monthly.",
+        "options": {
+            "A": "True",
+            "B": "False"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "Performance reporting communicates actual performance vs. baseline (both good and bad), not only good achievements."
     },
     {
-      "number": 39,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: The primary goal of project risk management is to maximize the likelihood and impact of negative events or threats and to minimize the likelihood and impact of positive events or opportunities.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Project risk management aims to minimize threats and maximize opportunities, not the reverse."
+        "number": 39,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: The primary goal of project risk management is to maximize the likelihood and impact of negative events or threats and to minimize the likelihood and impact of positive events or opportunities.",
+        "options": {
+            "A": "False",
+            "B": "True"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Project risk management aims to minimize threats and maximize opportunities, not the reverse."
     },
     {
-      "number": 40,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: The primary input of the identification of risks is risk register and one important output is the stakeholder register.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "The risk register is the primary output (not input) of Identify Risks, and the stakeholder register is an input (not output)."
+        "number": 40,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: The primary input of the identification of risks is risk register and one important output is the stakeholder register.",
+        "options": {
+            "A": "False",
+            "B": "True"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "The risk register is the primary output (not input) of Identify Risks, and the stakeholder register is an input (not output)."
     },
     {
-      "number": 41,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "If the response you choose is to accept a risk this means that:",
-      "options": {
-        "A": "You actively do not consider the risk but establish contingency plan.",
-        "B": "You change your plans so that you eliminate the risk.",
-        "C": "You change your plan so that another party will be responsible for the risk.",
-        "D": "You create your plan to reduce the probability and/or the impact of the risk."
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "Active risk acceptance means acknowledging the risk without changing the plan, while establishing a contingency plan/reserve."
+        "number": 41,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "If the response you choose is to accept a risk this means that:",
+        "options": {
+            "A": "You actively do not consider the risk but establish contingency plan.",
+            "B": "You change your plans so that you eliminate the risk.",
+            "C": "You change your plan so that another party will be responsible for the risk.",
+            "D": "You create your plan to reduce the probability and/or the impact of the risk."
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Active risk acceptance means acknowledging the risk without changing the plan, while establishing a contingency plan/reserve."
     },
     {
-      "number": 42,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "You and your team have identified a risk that is a threat to your ability to successfully meet project objectives. The risk involves team members from your company performing work which requires training, certification, and many hours of experience. You have one newly certified team member and others who are still in training. Which do you think is your best response to this risk?",
-      "options": {
-        "A": "Acknowledge your lack of expertise and set aside some contingency reserve to cover the risk.",
-        "B": "Change the scope of the project so that this type of work is excluded and introduce a new risk, that of an unhappy sponsor.",
-        "C": "Let the team do the work and see what happen, do not prepare any other response.",
-        "D": "You have budget to hire external resources and there is a vendor you can hire who specialized in this type of work, hire them."
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "Hiring a specialized external vendor with available budget effectively transfers/mitigates the skill-gap risk."
+        "number": 42,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "You and your team have identified a risk that is a threat to your ability to successfully meet project objectives. The risk involves team members from your company performing work which requires training, certification, and many hours of experience. You have one newly certified team member and others who are still in training. Which do you think is your best response to this risk?",
+        "options": {
+            "A": "Acknowledge your lack of expertise and set aside some contingency reserve to cover the risk.",
+            "B": "Change the scope of the project so that this type of work is excluded and introduce a new risk, that of an unhappy sponsor.",
+            "C": "Let the team do the work and see what happen, do not prepare any other response.",
+            "D": "You have budget to hire external resources and there is a vendor you can hire who specialized in this type of work, hire them."
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "Hiring a specialized external vendor with available budget effectively transfers/mitigates the skill-gap risk."
     },
     {
-      "number": 43,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: If you want to identify who your stakeholders are, asking who will not be impacted by the product or service being created can be helpful.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "To identify stakeholders, you ask who *will* be impacted by the project, not who will not be impacted."
+        "number": 43,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: If you want to identify who your stakeholders are, asking who will not be impacted by the product or service being created can be helpful.",
+        "options": {
+            "A": "False",
+            "B": "True"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "To identify stakeholders, you ask who *will* be impacted by the project, not who will not be impacted."
     },
     {
-      "number": 44,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "One way to classify your stakeholders is to use the Power/Interest Grid. If a stakeholder is high interest / low power, what should the Project Manager do?",
-      "options": {
-        "A": "Monitor",
-        "B": "Keep satisfied",
-        "C": "Manage closely",
-        "D": "Keep informed"
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "In the Power/Interest Grid, High Interest / Low Power stakeholders should be kept informed."
+        "number": 44,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "One way to classify your stakeholders is to use the Power/Interest Grid. If a stakeholder is high interest / low power, what should the Project Manager do?",
+        "options": {
+            "A": "Monitor",
+            "B": "Keep satisfied",
+            "C": "Manage closely",
+            "D": "Keep informed"
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "In the Power/Interest Grid, High Interest / Low Power stakeholders should be kept informed."
     },
     {
-      "number": 45,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "You just came from a meeting with one of your project stakeholders, he knew about your project and also its potential impacts, and he always supported for the work and its outcomes. How would you classify him?",
-      "options": {
-        "A": "Supportive",
-        "B": "Neutral",
-        "C": "Unaware",
-        "D": "Leading"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "A stakeholder who is aware of the project and supportive of its work and outcomes is classified as Supportive."
+        "number": 45,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "You just came from a meeting with one of your project stakeholders, he knew about your project and also its potential impacts, and he always supported for the work and its outcomes. How would you classify him?",
+        "options": {
+            "A": "Supportive",
+            "B": "Neutral",
+            "C": "Unaware",
+            "D": "Leading"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "A stakeholder who is aware of the project and supportive of its work and outcomes is classified as Supportive."
     },
     {
-      "number": 46,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "True or False: The Project Manager is responsible for stakeholder expectations management.",
-      "options": {
-        "A": "False",
-        "B": "True"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "The Project Manager is responsible for managing stakeholder expectations."
+        "number": 46,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: The Project Manager is responsible for stakeholder expectations management.",
+        "options": {
+            "A": "False",
+            "B": "True"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "The Project Manager is responsible for managing stakeholder expectations."
     },
     {
-      "number": 47,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "Your stakeholder register is your primary output and should at least contain:",
-      "options": {
-        "A": "Job descriptions, identification information, and stakeholder classification",
-        "B": "Assessment information, scope information, and stakeholder classification",
-        "C": "Assessment information, identification information, and stakeholder classification",
-        "D": "Assessment information, identification information, and risk classification"
-      },
-      "answer": [
-        "C"
-      ],
-      "explanation": "The stakeholder register contains identification information, assessment information, and stakeholder classification."
+        "number": 47,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Your stakeholder register is your primary output and should at least contain:",
+        "options": {
+            "A": "Job descriptions, identification information, and stakeholder classification",
+            "B": "Assessment information, scope information, and stakeholder classification",
+            "C": "Assessment information, identification information, and stakeholder classification",
+            "D": "Assessment information, identification information, and risk classification"
+        },
+        "answer": [
+            "C"
+        ],
+        "explanation": "The stakeholder register contains identification information, assessment information, and stakeholder classification."
     },
     {
-      "number": 48,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "The team is helping the project manager to estimate activities on their project. There are several activities they need to estimate that have not been previously done by the company. What is the best method of estimating these activities?",
-      "options": {
-        "A": "Top-down estimating",
-        "B": "Three-point estimating",
-        "C": "Parametric estimating",
-        "D": "Bottom-up estimating"
-      },
-      "answer": [
-        "B"
-      ],
-      "explanation": "Three-point estimating (PERT) is best when activities have not been done before and uncertainty is high."
+        "number": 48,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "The team is helping the project manager to estimate activities on their project. There are several activities they need to estimate that have not been previously done by the company. What is the best method of estimating these activities?",
+        "options": {
+            "A": "Top-down estimating",
+            "B": "Three-point estimating",
+            "C": "Parametric estimating",
+            "D": "Bottom-up estimating"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "Three-point estimating (PERT) is best when activities have not been done before and uncertainty is high."
     },
     {
-      "number": 49,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "You have a project to build a new fence. The fence will form a square. Each side is to take one day to build, and $1,000 has been budgeted per side. The sides are planned to be completed one after the other. Today is the end of day 3. Using the following project status chart to calculate project current SV:",
-      "options": {
-        "A": "SV = -$500",
-        "B": "SV = -$300",
-        "C": "SV = -$200",
-        "D": "SV = $200",
-        "E": "SV = $500",
-        "F": "SV = $300"
-      },
-      "answer": [
-        "A"
-      ],
-      "explanation": "At the end of Day 3: PV = $3,000 (3 sides), EV = $1,000 + $1,000 + 50%($1,000) = $2,500, so SV = EV - PV = -$500."
+        "number": 49,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "You have a project to build a new fence. The fence will form a square. Each side is to take one day to build, and $1,000 has been budgeted per side. The sides are planned to be completed one after the other. Today is the end of day 3. Using the following project status chart to calculate project current SV:",
+        "options": {
+            "A": "SV = -$500",
+            "B": "SV = -$300",
+            "C": "SV = -$200",
+            "D": "SV = $200",
+            "E": "SV = $500",
+            "F": "SV = $300"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "At the end of Day 3: PV = $3,000 (3 sides), EV = $1,000 + $1,000 + 50%($1,000) = $2,500, so SV = EV - PV = -$500.",
+        "table": {
+            "headers": [
+                "Activity",
+                "Day 1",
+                "Day 2",
+                "Day 3",
+                "Day 4",
+                "Status End of Day 3"
+            ],
+            "rows": [
+                [
+                    "Side 1",
+                    "S ─── F",
+                    "",
+                    "",
+                    "",
+                    "Complete, spent $1,000"
+                ],
+                [
+                    "Side 2",
+                    "",
+                    "S ─── F",
+                    "",
+                    "",
+                    "Complete, spent $1,200"
+                ],
+                [
+                    "Side 3",
+                    "",
+                    "",
+                    "PS ─ F ─ PF",
+                    "",
+                    "50% done, spent $600"
+                ],
+                [
+                    "Side 4",
+                    "",
+                    "",
+                    "",
+                    "PS ── PF",
+                    "Not yet started"
+                ]
+            ],
+            "key": "Key:  S = Actual Start,  F = Actual Finish,  PS = Planned Start,  PF = Planned Finish"
+        }
     },
     {
-      "number": 50,
-      "type": "single",
-      "instruction": "(Choose 1 answer)",
-      "question": "In Earned Value Management Technique, you can compute the Cost Performance Index (CPI) by applying which of following formula?",
-      "options": {
-        "A": "CPI=PV/AC",
-        "B": "CPI=CV/AC",
-        "C": "CPI=SV/AC",
-        "D": "CPI=EV/AC"
-      },
-      "answer": [
-        "D"
-      ],
-      "explanation": "Cost Performance Index is calculated as CPI = EV / AC."
+        "number": 50,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "In Earned Value Management Technique, you can compute the Cost Performance Index (CPI) by applying which of following formula?",
+        "options": {
+            "A": "CPI=PV/AC",
+            "B": "CPI=CV/AC",
+            "C": "CPI=SV/AC",
+            "D": "CPI=EV/AC"
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "Cost Performance Index is calculated as CPI = EV / AC."
     }
-  ],
+],
   "PMG201c_SU26_FEHCM_7269": [
     {
       "number": 1,
@@ -21784,7 +21829,52 @@ const FE_QUESTIONS_TEXT = {
         "explanation": "📐 [EVM Hàng rào Bảng B (Cạnh 4 chưa làm) - SV]: EV = $2,500; PV = $3,000 ➔ SV = 2500 - 3000 = -$500.\n• Nguồn đề gốc: SU26 FE 7251 (Câu 49)",
         "imagePath": "PMG201c_SU26_FE_7251/Cau_49.webp",
         "sourceExam": "PMG201c_SU26_FE_7251",
-        "sourceIndex": 49
+        "sourceIndex": 49,
+        "table": {
+            "headers": [
+                "Activity",
+                "Day 1",
+                "Day 2",
+                "Day 3",
+                "Day 4",
+                "Status End of Day 3"
+            ],
+            "rows": [
+                [
+                    "Side 1",
+                    "S ─── F",
+                    "",
+                    "",
+                    "",
+                    "Complete, spent $1,000"
+                ],
+                [
+                    "Side 2",
+                    "",
+                    "S ─── F",
+                    "",
+                    "",
+                    "Complete, spent $1,200"
+                ],
+                [
+                    "Side 3",
+                    "",
+                    "",
+                    "PS ─ F ─ PF",
+                    "",
+                    "50% done, spent $600"
+                ],
+                [
+                    "Side 4",
+                    "",
+                    "",
+                    "",
+                    "PS ── PF",
+                    "Not yet started"
+                ]
+            ],
+            "key": "Key:  S = Actual Start,  F = Actual Finish,  PS = Planned Start,  PF = Planned Finish"
+        }
     },
     {
         "number": 7,
