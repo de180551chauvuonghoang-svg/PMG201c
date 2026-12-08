@@ -19220,6 +19220,44 @@ const FE_QUESTIONS_TEXT = {
         "imagePath": "PMG201c_SU2024_1_2527/Cau_28.webp",
         "sourceExam": "PMG201c_SU2024_1_2527",
         "sourceIndex": 28
+    },
+    {
+        "number": 60,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which one of these most correctly defines contingency reserve?",
+        "options": {
+            "A": "Per our lesson, management reserve and contingency are exactly the same.",
+            "B": "Contingency reserve is not tied to any specific work packages nor activities.",
+            "C": "Contingency reserve is tied to specific work packages or activities",
+            "D": "Contingency reserve is tied to only one specific milestone."
+        },
+        "answer": [
+            "C"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 20: Contingency Reserve vs Management Reserve]:\n• Từ khóa nhận diện: \"most correctly defines contingency reserve\"\n• Bí quyết giải: Contingency (chữ C = Cụ thể) dùng cho rủi ro đã biết ➔ IS tied to specific work packages or activities (nằm trong Cost Baseline).\n• Đáp án chuẩn: [C] Contingency reserve is tied to specific work packages or activities.\n• Nguồn đề gốc: Trích từ đề SU25 FE 4759 (Câu 20)",
+        "imagePath": "PMG201c_SU25_FE_4759/Cau_20.webp",
+        "sourceExam": "PMG201c_SU25_FE_4759",
+        "sourceIndex": 20
+    },
+    {
+        "number": 61,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which one of these most correctly defines management reserve?",
+        "options": {
+            "A": "Per our lesson, management reserve and contingency are exactly the same.",
+            "B": "Management reserve is not tied to specific work packages it is for the entire project.",
+            "C": "Management reserve is tied to specific work packages.",
+            "D": "Management reserve is tied to a specific milestone or event."
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 20: Contingency Reserve vs Management Reserve]:\n• Từ khóa nhận diện: \"most correctly defines management reserve\"\n• Bí quyết giải: Management reserve dùng cho rủi ro chưa biết (unknown-unknowns) ➔ is NOT tied to any specific work packages nor activities (nằm ngoài Cost Baseline).\n• Đáp án chuẩn: [B] Management reserve is not tied to any specific work packages nor activities.\n• Nguồn đề gốc: Trích từ đề SU26 RE 7305 (Câu 25)",
+        "imagePath": "PMG201c_SU26_RE_7305/Cau_25.webp",
+        "sourceExam": "PMG201c_SU26_RE_7305",
+        "sourceIndex": 25
     }
 ],
   "PMG201c_ALL_TRUE_FALSE": [
