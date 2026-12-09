@@ -1490,6 +1490,26 @@ body {
   .question-nav-bar { flex-wrap: wrap; gap: 8px; }
 }
 
+@media (max-width: 600px) {
+  .app-header { padding: 8px 10px; gap: 6px; }
+  .brand-title { font-size: 0.98rem; }
+  .toolbar, .fe-toolbar, .pe-toolbar { flex-wrap: wrap; gap: 8px; padding: 8px 10px; }
+  .toolbar .select-control,
+  .fe-toolbar .select-control,
+  .pe-toolbar .select-control { width: 100% !important; max-width: 100%; min-width: 0; font-size: 0.88rem; }
+  .toolbar-group { width: 100%; flex-wrap: wrap; gap: 6px; }
+  .question-header { flex-wrap: wrap; gap: 6px; padding: 10px 12px; }
+  .question-text-card { padding: 12px; }
+  .q-main-text { font-size: 0.96rem; line-height: 1.45; }
+  .text-opt-item { padding: 10px 12px; font-size: 0.92rem; min-height: 44px; }
+  .options-grid { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .opt-btn { min-height: 48px; height: auto; padding: 6px; font-size: 1rem; }
+  .question-nav-bar .btn { flex: 1 1 46%; min-height: 44px; justify-content: center; }
+  .fe-palette-grid { grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .q-status-table { font-size: 0.78rem; }
+  .q-status-table th, .q-status-table td { padding: 5px 6px; }
+}
+
 /* Thin clean scrollbars */
 ::-webkit-scrollbar { width: 6px; height: 6px; }
 ::-webkit-scrollbar-track { background: transparent; }
