@@ -34,6 +34,7 @@
     feFilter: 'all',
     fePracticeSubset: 'all', // 'all', 'wrong', 'flagged', 'wrong_flagged'
     feExamResults: {},       // { [examId]: { [qIndex]: 'correct' | 'wrong' | 'unanswered' } }
+    feSubmittedExams: {},    // { [examId]: boolean }
     feAnswers: {},      // { [examId]: { [qIndex]: ['A'] or ['A', 'C'] } }
     feQuestionModes: {},// { [examId]: { [qIndex]: 'single' | 'multi' } }
     feFlags: {},        // { [examId]: { [qIndex]: boolean } }
@@ -61,6 +62,9 @@
 
     const savedResults = localStorage.getItem('pmg_fe_results');
     if (savedResults) state.feExamResults = JSON.parse(savedResults);
+
+    const savedSubmitted = localStorage.getItem('pmg_fe_submitted');
+    if (savedSubmitted) state.feSubmittedExams = JSON.parse(savedSubmitted);
   } catch (e) {
     console.error('Error loading FE state from localStorage:', e);
   }
@@ -2246,14 +2250,18 @@ Roles: PM (Project Manager), BA (Business Analyst), DEV (Developers), QA (Tester
 
     state.feAnswers[state.feExamId][qIndex] = current;
 
-    // Auto evaluate if question has key answers
+    // Auto evaluate only when Instant Feedback is ON or exam was already submitted
     if (!state.feExamResults[state.feExamId]) state.feExamResults[state.feExamId] = {};
-    const wasWrong = state.feExamResults[state.feExamId][qIndex] === 'wrong';
-    const evalRes = evaluateQuestion(state.feExamId, qIndex);
-    if (evalRes) {
-      state.feExamResults[state.feExamId][qIndex] = evalRes;
-      if (wasWrong && evalRes === 'correct') {
-        showToast(`🎉 Rất tốt! Bạn đã sửa đúng câu ${qIndex + 1}!`, 'success', 2500);
+    if (state.feInstantFeedback || state.feSubmittedExams[state.feExamId]) {
+      const wasWrong = state.feExamResults[state.feExamId][qIndex] === 'wrong';
+      const evalRes = evaluateQuestion(state.feExamId, qIndex);
+      if (evalRes) {
+        state.feExamResults[state.feExamId][qIndex] = evalRes;
+        if (wasWrong && evalRes === 'correct') {
+          showToast(`🎉 Rất tốt! Bạn đã sửa đúng câu ${qIndex + 1}!`, 'success', 2500);
+        }
+      } else if (current.length === 0) {
+        delete state.feExamResults[state.feExamId][qIndex];
       }
     } else if (current.length === 0) {
       delete state.feExamResults[state.feExamId][qIndex];
@@ -2286,7 +2294,7 @@ Roles: PM (Project Manager), BA (Business Analyst), DEV (Developers), QA (Tester
     }
     const hasKey = qData && Array.isArray(qData.answer) && qData.answer.length > 0;
     const correctList = hasKey ? qData.answer : [];
-    const isInstantOn = !!state.feInstantFeedback;
+    const isInstantOn = !!state.feInstantFeedback || !!state.feSubmittedExams[state.feExamId];
 
     // Sync Circular Buttons below
     elements.feOptionsGrid.querySelectorAll('.opt-btn').forEach(btn => {
@@ -2649,6 +2657,7 @@ Roles: PM (Project Manager), BA (Business Analyst), DEV (Developers), QA (Tester
     const answers = state.feAnswers[state.feExamId] || {};
     const flags = state.feFlags[state.feExamId] || {};
     const results = state.feExamResults[state.feExamId] || {};
+    const showGrades = !!state.feInstantFeedback || !!state.feSubmittedExams[state.feExamId];
     const activeIndices = getActiveQuestionIndices();
 
     let doneCount = 0;
@@ -2659,7 +2668,7 @@ Roles: PM (Project Manager), BA (Business Analyst), DEV (Developers), QA (Tester
       const isAnswered = answers[idx] && answers[idx].length > 0;
       const isFlagged = !!flags[idx];
       const isCurrent = idx === state.feQuestionIndex;
-      const qResult = results[idx]; // 'correct' | 'wrong' | 'unanswered'
+      const qResult = showGrades ? results[idx] : null; // 'correct' | 'wrong' | 'unanswered'
       const isWrong = qResult === 'wrong';
       const isCorrect = qResult === 'correct';
 
@@ -2755,6 +2764,7 @@ Roles: PM (Project Manager), BA (Business Analyst), DEV (Developers), QA (Tester
       localStorage.setItem('pmg_fe_flags', JSON.stringify(state.feFlags));
       localStorage.setItem('pmg_fe_notes', JSON.stringify(state.feNotes));
       localStorage.setItem('pmg_fe_results', JSON.stringify(state.feExamResults));
+      localStorage.setItem('pmg_fe_submitted', JSON.stringify(state.feSubmittedExams));
       renderFEExamDropdown();
 
       if (elements.feSaveIndicator && elements.feSaveText) {
@@ -2921,6 +2931,7 @@ Roles: PM (Project Manager), BA (Business Analyst), DEV (Developers), QA (Tester
       state.feAnswers[state.feExamId] = {};
       state.feFlags[state.feExamId] = {};
       state.feExamResults[state.feExamId] = {};
+      state.feSubmittedExams[state.feExamId] = false;
       state.feNotes[state.feExamId] = {};
       state.fePracticeSubset = 'all';
       if (elements.fePracticeSubsetSelect) {
@@ -3019,7 +3030,9 @@ Roles: PM (Project Manager), BA (Business Analyst), DEV (Developers), QA (Tester
       });
     }
 
+    state.feSubmittedExams[state.feExamId] = true;
     saveFEPersistence();
+    updateOptionsUI();
     renderPalette();
     updateSubsetCounts();
 
