@@ -8,7 +8,7 @@
 
 - **Link truy cập chính thức (GitHub Pages):**  
   👉 **https://de180551chauvuonghoang-svg.github.io/PMG201c/**
-- Hỗ trợ giao diện **Responsive** cho cả **PC** và **Mobile** (trên điện thoại có thanh điều hướng `Câu trước / Câu tiếp` ghim cố định ở cạnh dưới để bấm bằng một tay).
+- **Giao diện tối giản, dịu mắt (Sáng / Tối)** hỗ trợ **Responsive** cho cả **PC** và **Mobile** (trên điện thoại có thanh điều hướng `Câu trước / Câu tiếp` ghim cố định ở cạnh dưới để bấm bằng một tay).
 
 ---
 
@@ -24,8 +24,9 @@
 - **2 đề dự đoán FA26 Retake:**
   - `🎯 FA26 RE DỰ ĐOÁN - Kiểu 1 (Theo Chương)`
   - `🔀 FA26 RE DỰ ĐOÁN - Kiểu 2 (Xáo Trộn)`
-- **4 bộ đề chuyên đề ôn tủ:**
-  - `⭐ ĐỀ ĐẶC BIỆT`: 68 câu mẹo nhớ cụm dễ nhầm
+- **4 bộ đề chuyên đề ôn tủ + Kho câu gắn cờ:**
+  - `🚩 KHO CÂU GẮN CỜ`: Tự động gom toàn bộ câu bạn gắn cờ từ tất cả các đề vào 1 bộ đề riêng **ở trạng thái trắng (chưa chọn đáp án)** để luyện lại từ đầu
+  - `⭐ ĐỀ ĐẶC BIỆT`: **71 câu** mẹo nhớ cụm dễ nhầm *(4 nguyên tắc chất lượng, Contingency/Management Reserve, Công cụ nhân sự vs Biểu đồ chất lượng, Top-down/Bottom-up, Nối cặp Interactive/Push/Pull & Report Types...)*
   - `✅ ĐỀ TRUE/FALSE`: Toàn bộ 107 câu Đúng/Sai
   - `❌ ĐỀ TOÀN FALSE`: Toàn bộ 49 câu sai (bẫy)
   - `🔢 ĐỀ TÍNH TOÁN`: Toàn bộ 22 câu tính ra số & công thức toán (`EVM`, `PERT`, `Kênh giao tiếp`, `Critical Path`)
@@ -46,8 +47,8 @@
 4. **Nút `⚡ Hiện đúng/sai ngay` (BẬT / TẮT):**
    - **Khi BẬT:** Click chọn đáp án sẽ hiện ngay kết quả Đúng/Sai và giải thích chi tiết.
    - **Khi TẮT:** Ẩn hoàn toàn Đúng/Sai và màu chấm điểm trong lúc làm bài; kết quả chỉ hiển thị sau khi bạn bấm **`Nộp bài & Chấm điểm`**.
-5. **Ôn lại câu sai & gắn cờ (`🚩`):**
-   - Đánh dấu cờ những câu chưa chắc chắn, hoặc dùng bộ lọc để luyện lại riêng các câu làm sai / câu đã gắn cờ.
+5. **Kho câu gắn cờ (`🚩 KHO CÂU GẮN CỜ`) & ôn câu sai:**
+   - Mọi câu bạn bấm **`Đánh dấu (F)`** ở bất kỳ đề nào đều được gom tự động vào **`🚩 KHO CÂU GẮN CỜ`** với trạng thái **chưa chọn đáp án** (tách biệt với đáp án ở đề gốc) để bạn tự kiểm tra lại từ đầu; ngoài ra vẫn có bộ lọc riêng cho câu làm sai trong từng đề.
 6. **Tự động lưu & Sao lưu bài làm:**
    - Mọi đáp án, cờ đánh dấu và ghi chú cá nhân tự động lưu vào trình duyệt (`localStorage`). Hỗ trợ xuất/nạp file `.json` để chuyển tiến độ sang máy khác.
 7. **Phím tắt trên máy tính:**
