@@ -129,6 +129,7 @@
     feModeSelect: document.getElementById('feModeSelect'),
     feTimerBadge: document.getElementById('feTimerBadge'),
     feTimerDisplay: document.getElementById('feTimerDisplay'),
+    feTimerToggleBtn: document.getElementById('feTimerToggleBtn'),
     feSubmitBtn: document.getElementById('feSubmitBtn'),
     feResetExamBtn: document.getElementById('feResetExamBtn'),
     feSaveBtn: document.getElementById('feSaveBtn'),
@@ -1603,6 +1604,10 @@ Roles: PM (Project Manager), BA (Business Analyst), DEV (Developers), QA (Tester
       }
     });
 
+    if (elements.feTimerToggleBtn) {
+      elements.feTimerToggleBtn.addEventListener('click', toggleFETimer);
+    }
+
     // Instant feedback toggle
     if (elements.btnInstantFeedbackToggle) {
       updateInstantFeedbackToggleUI();
@@ -2893,11 +2898,17 @@ Roles: PM (Project Manager), BA (Business Analyst), DEV (Developers), QA (Tester
     reader.readAsText(file);
   }
 
-  function startFETimer() {
+  function startFETimer(resetTime = true) {
     clearInterval(state.feTimer.intervalId);
-    state.feTimer.remaining = 50 * 60;
+    if (resetTime) {
+      state.feTimer.remaining = 50 * 60;
+    }
     state.feTimer.running = true;
     updateFETimerDisplay();
+    if (elements.feTimerToggleBtn) {
+      elements.feTimerToggleBtn.textContent = '⏸';
+      elements.feTimerToggleBtn.title = 'Tạm dừng thời gian';
+    }
 
     state.feTimer.intervalId = setInterval(() => {
       if (state.feTimer.remaining > 0) {
@@ -2915,6 +2926,20 @@ Roles: PM (Project Manager), BA (Business Analyst), DEV (Developers), QA (Tester
   function stopFETimer() {
     clearInterval(state.feTimer.intervalId);
     state.feTimer.running = false;
+    if (elements.feTimerToggleBtn) {
+      elements.feTimerToggleBtn.textContent = '▶';
+      elements.feTimerToggleBtn.title = 'Tiếp tục đếm giờ';
+    }
+  }
+
+  function toggleFETimer() {
+    if (state.feTimer.running) {
+      stopFETimer();
+      showToast('⏸ Đã tạm dừng đồng hồ thi thử', 'info');
+    } else if (state.feTimer.remaining > 0) {
+      startFETimer(false);
+      showToast('▶ Tiếp tục đếm giờ thi thử', 'info');
+    }
   }
 
   function updateFETimerDisplay() {

@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>PMG201c Exam Practice Hub - Luyện Thi PE & FE</title>
-  <link rel="stylesheet" href="css/style.css?v=20261209.1130">
+  <link rel="stylesheet" href="css/style.css?v=20261209.1208">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -248,9 +248,12 @@ PROJECT CHARTER
             </button>
 
             <!-- FE Timer (visible in exam mode) -->
-            <div class="timer-badge" id="feTimerBadge" style="display:none;">
+            <div class="timer-badge" id="feTimerBadge" style="display:none; gap:6px; align-items:center;">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
               <span id="feTimerDisplay">50:00</span>
+              <button type="button" class="btn btn-outline btn-sm" id="feTimerToggleBtn" title="Tạm dừng / Tiếp tục đếm giờ" style="padding:2px 6px; min-height:24px; line-height:1;">
+                ⏸
+              </button>
             </div>
 
             <!-- Submit Button -->
@@ -783,8 +786,8 @@ D. Indefinite in scope
   <div class="toast-container" id="toastContainer"></div>
 
   <!-- SCRIPTS -->
-  <script src="js/data.js?v=20261209.1130"></script>
-  <script src="js/fe_questions.js?v=20261209.1130"></script>
-  <script src="js/app.js?v=20261209.1130"></script>
+  <script src="js/data.js?v=20261209.1208"></script>
+  <script src="js/fe_questions.js?v=20261209.1208"></script>
+  <script src="js/app.js?v=20261209.1208"></script>
 </body>
 </html>
