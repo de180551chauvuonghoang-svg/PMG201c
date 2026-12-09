@@ -17,8 +17,8 @@
     peSemester: '',
     peExamId: '',
     peTimer: {
-      duration: 90 * 60, // seconds
-      remaining: 90 * 60,
+      duration: 120 * 60, // seconds
+      remaining: 120 * 60,
       running: false,
       intervalId: null,
       mode: 'countdown' // 'countdown' or 'countup'
@@ -39,7 +39,7 @@
     feFlags: {},        // { [examId]: { [qIndex]: boolean } }
     feNotes: {},        // { [examId]: { [qIndex]: string } }
     feTimer: {
-      remaining: 60 * 60,
+      remaining: 50 * 60,
       running: false,
       intervalId: null
     }
@@ -1591,7 +1591,7 @@ Roles: PM (Project Manager), BA (Business Analyst), DEV (Developers), QA (Tester
       if (state.feMode === 'exam') {
         elements.feTimerBadge.style.display = 'flex';
         startFETimer();
-        showToast('Bắt đầu chế độ Thi Thử: Thời gian 60 phút!', 'warning');
+        showToast('Bắt đầu chế độ Thi Thử: Thời gian 50 phút!', 'warning');
       } else {
         elements.feTimerBadge.style.display = 'none';
         stopFETimer();
@@ -2885,7 +2885,7 @@ Roles: PM (Project Manager), BA (Business Analyst), DEV (Developers), QA (Tester
 
   function startFETimer() {
     clearInterval(state.feTimer.intervalId);
-    state.feTimer.remaining = 60 * 60;
+    state.feTimer.remaining = 50 * 60;
     state.feTimer.running = true;
     updateFETimerDisplay();
 
@@ -2896,7 +2896,7 @@ Roles: PM (Project Manager), BA (Business Analyst), DEV (Developers), QA (Tester
       } else {
         clearInterval(state.feTimer.intervalId);
         state.feTimer.running = false;
-        showToast('HẾT THỜI GIAN THI THỬ 60 PHÚT!', 'error', 6000);
+        showToast('HẾT THỜI GIAN THI THỬ 50 PHÚT!', 'error', 6000);
         submitFEExam();
       }
     }, 1000);

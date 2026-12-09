@@ -88,7 +88,8 @@
             <select id="peTimerPreset" class="select-control" style="width:110px;">
               <option value="free">Tự do</option>
               <option value="60">Thi 60 phút</option>
-              <option value="90" selected>Thi 90 phút</option>
+              <option value="90">Thi 90 phút</option>
+              <option value="120" selected>Thi 120 phút</option>
             </select>
 
             <div style="width:1px; height:24px; background:var(--border-color); margin:0 4px;"></div>
@@ -237,7 +238,7 @@ PROJECT CHARTER
             <!-- Practice vs Exam Mode Toggle -->
             <select id="feModeSelect" class="select-control">
               <option value="practice">Chế độ: Luyện tập tự do</option>
-              <option value="exam">Chế độ: Thi thử 60 phút</option>
+              <option value="exam">Chế độ: Thi thử 50 phút</option>
             </select>
 
             <!-- Instant Feedback Toggle -->
@@ -249,7 +250,7 @@ PROJECT CHARTER
             <!-- FE Timer (visible in exam mode) -->
             <div class="timer-badge" id="feTimerBadge" style="display:none;">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-              <span id="feTimerDisplay">60:00</span>
+              <span id="feTimerDisplay">50:00</span>
             </div>
 
             <!-- Submit Button -->
@@ -784,6 +785,6 @@ D. Indefinite in scope
   <!-- SCRIPTS -->
   <script src="js/data.js?v=9.7"></script>
   <script src="js/fe_questions.js?v=9.7"></script>
-  <script src="js/app.js?v=9.1"></script>
+  <script src="js/app.js?v=9.8"></script>
 </body>
 </html>
