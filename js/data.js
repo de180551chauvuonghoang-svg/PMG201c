@@ -4,6 +4,14 @@
 const APP_DATA = {
   "peExams": [
     {
+      "id": "FA26_FA26_PE1",
+      "semester": "FA26",
+      "title": "FA26 - FA26_PE1 (CodeBridge 2026) 🖼️",
+      "filename": "Capture.jpg",
+      "type": "image",
+      "path": "PE/FA26/FA26_PE1/Capture.jpg"
+    },
+    {
       "id": "SU26_SU26_PE_01",
       "semester": "SU26",
       "title": "SU26 - SU26_PE_01 🖼️",
