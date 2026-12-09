@@ -19433,6 +19433,27 @@ const FE_QUESTIONS_TEXT = {
         "imagePath": "PMG201c_FA25_FE_5632/Cau_37.webp",
         "sourceExam": "PMG201c_FA25_FE_5632",
         "sourceIndex": 37
+    },
+    {
+        "number": 71,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which one is the correct matching of report types and the descriptions?\nReport types:\n(1) Status report\n(2) Progress report\n(3) Forecasting report\nDescriptions:\n(a) Predicting future project progress and completion.\n(b) Describing what the project team has accomplished or what is completed versus what is in progress.\n(c) Describing where the project now stands.",
+        "options": {
+            "A": "(1)&(a), (2)&(b), (3)&(c)",
+            "B": "(1)&(a), (2)&(c), (3)&(b)",
+            "C": "(1)&(b), (2)&(c), (3)&(a)",
+            "D": "(1)&(b), (2)&(a), (3)&(c)",
+            "E": "(1)&(c), (2)&(a), (3)&(b)",
+            "F": "(1)&(c), (2)&(b), (3)&(a)"
+        },
+        "answer": [
+            "F"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 23: Nối Cặp Report Types — Status / Progress / Forecasting]:\n• Từ khóa nhận diện: \"matching of report types and the descriptions\"\n• Bí quyết giải: (1) Status ➔ \"now stands\" (cùng vần St-) = (c); (2) Progress ➔ \"accomplished/completed\" = (b); (3) Forecasting ➔ \"Predicting future\" = (a). Thứ tự ngược (c)-(b)-(a) ➔ Chọn F!\n• Đáp án chuẩn: [F] (1)&(c), (2)&(b), (3)&(a)\n• Nguồn đề gốc: Trích từ đề SU25 RE 4834 (Câu 24)",
+        "imagePath": "PMG201c_SU25_RE_4834/Cau_24.webp",
+        "sourceExam": "PMG201c_SU25_RE_4834",
+        "sourceIndex": 24
     }
 ],
   "PMG201c_ALL_TRUE_FALSE": [
