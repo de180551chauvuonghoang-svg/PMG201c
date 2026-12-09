@@ -1566,6 +1566,9 @@ Roles: PM (Project Manager), BA (Business Analyst), DEV (Developers), QA (Tester
 
     APP_DATA.feExams.sort((a, b) => getExamChronologicalScore(a) - getExamChronologicalScore(b));
 
+    // Build/update dynamic Flagged Questions Bank before populating dropdown
+    syncFlaggedBankExam();
+
     // Populate FE Exams grouped by Chưa làm / Đã làm
     renderFEExamDropdown();
 
@@ -2458,10 +2461,82 @@ Roles: PM (Project Manager), BA (Business Analyst), DEV (Developers), QA (Tester
     showToast(`Đã bỏ chọn câu ${qIndex + 1}`, 'info');
   }
 
+  function syncFlaggedBankExam() {
+    const BANK_ID = 'PMG201c_FLAGGED_BANK';
+    const textItems = [];
+    const imgPaths = [];
+
+    APP_DATA.feExams.forEach(srcExam => {
+      if (srcExam.id === BANK_ID) return;
+      const flags = state.feFlags[srcExam.id] || {};
+      const flaggedIndices = Object.keys(flags)
+        .filter(k => flags[k])
+        .map(k => parseInt(k, 10))
+        .filter(idx => !isNaN(idx) && idx >= 0 && idx < srcExam.questions.length)
+        .sort((a, b) => a - b);
+
+      flaggedIndices.forEach(qIdx => {
+        const rawImg = srcExam.questions[qIdx];
+        const qData = typeof getFEQuestionText === 'function' ? getFEQuestionText(srcExam.id, qIdx) : null;
+        const relPath = (qData && qData.imagePath)
+          ? qData.imagePath.replace(/^FE\//, '')
+          : `${srcExam.id}/${rawImg}`;
+
+        imgPaths.push(relPath);
+
+        if (qData) {
+          const cloned = JSON.parse(JSON.stringify(qData));
+          cloned.number = textItems.length + 1;
+          cloned.imagePath = relPath;
+          cloned.sourceExam = qData.sourceExam || srcExam.id;
+          cloned.sourceIndex = qData.sourceIndex || (qIdx + 1);
+          textItems.push(cloned);
+        } else {
+          textItems.push({
+            number: textItems.length + 1,
+            type: 'single',
+            instruction: '(Choose 1 answer)',
+            question: `Câu ${qIdx + 1} (${srcExam.title}) - Xem ảnh gốc để làm bài`,
+            options: { A: 'A', B: 'B', C: 'C', D: 'D' },
+            answer: [],
+            imagePath: relPath,
+            sourceExam: srcExam.id,
+            sourceIndex: qIdx + 1
+          });
+        }
+      });
+    });
+
+    if (typeof FE_QUESTIONS_TEXT !== 'undefined') {
+      FE_QUESTIONS_TEXT[BANK_ID] = textItems;
+    }
+
+    const existingIdx = APP_DATA.feExams.findIndex(e => e.id === BANK_ID);
+    if (textItems.length > 0) {
+      const bankObj = {
+        id: BANK_ID,
+        title: '🚩 KHO CÂU GẮN CỜ: Ôn Lại Câu Đánh Dấu',
+        folder: 'FE',
+        totalQuestions: textItems.length,
+        questions: imgPaths
+      };
+      if (existingIdx !== -1) {
+        APP_DATA.feExams[existingIdx] = bankObj;
+      } else {
+        APP_DATA.feExams.unshift(bankObj);
+      }
+    } else if (existingIdx !== -1 && state.feExamId !== BANK_ID) {
+      APP_DATA.feExams.splice(existingIdx, 1);
+    }
+  }
+
   function toggleCurrentFlag() {
     const qIndex = state.feQuestionIndex;
     const current = !state.feFlags[state.feExamId][qIndex];
     state.feFlags[state.feExamId][qIndex] = current;
+    if (state.feExamId !== 'PMG201c_FLAGGED_BANK') {
+      syncFlaggedBankExam();
+    }
     saveFEPersistence();
     elements.feFlagBtn.classList.toggle('btn-primary', current);
     elements.feFlagBtn.classList.toggle('btn-outline', !current);
@@ -2967,6 +3042,9 @@ Roles: PM (Project Manager), BA (Business Analyst), DEV (Developers), QA (Tester
       }
       if (state.feMode === 'exam') {
         startFETimer();
+      }
+      if (state.feExamId !== 'PMG201c_FLAGGED_BANK') {
+        syncFlaggedBankExam();
       }
       saveFEPersistence();
       state.feQuestionIndex = 0;
