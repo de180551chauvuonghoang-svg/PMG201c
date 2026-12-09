@@ -19391,6 +19391,48 @@ const FE_QUESTIONS_TEXT = {
         "imagePath": "PMG201c_SU26_RE_7305/Cau_24.webp",
         "sourceExam": "PMG201c_SU26_RE_7305",
         "sourceIndex": 24
+    },
+    {
+        "number": 69,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which one is the correct matching of communication methods and the explanations?\nCommunication methods:\n(1) Interactive\n(2) Push\n(3) Pull\nExplanations:\n(a) Between two or more parties and multidirectional; the most efficient way to ensure common understanding.\n(b) Sent to recipients; does not ensure it was actually received and understood.\n(c) Recipients must access the information; works for large amounts of information or large audiences, each recipient accesses at their own discretion.",
+        "options": {
+            "A": "(1)&(a), (2)&(b), (3)&(c)",
+            "B": "(1)&(a), (2)&(c), (3)&(b)",
+            "C": "(1)&(b), (2)&(c), (3)&(a)",
+            "D": "(1)&(b), (2)&(a), (3)&(c)",
+            "E": "(1)&(c), (2)&(a), (3)&(b)",
+            "F": "(1)&(c), (2)&(b), (3)&(a)"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 23: Nối Cặp Giao Tiếp Interactive (1) - Push (2) - Pull (3)]:\n• Từ khóa nhận diện: \"and the explanations\" + chữ \"access\" nằm ở câu (c)\n• Bí quyết giải: Pull (3) luôn đi với \"access\". Khi \"access\" ở (c) ➔ khớp thẳng (1)&(a), (2)&(b), (3)&(c) ➔ Chọn A!\n• Đáp án chuẩn: [A] (1)&(a), (2)&(b), (3)&(c)\n• Nguồn đề gốc: Trích từ đề SU25 FE 4759 (Câu 37)",
+        "imagePath": "PMG201c_SU25_FE_4759/Cau_37.webp",
+        "sourceExam": "PMG201c_SU25_FE_4759",
+        "sourceIndex": 37
+    },
+    {
+        "number": 70,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which one is the correct matching of communication methods and the scenarios? Communication methods: (1) Interactive (2) Push (3) Pull Scenarios: (a) A performance appraisal that you give to a team member. (b) A project document that will be read and accessed by many team members. (c) An invitation to a project milestone celebration.",
+        "options": {
+            "A": "(1)&(a), (2)&(b), (3)&(c)",
+            "B": "(1)&(a), (2)&(c), (3)&(b)",
+            "C": "(1)&(b), (2)&(c), (3)&(a)",
+            "D": "(1)&(b), (2)&(a), (3)&(c)",
+            "E": "(1)&(c), (2)&(a), (3)&(b)",
+            "F": "(1)&(c), (2)&(b), (3)&(a)"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 23: Nối Cặp Giao Tiếp Interactive (1) - Push (2) - Pull (3)]:\n• Từ khóa nhận diện: \"and the scenarios\" + chữ \"accessed\" nằm ở câu (b)\n• Bí quyết giải: Pull (3) luôn đi với \"accessed\". Khi \"accessed\" nhảy lên (b) ➔ (3)&(b), Push (2) đi với thư mời ở (c) ➔ Chọn B!\n• Đáp án chuẩn: [B] (1)&(a), (2)&(c), (3)&(b)\n• Nguồn đề gốc: Trích từ đề FA25 FE 5632 (Câu 37)",
+        "imagePath": "PMG201c_FA25_FE_5632/Cau_37.webp",
+        "sourceExam": "PMG201c_FA25_FE_5632",
+        "sourceIndex": 37
     }
 ],
   "PMG201c_ALL_TRUE_FALSE": [
