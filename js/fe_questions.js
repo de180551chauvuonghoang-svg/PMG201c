@@ -17683,13 +17683,13 @@ const FE_QUESTIONS_TEXT = {
         "question": "Your Schedule Performance Index (SPI) is greater than 1 means you are:",
         "options": {
             "A": "on schedule.",
-            "B": "behind schedule.",
-            "C": "ahead of schedule."
+            "B": "ahead of schedule.",
+            "C": "behind schedule."
         },
         "answer": [
-            "C"
+            "B"
         ],
-        "explanation": "SPI > 1.0 indicates that more work has been accomplished than planned, meaning the project is ahead of schedule."
+        "explanation": "✅ Đáp án chuẩn là [B] ahead of schedule.\n• Giải thích: SPI > 1 nghĩa là giá trị đạt được (EV) lớn hơn kế hoạch (PV) ➔ dự án đang vượt tiến độ (ahead of schedule)."
     },
     {
         "number": 28,
@@ -18905,13 +18905,13 @@ const FE_QUESTIONS_TEXT = {
         "question": "Your Schedule Performance Index (SPI) is greater than 1 means you are:",
         "options": {
             "A": "on schedule.",
-            "B": "behind schedule.",
-            "C": "ahead of schedule."
+            "B": "ahead of schedule.",
+            "C": "behind schedule."
         },
         "answer": [
-            "C"
+            "B"
         ],
-        "explanation": "💡 [MẸO NHỚ CỤM 14: Chỉ Số Tiến Độ SPI (Schedule Performance Index)]:\n• Từ khóa nhận diện: \"SPI is greater than 1 (> 1)\"\n• Bí quyết giải: SPI > 1 là tiến độ vượt kỳ vọng ➔ ahead of schedule (Trước tiến độ - Đáp án C).\n• Đáp án chuẩn: [C] ahead of schedule (C)\n• Nguồn đề gốc: Trích từ đề FE SU2023 646 (Câu 27)",
+        "explanation": "✅ Đáp án chuẩn là [B] ahead of schedule.\n• Giải thích: SPI > 1 nghĩa là giá trị đạt được (EV) lớn hơn kế hoạch (PV) ➔ dự án đang vượt tiến độ (ahead of schedule).",
         "imagePath": "PMG201c_FE_SU2023_646/Cau_27.webp",
         "sourceExam": "PMG201c_FE_SU2023_646",
         "sourceIndex": 27
