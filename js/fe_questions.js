@@ -19372,6 +19372,25 @@ const FE_QUESTIONS_TEXT = {
         "imagePath": "PMG201c_FA2024_FE_3127/Cau_23.webp",
         "sourceExam": "PMG201c_FA2024_FE_3127",
         "sourceIndex": 23
+    },
+    {
+        "number": 68,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which of the following is NOT the disadvantage of bottom-up estimating?",
+        "options": {
+            "A": "Takes time and money to use this estimating technique",
+            "B": "Requires time to break the project down into smaller pieces",
+            "C": "Requires that the project be defined and well understood before estimating begins",
+            "D": "Less accurate"
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 22: Ưu/Nhược Điểm Top-down vs Bottom-up]:\n• Từ khóa nhận diện: \"NOT the disadvantage of bottom-up estimating\"\n• Bí quyết giải: Bottom-up tuy CHẬM & TỐN KÉM nhưng RẤT CHÍNH XÁC (More accurate) ➔ Less accurate là nói ngược bản chất nên KHÔNG phải nhược điểm.\n• Đáp án chuẩn: [D] Less accurate\n• Nguồn đề gốc: Trích từ đề SU26 RE 7305 (Câu 24)",
+        "imagePath": "PMG201c_SU26_RE_7305/Cau_24.webp",
+        "sourceExam": "PMG201c_SU26_RE_7305",
+        "sourceIndex": 24
     }
 ],
   "PMG201c_ALL_TRUE_FALSE": [
