@@ -1979,3 +1979,117 @@ body {
   color: var(--text-main);
 }
 
+/* ===================================================
+   Clean & Calm Layout Polish (Desktop + Mobile)
+   =================================================== */
+.fe-toolbar,
+.pe-toolbar {
+  padding: 10px 18px;
+  gap: 10px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.fe-toolbar .toolbar-group,
+.pe-toolbar .toolbar-group {
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.fe-main-pane > .question-header,
+.fe-main-pane > .question-text-card,
+.fe-main-pane > .question-image-container,
+.fe-main-pane > .question-nav-bar,
+.fe-main-pane > .options-card,
+.fe-main-pane > .notes-card,
+.fe-main-pane > .explanation-card {
+  max-width: 940px;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+}
+
+.question-text-card {
+  padding: 18px 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+}
+
+.text-options-list {
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.text-opt-item {
+  padding: 12px 15px;
+  border-radius: 10px;
+  line-height: 1.45;
+}
+
+@media (max-width: 820px) {
+  .brand-sub,
+  .save-indicator,
+  .opt-btn .opt-sub {
+    display: none !important;
+  }
+
+  .app-header {
+    padding: 8px 12px;
+    gap: 8px;
+  }
+
+  .nav-tabs {
+    gap: 6px;
+    padding-bottom: 2px;
+  }
+
+  .nav-btn {
+    padding: 7px 11px;
+    font-size: 0.8rem;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .fe-toolbar,
+  .pe-toolbar {
+    padding: 10px 12px;
+    gap: 8px;
+  }
+
+  .fe-toolbar .toolbar-group,
+  .pe-toolbar .toolbar-group {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .fe-toolbar .select-control,
+  .pe-toolbar .select-control,
+  #feExamSelect,
+  #feModeSelect,
+  #btnInstantFeedbackToggle {
+    grid-column: 1 / -1;
+    width: 100% !important;
+    min-height: 40px;
+  }
+
+  #feSubmitBtn {
+    grid-column: 1 / -1;
+    min-height: 42px;
+    justify-content: center;
+  }
+
+  .question-header {
+    padding: 10px 12px;
+    border-radius: 10px;
+  }
+
+  .question-text-card {
+    padding: 14px;
+  }
+
+  .notes-card {
+    padding: 12px;
+  }
+}
+
