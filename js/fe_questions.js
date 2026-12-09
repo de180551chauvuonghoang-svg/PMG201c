@@ -19258,6 +19258,63 @@ const FE_QUESTIONS_TEXT = {
         "imagePath": "PMG201c_SU26_RE_7305/Cau_25.webp",
         "sourceExam": "PMG201c_SU26_RE_7305",
         "sourceIndex": 25
+    },
+    {
+        "number": 62,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "You are beginning to staff your project. Which of the following will NOT be used in developing and/or communicating roles and responsibilities?",
+        "options": {
+            "A": "Run chart",
+            "B": "WBS",
+            "C": "Responsibility Assignment Matrix",
+            "D": "Organization chart"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 21: Công Cụ Nhân Sự vs Biểu Đồ Chất Lượng (Roles & Responsibilities)]:\n• Từ khóa nhận diện: \"developing and/or communicating roles and responsibilities\" + có chữ NOT\n• Bí quyết giải: Có NOT ➔ chọn biểu đồ chất lượng lạc loài (Run chart hoặc Pareto chart), bỏ 3 công cụ nhân sự (WBS, RAM, Organization chart).\n• Đáp án chuẩn: [A] Run chart\n• Nguồn đề gốc: Trích từ đề FE SU2023 646 (Câu 29)",
+        "imagePath": "PMG201c_FE_SU2023_646/Cau_29.webp",
+        "sourceExam": "PMG201c_FE_SU2023_646",
+        "sourceIndex": 29
+    },
+    {
+        "number": 63,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "You are beginning to staff your project. Which of the following will NOT be used in developing and/or communicating roles and responsibilities?",
+        "options": {
+            "A": "WBS",
+            "B": "Pareto chart",
+            "C": "Responsibility Assignment Matrix",
+            "D": "Organization chart"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 21: Công Cụ Nhân Sự vs Biểu Đồ Chất Lượng (Roles & Responsibilities)]:\n• Từ khóa nhận diện: \"developing and/or communicating roles and responsibilities\" + có chữ NOT\n• Bí quyết giải: Có NOT ➔ chọn biểu đồ chất lượng lạc loài (Pareto chart hoặc Run chart).\n• Đáp án chuẩn: [B] Pareto chart\n• Nguồn đề gốc: Trích từ đề FA25 FE 5632 (Câu 35)",
+        "imagePath": "PMG201c_FA25_FE_5632/Cau_35.webp",
+        "sourceExam": "PMG201c_FA25_FE_5632",
+        "sourceIndex": 35
+    },
+    {
+        "number": 64,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "You are beginning to staff your project. Which of the following will be used in developing and/or communicating roles and responsibilities?",
+        "options": {
+            "A": "Control chart",
+            "B": "Run chart",
+            "C": "Pareto chart",
+            "D": "Organization chart"
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 21: Công Cụ Nhân Sự vs Biểu Đồ Chất Lượng (Roles & Responsibilities)]:\n• Từ khóa nhận diện: \"developing and/or communicating roles and responsibilities\" (KHÔNG có chữ NOT!)\n• Bí quyết giải: Hỏi THUẬN (không NOT) + 3 biểu đồ chất lượng (Control, Run, Pareto) ➔ chọn công cụ nhân sự duy nhất: Organization chart.\n• Đáp án chuẩn: [D] Organization chart\n• Nguồn đề gốc: Trích từ đề FA2024 RE 3167 (Câu 29)",
+        "imagePath": "PMG201c_FA2024_RE_3167/Cau_29.webp",
+        "sourceExam": "PMG201c_FA2024_RE_3167",
+        "sourceIndex": 29
     }
 ],
   "PMG201c_ALL_TRUE_FALSE": [
