@@ -19315,6 +19315,63 @@ const FE_QUESTIONS_TEXT = {
         "imagePath": "PMG201c_FA2024_RE_3167/Cau_29.webp",
         "sourceExam": "PMG201c_FA2024_RE_3167",
         "sourceIndex": 29
+    },
+    {
+        "number": 65,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which of the following is NOT the disadvantages of top-down estimating?",
+        "options": {
+            "A": "Slow",
+            "B": "Less accurate",
+            "C": "Requires considerable experience to do well",
+            "D": "Does not take into account the differences between projects"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 22: Ưu/Nhược Điểm Top-down Estimating]:\n• Từ khóa nhận diện: \"NOT the disadvantages of top-down estimating\"\n• Bí quyết giải: Top-down rất NHANH (Quick) và RẺ (Less costly), chỉ KÉM CHÍNH XÁC (Less accurate) ➔ Slow là nói ngược bản chất nên KHÔNG phải nhược điểm.\n• Đáp án chuẩn: [A] Slow\n• Nguồn đề gốc: Trích từ đề SU26 FE 7251 (Câu 19)",
+        "imagePath": "PMG201c_SU26_FE_7251/Cau_19.webp",
+        "sourceExam": "PMG201c_SU26_FE_7251",
+        "sourceIndex": 19
+    },
+    {
+        "number": 66,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which of the following is NOT the disadvantages of top-down estimating?",
+        "options": {
+            "A": "Costly to create",
+            "B": "Less accurate",
+            "C": "Requires considerable experience to do well",
+            "D": "Does not take into account the differences between projects"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 22: Ưu/Nhược Điểm Top-down Estimating]:\n• Từ khóa nhận diện: \"NOT the disadvantages of top-down estimating\"\n• Bí quyết giải: Top-down rất RẺ (Less costly to create) ➔ Costly to create là nói ngược bản chất nên KHÔNG phải nhược điểm.\n• Đáp án chuẩn: [A] Costly to create\n• Nguồn đề gốc: Trích từ đề FA2024 RE 3167 (Câu 32)",
+        "imagePath": "PMG201c_FA2024_RE_3167/Cau_32.webp",
+        "sourceExam": "PMG201c_FA2024_RE_3167",
+        "sourceIndex": 32
+    },
+    {
+        "number": 67,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which of the following is NOT the advantages of top-down estimating?",
+        "options": {
+            "A": "Quick",
+            "B": "Activities do not need to be identified",
+            "C": "Less costly to create",
+            "D": "More accurate"
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 22: Ưu/Nhược Điểm Top-down Estimating]:\n• Từ khóa nhận diện: \"NOT the advantages of top-down estimating\"\n• Bí quyết giải: Top-down KÉM CHÍNH XÁC hơn (Less accurate) chứ không phải More accurate ➔ KHÔNG phải ưu điểm.\n• Đáp án chuẩn: [D] More accurate\n• Nguồn đề gốc: Trích từ đề FA2024 FE 3127 (Câu 23)",
+        "imagePath": "PMG201c_FA2024_FE_3127/Cau_23.webp",
+        "sourceExam": "PMG201c_FA2024_FE_3127",
+        "sourceIndex": 23
     }
 ],
   "PMG201c_ALL_TRUE_FALSE": [
