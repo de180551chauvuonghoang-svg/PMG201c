@@ -22765,6 +22765,648 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 48
     }
 ],
+  "PMG201c_EXTRA_NEW_POOL": [
+    {
+        "number": 1,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "We discussed four types of organization structures, they are:",
+        "options": {
+            "A": "Functional, Matrix-Based, Projectized and Composite",
+            "B": "Weak, Medium, Strong and Projectized",
+            "C": "Weak, Balanced, Strong and Projectized",
+            "D": "Functional, Weak, Strong and Composite"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "The four organizational structures discussed are Functional, Matrix-Based, Projectized, and Composite.\n• Nguồn đề gốc: PMG201c_SU25_RE_4834 (Câu 1)",
+        "imagePath": "PMG201c_SU25_RE_4834/Cau_01.webp",
+        "sourceExam": "PMG201c_SU25_RE_4834",
+        "sourceIndex": 1
+    },
+    {
+        "number": 2,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which statement is not correct?",
+        "options": {
+            "A": "Project scope is the work that needs to be accomplished to deliver a product, service, or result.",
+            "B": "Product scope completion is measured against the product requirement.",
+            "C": "Project scope completion is measured against the project management plan and specially the project scope statement, the work breakdown structure (WBS), and the WBS dictionary.",
+            "D": "Product scope is the work that needs to be accomplished to complete a project"
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "Product scope refers to the features and functions that characterize a product, service, or result—not the work needed to complete the project (which is project scope).\n• Nguồn đề gốc: PMG201c_SU25_RE_4834 (Câu 15)",
+        "imagePath": "PMG201c_SU25_RE_4834/Cau_15.webp",
+        "sourceExam": "PMG201c_SU25_RE_4834",
+        "sourceIndex": 15
+    },
+    {
+        "number": 3,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which element should NOT be included in risk management plan?",
+        "options": {
+            "A": "Budgeting",
+            "B": "Timing",
+            "C": "Roles and Responsibilities",
+            "D": "Risk Register"
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "The Risk Register is a separate project document created during Identify Risks, not a component of the Risk Management Plan.\n• Nguồn đề gốc: PMG201c_SU25_RE_4834 (Câu 29)",
+        "imagePath": "PMG201c_SU25_RE_4834/Cau_29.webp",
+        "sourceExam": "PMG201c_SU25_RE_4834",
+        "sourceIndex": 29
+    },
+    {
+        "number": 4,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "During a project team meeting, a team member suggests an enhancement to the scope that is beyond the scope of the project charter. The project manager points out that the team needs to concentrate on completing all the work and only the work required. This is an example of:",
+        "options": {
+            "A": "Change management",
+            "B": "Scope management",
+            "C": "Quality analysis",
+            "D": "Scope decomposition"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "Ensuring the project includes all the work required, and only the work required, is the core definition of Project Scope Management.\n• Nguồn đề gốc: PMG201c_SU25_RE_4834 (Câu 34)",
+        "imagePath": "PMG201c_SU25_RE_4834/Cau_34.webp",
+        "sourceExam": "PMG201c_SU25_RE_4834",
+        "sourceIndex": 34
+    },
+    {
+        "number": 5,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "You have a project to build a new fence. The fence will form a square. Each side is to take one day to build, and $1,000 has been budgeted per side. The sides are planned to be completed one after the other. Today is the end of day 3.\nUsing the following project status chart to calculate project current BAC:\n(Table: 4 sides, $1,000 budgeted per side)",
+        "options": {
+            "A": "BAC = $2,500",
+            "B": "BAC = $3,100",
+            "C": "BAC = $3,250",
+            "D": "BAC = $4,000",
+            "E": "BAC = $3,000",
+            "F": "BAC = $2,200"
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "Budget at Completion (BAC) is the total planned budget for all 4 sides: 4 × $1,000 = $4,000.\n• Nguồn đề gốc: PMG201c_SU25_RE_4834 (Câu 45)",
+        "imagePath": "PMG201c_SU25_RE_4834/Cau_45.webp",
+        "sourceExam": "PMG201c_SU25_RE_4834",
+        "sourceIndex": 45
+    },
+    {
+        "number": 6,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: When you choose to transfer your project risk to a third party, it may give rise to secondary risk that did not exist prior to the transfer.",
+        "options": {
+            "A": "True",
+            "B": "False"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Implementing a risk response such as risk transfer (e.g., hiring a vendor or buying insurance) can create new secondary risks.\n• Nguồn đề gốc: PMG201c_SU25_RE_4834 (Câu 47)",
+        "imagePath": "PMG201c_SU25_RE_4834/Cau_47.webp",
+        "sourceExam": "PMG201c_SU25_RE_4834",
+        "sourceIndex": 47
+    },
+    {
+        "number": 7,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: It should not to add extra cost to the estimates when you are concerned that your estimates might not be correct, especially if you think they are too low.",
+        "options": {
+            "A": "True",
+            "B": "False"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Estimates should not be arbitrarily padded; instead, uncertainty should be handled through documented contingency reserves based on risk analysis.\n• Nguồn đề gốc: PMG201c_SU25_RE_4834 (Câu 49)",
+        "imagePath": "PMG201c_SU25_RE_4834/Cau_49.webp",
+        "sourceExam": "PMG201c_SU25_RE_4834",
+        "sourceIndex": 49
+    },
+    {
+        "number": 8,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "All the following are characteristics of a project EXCEPT:",
+        "options": {
+            "A": "It is temporary",
+            "B": "It has a definite beginning and end",
+            "C": "It has interrelated activities",
+            "D": "It repeats itself every month"
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "Repeating every month describes ongoing operations, not a temporary, unique project.\n• Nguồn đề gốc: PMG201c_FA25_FE_5632 (Câu 2)",
+        "imagePath": "PMG201c_FA25_FE_5632/Cau_02.webp",
+        "sourceExam": "PMG201c_FA25_FE_5632",
+        "sourceIndex": 2
+    },
+    {
+        "number": 9,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Who has the most power in a project-oriented organization?",
+        "options": {
+            "A": "The project manager",
+            "B": "The functional manager",
+            "C": "The team",
+            "D": "They all share power"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "In a project-oriented (projectized) organization, the project manager has high to total authority over the project and team members.\n• Nguồn đề gốc: PMG201c_FA25_FE_5632 (Câu 3)",
+        "imagePath": "PMG201c_FA25_FE_5632/Cau_03.webp",
+        "sourceExam": "PMG201c_FA25_FE_5632",
+        "sourceIndex": 3
+    },
+    {
+        "number": 10,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Scope creep results in",
+        "options": {
+            "A": "Completion delays, escalation of costs, and increase in project complexity.",
+            "B": "On-time deliverables, escalation of costs, and increase in project complexity.",
+            "C": "Completion delays, decrease in costs, and increase in project complexity.",
+            "D": "Completion delays, escalation of costs, and decrease in project complexity."
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Scope creep is uncontrolled expansion to product or project scope without adjustments to time, cost, and resources, resulting in project delays, increased costs, and added complexity.\n• Nguồn đề gốc: PMG201c_FA25_FE_5632 (Câu 8)",
+        "imagePath": "PMG201c_FA25_FE_5632/Cau_08.webp",
+        "sourceExam": "PMG201c_FA25_FE_5632",
+        "sourceIndex": 8
+    },
+    {
+        "number": 11,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "You are assigned as the project manager in the middle of the project. The project is within the baselines, but the customer is not happy with the performance of the project. What is the first thing you should do?",
+        "options": {
+            "A": "Discuss it with the project team",
+            "B": "Recalculate baselines",
+            "C": "Renegotiate the contract",
+            "D": "Meet with the customer"
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "Meet with the customer directly to understand the root cause of their dissatisfaction.\n• Nguồn đề gốc: PMG201c_FESP24_1814 (Câu 8)",
+        "imagePath": "PMG201c_FESP24_1814/Cau_08.webp",
+        "sourceExam": "PMG201c_FESP24_1814",
+        "sourceIndex": 8
+    },
+    {
+        "number": 12,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which organization structure can provide the most power for the project manager?",
+        "options": {
+            "A": "Functional",
+            "B": "Weak Matrix",
+            "C": "Balanced Matrix",
+            "D": "Strongest Matrix",
+            "E": "Projectized",
+            "F": "Medium Matrix"
+        },
+        "answer": [
+            "E"
+        ],
+        "explanation": "In a projectized organization, the project manager has the highest level of authority and control over resources.\n• Nguồn đề gốc: PMG201c_FESP24_1814 (Câu 12)",
+        "imagePath": "PMG201c_FESP24_1814/Cau_12.webp",
+        "sourceExam": "PMG201c_FESP24_1814",
+        "sourceIndex": 12
+    },
+    {
+        "number": 13,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Project scope differs from product scope in that:",
+        "options": {
+            "A": "Project scope is the work that needs to be accomplished to deliver a product, service, or result",
+            "B": "Project scope completion is measured against the features, functions, and product requirements.",
+            "C": "Product scope completion is measured against the project management plan including all subsidiary plans.",
+            "D": "Product scope is the work that needs to be accomplished to complete a project"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Project scope is the work performed to deliver a product, service, or result (measured against the project management plan); product scope refers to the features and functions of the product (measured against product requirements).\n• Nguồn đề gốc: PMG201c_FESP24_1814 (Câu 19)",
+        "imagePath": "PMG201c_FESP24_1814/Cau_19.webp",
+        "sourceExam": "PMG201c_FESP24_1814",
+        "sourceIndex": 19
+    },
+    {
+        "number": 14,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: The Cost Baseline is equal to the total of Activity Cost Estimates plus Contingency Reserves.",
+        "options": {
+            "A": "True",
+            "B": "False"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "True.\n• Nguồn đề gốc: PMG201c_FESP24_1814 (Câu 21)",
+        "imagePath": "PMG201c_FESP24_1814/Cau_21.webp",
+        "sourceExam": "PMG201c_FESP24_1814",
+        "sourceIndex": 21
+    },
+    {
+        "number": 15,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which of the components below do you think NOT belong in the cost management plan?",
+        "options": {
+            "A": "Units of measure",
+            "B": "Earned value rules",
+            "C": "Control thresholds",
+            "D": "RACI matrix"
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "The RACI matrix belongs in the Human Resource / Resource Management Plan, not the Cost Management Plan.\n• Nguồn đề gốc: PMG201c_FESP24_1814 (Câu 32)",
+        "imagePath": "PMG201c_FESP24_1814/Cau_32.webp",
+        "sourceExam": "PMG201c_FESP24_1814",
+        "sourceIndex": 32
+    },
+    {
+        "number": 16,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "You are scheduling an activity which involves a government agency. What type of dependency are you working with?",
+        "options": {
+            "A": "Discretionary",
+            "B": "Internal",
+            "C": "Mandatory",
+            "D": "External"
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "Dependencies involving external parties such as a government agency are External dependencies.\n• Nguồn đề gốc: PMG201c_FESP24_1814 (Câu 34)",
+        "imagePath": "PMG201c_FESP24_1814/Cau_34.webp",
+        "sourceExam": "PMG201c_FESP24_1814",
+        "sourceIndex": 34
+    },
+    {
+        "number": 17,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "A project manager can defend against scope creep with a good:",
+        "options": {
+            "A": "Procurement process",
+            "B": "Change control process",
+            "C": "Risk management plan",
+            "D": "Project management plan"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "A formal change control process defends against scope creep.\n• Nguồn đề gốc: PMG201c_FESP24_1814 (Câu 37)",
+        "imagePath": "PMG201c_FESP24_1814/Cau_37.webp",
+        "sourceExam": "PMG201c_FESP24_1814",
+        "sourceIndex": 37
+    },
+    {
+        "number": 18,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "If \"review online modules\" needs to begin before \"develop online modules\" can finish, that is called:",
+        "options": {
+            "A": "Finish to start relationship.",
+            "B": "Start to finish relationship.",
+            "C": "Finish to finish relationship.",
+            "D": "Start to start relationship."
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "Start-to-Finish (SF) means the predecessor must start before the successor can finish.\n• Nguồn đề gốc: PMG201c_FESP24_1814 (Câu 40)",
+        "imagePath": "PMG201c_FESP24_1814/Cau_40.webp",
+        "sourceExam": "PMG201c_FESP24_1814",
+        "sourceIndex": 40
+    },
+    {
+        "number": 19,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which of the following action should not include in the Scope Management Plan?",
+        "options": {
+            "A": "Prepare a project scope statement based upon the project charter.",
+            "B": "Enable the creation and maintenance of the project work breakdown structure (WBS).",
+            "C": "Define how formal verification and acceptance of the completed project deliverables will be accomplished.",
+            "D": "Control how requests for changes to the project scope will be processed.",
+            "E": "Define how to identify and manage triple constraints."
+        },
+        "answer": [
+            "E"
+        ],
+        "explanation": "Managing triple constraints (cost/schedule/scope together) is part of overall project integration, not the Scope Management Plan.\n• Nguồn đề gốc: PMG201c_FESP24_1814 (Câu 44)",
+        "imagePath": "PMG201c_FESP24_1814/Cau_44.webp",
+        "sourceExam": "PMG201c_FESP24_1814",
+        "sourceIndex": 44
+    },
+    {
+        "number": 20,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "The WBS is used to derive all but one of the following:",
+        "options": {
+            "A": "The project schedule baseline",
+            "B": "The business need for the project gc",
+            "C": "The project cost performance baseline",
+            "D": "The activity list ="
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "The business need is defined before initiating the project (in the business case/charter), not derived from the WBS.\n• Nguồn đề gốc: PMG201c_RESP24_1862 (Câu 6)",
+        "imagePath": "PMG201c_RESP24_1862/Cau_06.webp",
+        "sourceExam": "PMG201c_RESP24_1862",
+        "sourceIndex": 6
+    },
+    {
+        "number": 21,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "As part of planning you have created a scope baseline, a budget baseline, and a schedule baseline. Should those baselines ever be allowed to change?",
+        "options": {
+            "A": "No, a baseline is a baseline. os",
+            "B": "Yes, it the schedule slips itis OK to update the baseline.",
+            "C": "Yes, if the project manager approves baseline changes.",
+            "D": "Yes, if the baseline is completely unachievable and the project sponsor approves it. ck"
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "Baselines should only be changed through formal change control when absolutely necessary (e.g., unachievable) and with sponsor/CCB approval.\n• Nguồn đề gốc: PMG201c_RESP24_1862 (Câu 10)",
+        "imagePath": "PMG201c_RESP24_1862/Cau_10.webp",
+        "sourceExam": "PMG201c_RESP24_1862",
+        "sourceIndex": 10
+    },
+    {
+        "number": 22,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "All of the following is responsible for documenting lessons learned, except:",
+        "options": {
+            "A": "Project manager",
+            "B": "Project team",
+            "C": "Key stakeholders",
+            "D": "Key competitors"
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "Project lessons learned involve the project manager, project team, sponsor, and key stakeholders, but not competitors.\n• Nguồn đề gốc: PMG201c_RESP24_1862 (Câu 11)",
+        "imagePath": "PMG201c_RESP24_1862/Cau_11.webp",
+        "sourceExam": "PMG201c_RESP24_1862",
+        "sourceIndex": 11
+    },
+    {
+        "number": 23,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "When you and your team know that a positive risk has a high likelihood of occurring and it will be very beneficial if it does:",
+        "options": {
+            "A": "You should not document the risk as it will not impact badly to your project. ac",
+            "B": "You should develop a contingency plan and ask your management for contingency reserve.",
+            "C": "You should transfer the risk to the vendor owned by your friend so he/she can earn the benefit.",
+            "D": "You should develop the mitigation plan to reduce the probability of the risk happen Back"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "Positive risks should be documented and planned for; among the options, developing a contingency plan/reserve is the only valid project management action (mitigation and hiding/improperly transferring are wrong).\n• Nguồn đề gốc: PMG201c_RESP24_1862 (Câu 17)",
+        "imagePath": "PMG201c_RESP24_1862/Cau_17.webp",
+        "sourceExam": "PMG201c_RESP24_1862",
+        "sourceIndex": 17
+    },
+    {
+        "number": 24,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Operational work is different from project work in that operational work is:",
+        "options": {
+            "A": "Unique",
+            "B": "Temporary",
+            "C": "Ongoing and repetitive",
+            "D": "A part of every project activity"
+        },
+        "answer": [
+            "C"
+        ],
+        "explanation": "Operations are ongoing and repetitive endeavors that produce the same product or service repeatedly, whereas projects are temporary and unique.\n• Nguồn đề gốc: PMG201c_RESP24_1862 (Câu 23)",
+        "imagePath": "PMG201c_RESP24_1862/Cau_23.webp",
+        "sourceExam": "PMG201c_RESP24_1862",
+        "sourceIndex": 23
+    },
+    {
+        "number": 25,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: If 'develop online modules' needs to begin before 'review online modules' can begin, that is called a start to start relationship.",
+        "options": {
+            "A": "True",
+            "B": "False"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "A Start-to-Start (SS) relationship is a logical relationship in which a successor activity cannot start until a predecessor activity has started.\n• Nguồn đề gốc: PMG201c_RESP24_1862 (Câu 32)",
+        "imagePath": "PMG201c_RESP24_1862/Cau_32.webp",
+        "sourceExam": "PMG201c_RESP24_1862",
+        "sourceIndex": 32
+    },
+    {
+        "number": 26,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "When you have good historical information which can be used in a reliable formula or model, you will probably use:",
+        "options": {
+            "A": "Parametric estimating",
+            "B": "Exact estimating",
+            "C": "Analogous estimating",
+            "D": "Bottoms up estimating"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Parametric estimating uses a statistical relationship between relevant historical data and other variables (e.g., square footage, formulas) to calculate an estimate.\n• Nguồn đề gốc: PMG201c_RESP24_1862 (Câu 39)",
+        "imagePath": "PMG201c_RESP24_1862/Cau_39.webp",
+        "sourceExam": "PMG201c_RESP24_1862",
+        "sourceIndex": 39
+    },
+    {
+        "number": 27,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "The five project management process groups as described in the PMBOK® Guide and discussed in the preceding lesson are:",
+        "options": {
+            "A": "Define, measure, analyze, improve, control",
+            "B": "Kickoff, requirements, plan, schedule, control",
+            "C": "Requirements, design, development, testing, implementation",
+            "D": "Initiating, planning, executing, monitoring and controlling, closing"
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "The five PMBOK Process Groups are: Initiating, Planning, Executing, Monitoring and Controlling, and Closing.\n• Nguồn đề gốc: PMG201_TE2_SU2023_676 (Câu 3)",
+        "imagePath": "PMG201_TE2_SU2023_676/Cau_03.webp",
+        "sourceExam": "PMG201_TE2_SU2023_676",
+        "sourceIndex": 3
+    },
+    {
+        "number": 28,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: The primary output from the identification of risks is the risk register.",
+        "options": {
+            "A": "False",
+            "B": "True"
+        },
+        "answer": [
+            "B"
+        ],
+        "explanation": "The primary output of the Identify Risks process is the initial risk register.\n• Nguồn đề gốc: PMG201_TE2_SU2023_676 (Câu 9)",
+        "imagePath": "PMG201_TE2_SU2023_676/Cau_09.webp",
+        "sourceExam": "PMG201_TE2_SU2023_676",
+        "sourceIndex": 9
+    },
+    {
+        "number": 29,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which of the items below do you think belong in the cost management plan?",
+        "options": {
+            "A": "Resource Allocation Guidelines",
+            "B": "Performance Appraisal Guidelines",
+            "C": "Project Budget Reporting Guidelines",
+            "D": "Procedures for Determining Quality Costs Bock"
+        },
+        "answer": [
+            "C"
+        ],
+        "explanation": "The Cost Management Plan establishes the format and guidelines for planning, structuring, and reporting project budget and cost variances.\n• Nguồn đề gốc: PMG201_TE2_SU2023_676 (Câu 11)",
+        "imagePath": "PMG201_TE2_SU2023_676/Cau_11.webp",
+        "sourceExam": "PMG201_TE2_SU2023_676",
+        "sourceIndex": 11
+    },
+    {
+        "number": 30,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "As discussed in the Project Management course, The PMBOK® Guide knowledge area that has processes in all 5 process groups is",
+        "options": {
+            "A": "Project Integration Management",
+            "B": "Project Cost Management",
+            "C": "Project Scope Management",
+            "D": "Project Time Management",
+            "E": "Project Quality Management"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Project Integration Management is the only knowledge area that has processes across all five process groups: Initiating, Planning, Executing, Monitoring and Controlling, and Closing.\n• Nguồn đề gốc: PMG201_TE2_SU2023_676 (Câu 48)",
+        "imagePath": "PMG201_TE2_SU2023_676/Cau_48.webp",
+        "sourceExam": "PMG201_TE2_SU2023_676",
+        "sourceIndex": 48
+    },
+    {
+        "number": 31,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which of the following is a characteristic of project management process?",
+        "options": {
+            "A": "Iterative",
+            "B": "Unique",
+            "C": "Unnecessary",
+            "D": "Standardized"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "Project management processes are iterative; they are revisited and updated throughout the project life cycle as more information becomes available.\n• Nguồn đề gốc: PMG201c_FE_FA2023_1189 (Câu 11)",
+        "imagePath": "PMG201c_FE_FA2023_1189/Cau_11.webp",
+        "sourceExam": "PMG201c_FE_FA2023_1189",
+        "sourceIndex": 11
+    },
+    {
+        "number": 32,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "True or False: The sender is responsible to make the information clear, complete, and appropriate to the needs of the receiver. The receiver is responsible to provide feedback to acknowledge that the message has been received and understood.",
+        "options": {
+            "A": "True",
+            "B": "False"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "In the basic communication model, the sender ensures the message is clear and complete, while the receiver confirms receipt and understanding through feedback.\n• Nguồn đề gốc: PMG201c_FE_FA2023_1189 (Câu 16)",
+        "imagePath": "PMG201c_FE_FA2023_1189/Cau_16.webp",
+        "sourceExam": "PMG201c_FE_FA2023_1189",
+        "sourceIndex": 16
+    },
+    {
+        "number": 33,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "All of the following are parts of the scope baseline EXCEPT the:",
+        "options": {
+            "A": "Scope management plan",
+            "B": "Project scope statement",
+            "C": "Work breakdown structure",
+            "D": "Work breakdown structure dictionary"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "The Scope Baseline consists of the approved Project Scope Statement, the WBS, and the WBS Dictionary. The Scope Management Plan is a subsidiary management plan, not part of the scope baseline.\n• Nguồn đề gốc: PMG201c_FE_FA2023_1189 (Câu 35)",
+        "imagePath": "PMG201c_FE_FA2023_1189/Cau_35.webp",
+        "sourceExam": "PMG201c_FE_FA2023_1189",
+        "sourceIndex": 35
+    },
+    {
+        "number": 34,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "The Risk Management Plan is a subsidiary to the document",
+        "options": {
+            "A": "Project Management Plan",
+            "B": "Project Scope Statement Plan",
+            "C": "Project Communications Plan",
+            "D": "Project Stakeholder Plan"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "The Risk Management Plan is a subsidiary component of the overall Project Management Plan.\n• Nguồn đề gốc: PMG201c_FE_FA2023_1189 (Câu 37)",
+        "imagePath": "PMG201c_FE_FA2023_1189/Cau_37.webp",
+        "sourceExam": "PMG201c_FE_FA2023_1189",
+        "sourceIndex": 37
+    }
+],
   "PMG201c_FA26_RE_MOCK_1": [
     {
         "number": 1,
