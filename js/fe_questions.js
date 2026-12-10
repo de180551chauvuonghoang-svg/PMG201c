@@ -2028,9 +2028,9 @@ const FE_QUESTIONS_TEXT = {
         "B": "False"
       },
       "answer": [
-        "A"
+        "B"
       ],
-      "explanation": "True. Top-down estimating is useful early in a project when detailed information is limited or uncertain."
+      "explanation": "False. When activity durations or resource quantities are uncertain, bottom-up or three-point estimating (PERT) is used, not top-down estimating."
     },
     {
       "number": 26,
@@ -6460,7 +6460,7 @@ const FE_QUESTIONS_TEXT = {
         "number": 6,
         "type": "single",
         "instruction": "(Choose 1 answer)",
-        "question": "A work package is a/an:",
+        "question": "Which of the following is included in a project charter?",
         "options": {
             "A": "A risk management strategy",
             "B": "Work package estimates",
@@ -6468,9 +6468,9 @@ const FE_QUESTIONS_TEXT = {
             "D": "The business case for the project"
         },
         "answer": [
-            "A"
+            "D"
         ],
-        "explanation": "Verified from image Đáp án: A"
+        "explanation": "The business case (justification/high-level need for the project) is included in or referenced by the project charter, unlike detailed work package/resource estimates or the risk management plan."
     },
     {
         "number": 7,
@@ -6677,15 +6677,15 @@ const FE_QUESTIONS_TEXT = {
         "instruction": "(Choose 1 answer)",
         "question": "Which of the following is the most correct statement regarding management and contingency reserves?",
         "options": {
-            "A": "Both of them are included into the cost baseline of the project. D",
+            "A": "Both of them are included into the cost baseline of the project.",
             "B": "Both of them are not included into the cost baseline of the project.",
             "C": "Management reserve is included into the cost baseline but contingency reserve is not.",
-            "D": "Contingency reserve is included into the cost baseline but management reserve is not. wo i/ Exan"
+            "D": "Contingency reserve is included into the cost baseline but management reserve is not."
         },
         "answer": [
-            "A"
+            "D"
         ],
-        "explanation": "Both contingency reserve (in the cost baseline) and management reserve (added on top) are part of the total project cost budget."
+        "explanation": "Contingency reserve is included in the cost baseline (managed by the PM), whereas management reserve is held outside the cost baseline (added on top to form the cost budget)."
     },
     {
         "number": 21,
@@ -8918,7 +8918,7 @@ const FE_QUESTIONS_TEXT = {
         "number": 12,
         "type": "single",
         "instruction": "(Choose 1 answer)",
-        "question": "A work package is a/an:",
+        "question": "A project manager may use __________ to make sure the team members clearly know what is included in each of their work packages.",
         "options": {
             "A": "The project scope statement",
             "B": "The product scope",
@@ -8926,9 +8926,9 @@ const FE_QUESTIONS_TEXT = {
             "D": "The WBS"
         },
         "answer": [
-            "D"
+            "C"
         ],
-        "explanation": "Verified from image Đáp án: A"
+        "explanation": "The WBS dictionary provides detailed descriptions of work package deliverables, activities, and scope so team members clearly know what is included in each work package."
     },
     {
         "number": 13,
@@ -9054,9 +9054,9 @@ const FE_QUESTIONS_TEXT = {
             "D": "Contingency reserve is included into the cost baseline but management reserve is not."
         },
         "answer": [
-            "A"
+            "D"
         ],
-        "explanation": "Both contingency reserve (in the cost baseline) and management reserve (added on top) are part of the total project cost budget."
+        "explanation": "Contingency reserve is included in the cost baseline (managed by the PM), whereas management reserve is held outside the cost baseline (added on top to form the cost budget)."
     },
     {
         "number": 21,
@@ -9322,17 +9322,17 @@ const FE_QUESTIONS_TEXT = {
         "number": 38,
         "type": "single",
         "instruction": "(Choose 1 answer)",
-        "question": "During status review meetings to evaluate project performance and progress, which tool or technique is NOT preferred to use?",
+        "question": "During status review meetings to evaluate project performance and progress, which report is NOT preferred to use?",
         "options": {
+            "A": "Status report",
             "B": "Progress report",
             "C": "Forecasting report",
-            "D": "Test report",
-            "A": "Variance analysis"
+            "D": "Test report"
         },
         "answer": [
             "D"
         ],
-        "explanation": "Verified from image Đáp án: D"
+        "explanation": "Status, progress, and forecasting reports are standard performance reports used in status review meetings; test report is not."
     },
     {
         "number": 39,
@@ -9368,7 +9368,7 @@ const FE_QUESTIONS_TEXT = {
         "number": 41,
         "type": "single",
         "instruction": "(Choose 1 answer)",
-        "question": "If the response you choose is to accept a risk this means that:",
+        "question": "If the response you choose is to avoid a risk this means that:",
         "options": {
             "A": "You simply do not consider the risk.",
             "B": "You change your plans so that you eliminate the risk.",
@@ -9376,9 +9376,9 @@ const FE_QUESTIONS_TEXT = {
             "D": "You cancel the entire project."
         },
         "answer": [
-            "A"
+            "B"
         ],
-        "explanation": "Active risk acceptance means acknowledging the risk without changing the plan, while establishing a contingency plan/reserve."
+        "explanation": "Risk avoidance means changing the project management plan to eliminate the threat or protect the project objectives from its impact."
     },
     {
         "number": 42,
@@ -9412,7 +9412,7 @@ const FE_QUESTIONS_TEXT = {
         "number": 44,
         "type": "single",
         "instruction": "(Choose 1 answer)",
-        "question": "If a difficult stakeholder has low interest and low power then as the project manager you:",
+        "question": "If a stakeholder has high interest and high power then as the project manager you:",
         "options": {
             "A": "Can try to move them to be low interest and low power so that they do not take up too much of your time.",
             "B": "Can try to move them to be high interest and low power so they do not get in your way.",
@@ -15355,9 +15355,9 @@ const FE_QUESTIONS_TEXT = {
             "D": "Contingency reserve is included into the cost budget but management reserve is not."
         },
         "answer": [
-            "D"
+            "A"
         ],
-        "explanation": "Contingency reserve is included in the cost baseline/budget managed by the PM, whereas management reserve is held outside the cost baseline."
+        "explanation": "Both contingency reserve (in the cost baseline) and management reserve (added on top) are included in the total project cost budget."
     },
     {
         "number": 28,
@@ -15755,13 +15755,13 @@ const FE_QUESTIONS_TEXT = {
       "options": {
         "A": "Person responsible for tracking risk events",
         "B": "Time frame and frequency of communication",
-        "C": "How information will be communicated op",
-        "D": "What information will be communicated Back"
+        "C": "How information will be communicated",
+        "D": "What information will be communicated"
       },
       "answer": [
-        "D"
+        "A"
       ],
-      "explanation": "Poor performance information should not be hidden; a communications management plan documents who prepares info, when/how often, and with whom it is shared."
+      "explanation": "The person responsible for tracking risk events is documented in the risk management plan / risk register, not the communications management plan."
     },
     {
       "number": 4,
