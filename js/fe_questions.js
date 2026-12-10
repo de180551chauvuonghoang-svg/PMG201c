@@ -18902,6 +18902,25 @@ const FE_QUESTIONS_TEXT = {
         "number": 43,
         "type": "single",
         "instruction": "(Choose 1 answer)",
+        "question": "When you have good historical information which can be used in a reliable formula or model, you will probably use:",
+        "options": {
+            "A": "Parametric estimating",
+            "B": "Exact estimating",
+            "C": "Analogous estimating",
+            "D": "Bottoms up estimating"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 14: Phân Biệt Kỹ Thuật Ước Lượng (Estimating Techniques)]:\n• Từ khóa nhận diện: \"good historical information... reliable formula or model\"\n• Bí quyết giải: Hễ thấy \"formula or model\" (công thức/mô hình toán từ dữ liệu lịch sử) ➔ chọn ngay Parametric estimating! (Còn \"similar project\" = Analogous; \"not previously done\" = Three-point).\n• Đáp án chuẩn: [A] Parametric estimating\n• Nguồn đề gốc: Trích từ đề RESP24 1862 (Câu 39)",
+        "imagePath": "PMG201c_RESP24_1862/Cau_39.webp",
+        "sourceExam": "PMG201c_RESP24_1862",
+        "sourceIndex": 39
+    },
+    {
+        "number": 44,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
         "question": "Your Schedule Performance Index (SPI) is greater than 1 means you are:",
         "options": {
             "A": "on schedule.",
@@ -18917,7 +18936,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 27
     },
     {
-        "number": 44,
+        "number": 45,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "Your Schedule Performance Index (SPI) is lesser than 1 means you are:",
@@ -18935,7 +18954,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 33
     },
     {
-        "number": 45,
+        "number": 46,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "Your Cost Performance Index (CPI) is greater than 1 means you are:",
@@ -18953,7 +18972,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 50
     },
     {
-        "number": 46,
+        "number": 47,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "Your Cost Performance Index (CPI) is lesser than 1 means you are:",
@@ -18971,7 +18990,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 49
     },
     {
-        "number": 47,
+        "number": 48,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "We discussed three types of matrix organizations, they are:",
@@ -18990,7 +19009,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 7
     },
     {
-        "number": 48,
+        "number": 49,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "We discussed three types of matrix organizations, the not mentioned one is:",
@@ -19009,7 +19028,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 2
     },
     {
-        "number": 49,
+        "number": 50,
         "type": "multi",
         "instruction": "(Choose 2 answers)",
         "question": "A cost can be either direct or indirect. Which of the following statements are correct ?",
@@ -19029,7 +19048,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 3
     },
     {
-        "number": 50,
+        "number": 51,
         "type": "multi",
         "instruction": "(Choose 2 answers)",
         "question": "A cost can be either variable or fixed. Which of the following statements are correct (choose 2 answers)?",
@@ -19049,7 +19068,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 18
     },
     {
-        "number": 51,
+        "number": 52,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "To calculate early finish (EF) of an activity, you will:",
@@ -19068,7 +19087,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 19
     },
     {
-        "number": 52,
+        "number": 53,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "To calculate late start (LS) of an activity, you will:",
@@ -19087,7 +19106,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 15
     },
     {
-        "number": 53,
+        "number": 54,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "The following table is an activity list that includes the duration and predecessor for a series of project activities. What is the duration of the critical path? (A=2 [Start], B=4 [A,E], C=6 [A], D=3 [B,C], E=7 [Start], F=2 [E], End=- [D,F])",
@@ -19106,7 +19125,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 20
     },
     {
-        "number": 54,
+        "number": 55,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "The discipline of quality management complements the discipline of project management. Both recognize all but one of the following:",
@@ -19125,7 +19144,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 20
     },
     {
-        "number": 55,
+        "number": 56,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "The discipline of quality management complements the discipline of project management. Both recognize all but one of the following:",
@@ -19144,7 +19163,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 27
     },
     {
-        "number": 56,
+        "number": 57,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "The discipline of quality management complements the discipline of project management. Both recognize all but one of the following:",
@@ -19163,7 +19182,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 28
     },
     {
-        "number": 57,
+        "number": 58,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "The discipline of quality management complements the discipline of project management. Both recognize all but one of the following:",
@@ -19182,7 +19201,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 22
     },
     {
-        "number": 58,
+        "number": 59,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "The discipline of quality management complements the discipline of project management. Both recognize all but one of the following:",
@@ -19201,7 +19220,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 23
     },
     {
-        "number": 59,
+        "number": 60,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "The discipline of quality management complements the discipline of project management. Both recognize the importance of:",
@@ -19222,7 +19241,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 28
     },
     {
-        "number": 60,
+        "number": 61,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "Which one of these most correctly defines contingency reserve?",
@@ -19241,7 +19260,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 20
     },
     {
-        "number": 61,
+        "number": 62,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "Which one of these most correctly defines management reserve?",
@@ -19260,7 +19279,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 25
     },
     {
-        "number": 62,
+        "number": 63,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "You are beginning to staff your project. Which of the following will NOT be used in developing and/or communicating roles and responsibilities?",
@@ -19279,7 +19298,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 29
     },
     {
-        "number": 63,
+        "number": 64,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "You are beginning to staff your project. Which of the following will NOT be used in developing and/or communicating roles and responsibilities?",
@@ -19298,7 +19317,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 35
     },
     {
-        "number": 64,
+        "number": 65,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "You are beginning to staff your project. Which of the following will be used in developing and/or communicating roles and responsibilities?",
@@ -19317,7 +19336,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 29
     },
     {
-        "number": 65,
+        "number": 66,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "Which of the following is NOT the disadvantages of top-down estimating?",
@@ -19336,7 +19355,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 19
     },
     {
-        "number": 66,
+        "number": 67,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "Which of the following is NOT the disadvantages of top-down estimating?",
@@ -19355,7 +19374,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 32
     },
     {
-        "number": 67,
+        "number": 68,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "Which of the following is NOT the advantages of top-down estimating?",
@@ -19374,7 +19393,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 23
     },
     {
-        "number": 68,
+        "number": 69,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "Which of the following is NOT the disadvantage of bottom-up estimating?",
@@ -19393,7 +19412,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 24
     },
     {
-        "number": 69,
+        "number": 70,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "Which one is the correct matching of communication methods and the explanations?\nCommunication methods:\n(1) Interactive\n(2) Push\n(3) Pull\nExplanations:\n(a) Between two or more parties and multidirectional; the most efficient way to ensure common understanding.\n(b) Sent to recipients; does not ensure it was actually received and understood.\n(c) Recipients must access the information; works for large amounts of information or large audiences, each recipient accesses at their own discretion.",
@@ -19414,7 +19433,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 37
     },
     {
-        "number": 70,
+        "number": 71,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "Which one is the correct matching of communication methods and the scenarios? Communication methods: (1) Interactive (2) Push (3) Pull Scenarios: (a) A performance appraisal that you give to a team member. (b) A project document that will be read and accessed by many team members. (c) An invitation to a project milestone celebration.",
@@ -19435,7 +19454,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 37
     },
     {
-        "number": 71,
+        "number": 72,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "Which one is the correct matching of report types and the descriptions?\nReport types:\n(1) Status report\n(2) Progress report\n(3) Forecasting report\nDescriptions:\n(a) Predicting future project progress and completion.\n(b) Describing what the project team has accomplished or what is completed versus what is in progress.\n(c) Describing where the project now stands.",
@@ -19456,7 +19475,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 24
     },
     {
-        "number": 72,
+        "number": 73,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "Which statement is not correct?",
@@ -19475,7 +19494,7 @@ const FE_QUESTIONS_TEXT = {
         "sourceIndex": 15
     },
     {
-        "number": 73,
+        "number": 74,
         "type": "single",
         "instruction": "(Choose 1 answer)",
         "question": "Project scope differs from product scope in that:",
