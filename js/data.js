@@ -175,9 +175,9 @@ const APP_DATA = {
   "feExams": [
     {
       "id": "PMG201c_SPECIAL_TRICK_EXAM",
-      "title": "⭐ ĐỀ ĐẶC BIỆT: 71 Câu Mẹo Nhớ Cụm Dễ Nhầm",
+      "title": "⭐ ĐỀ ĐẶC BIỆT: 73 Câu Mẹo Nhớ Cụm Dễ Nhầm",
       "folder": "FE",
-      "totalQuestions": 71,
+      "totalQuestions": 73,
       "questions": [
               "Cau_01.webp",
               "Cau_02.webp",
@@ -249,7 +249,9 @@ const APP_DATA = {
               "Cau_68.webp",
               "Cau_69.webp",
               "Cau_70.webp",
-              "Cau_71.webp"
+              "Cau_71.webp",
+              "Cau_72.webp",
+              "Cau_73.webp"
       ]
     },
     {

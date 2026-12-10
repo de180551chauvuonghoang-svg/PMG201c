@@ -19454,6 +19454,44 @@ const FE_QUESTIONS_TEXT = {
         "imagePath": "PMG201c_SU25_RE_4834/Cau_24.webp",
         "sourceExam": "PMG201c_SU25_RE_4834",
         "sourceIndex": 24
+    },
+    {
+        "number": 72,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Which statement is not correct?",
+        "options": {
+            "A": "Project scope is the work that needs to be accomplished to deliver a product, service, or result.",
+            "B": "Product scope completion is measured against the product requirement.",
+            "C": "Project scope completion is measured against the project management plan and specially the project scope statement, the work breakdown structure (WBS), and the WBS dictionary.",
+            "D": "Product scope is the work that needs to be accomplished to complete a project"
+        },
+        "answer": [
+            "D"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 24: Project Scope vs Product Scope]:\n• Từ khóa nhận diện: \"Which statement is not correct?\" (về Project scope & Product scope)\n• Bí quyết giải: \"work that needs to be accomplished...\" là định nghĩa của PROJECT scope (đo bằng PM plan / WBS), còn PRODUCT scope chỉ nói về tính năng & đo bằng product requirements. Câu D viết \"Product scope is the work...\" là SAI ➔ Chọn D!\n• Đáp án chuẩn: [D] Product scope is the work that needs to be accomplished to complete a project\n• Nguồn đề gốc: Trích từ đề SU25 RE 4834 (Câu 15)",
+        "imagePath": "PMG201c_SU25_RE_4834/Cau_15.webp",
+        "sourceExam": "PMG201c_SU25_RE_4834",
+        "sourceIndex": 15
+    },
+    {
+        "number": 73,
+        "type": "single",
+        "instruction": "(Choose 1 answer)",
+        "question": "Project scope differs from product scope in that:",
+        "options": {
+            "A": "Project scope is the work that needs to be accomplished to deliver a product, service, or result",
+            "B": "Project scope completion is measured against the features, functions, and product requirements.",
+            "C": "Product scope completion is measured against the project management plan including all subsidiary plans.",
+            "D": "Product scope is the work that needs to be accomplished to complete a project"
+        },
+        "answer": [
+            "A"
+        ],
+        "explanation": "💡 [MẸO NHỚ CỤM 24: Project Scope vs Product Scope]:\n• Từ khóa nhận diện: \"Project scope differs from product scope in that\"\n• Bí quyết giải: Nhớ cặp chuẩn: PROJECT scope = \"the work that needs to be accomplished to deliver a product, service, or result\" (đo bằng PM plan); PRODUCT scope = features & functions (đo bằng product requirements) ➔ Chọn A!\n• Đáp án chuẩn: [A] Project scope is the work that needs to be accomplished to deliver a product, service, or result\n• Nguồn đề gốc: Trích từ đề FESP24 1814 (Câu 19)",
+        "imagePath": "PMG201c_FESP24_1814/Cau_19.webp",
+        "sourceExam": "PMG201c_FESP24_1814",
+        "sourceIndex": 19
     }
 ],
   "PMG201c_ALL_TRUE_FALSE": [
