@@ -1544,6 +1544,11 @@ Roles: PM (Project Manager), BA (Business Analyst), DEV (Developers), QA (Tester
     function getExamChronologicalScore(exam) {
       const id = (exam.id || '').toUpperCase();
       if (id.includes('SPECIAL')) return -1000; // Pinned to the very top
+      if (id.includes('ALL_NEW_FA26_POOL')) return -990; // Pinned right below SPECIAL
+      if (id.includes('EXTRA_NEW_POOL')) return -980;
+      if (id.includes('ALL_CALC')) return -970;
+      if (id.includes('ALL_FALSE')) return -960;
+      if (id.includes('ALL_TRUE_FALSE')) return -950;
 
       let year = 2024;
       if (/2023|SU23|FA23/.test(id)) year = 2023;
