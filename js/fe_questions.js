@@ -25298,6 +25298,792 @@ const FE_QUESTIONS_TEXT = {
       "sourceIndex": 44
     }
   ]
+,
+  "PMG201c_FA26_FE_228696": [
+      {
+          "number": 1,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "FA26 FE 228696 - Câu 1 (Xem ảnh gốc để đọc đầy đủ đề bài)",
+          "options": {
+              "A": "Option A",
+              "B": "Option B",
+              "C": "Option C",
+              "D": "Option D"
+          },
+          "answer": [
+              "C"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: 3 loại ma trận: Weak, Balanced, Strong."
+      },
+      {
+          "number": 2,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "True or False: The Forward Pass is used through the activities to determine the critical path & available float of a project.",
+          "options": {
+              "A": "True",
+              "B": "False 0/0 Em"
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Forward Pass tìm ES/EF và tổng thời gian, không tìm critical path & float (Backward Pass mới tìm)."
+      },
+      {
+          "number": 3,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "True or False: A Project is defined as being unique and temporary, has an expected output and limited resources.",
+          "options": {
+              "A": "True",
+              "B": "False"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Định nghĩa chuẩn của Project: duy nhất (unique), tạm thời (temporary), có đầu ra kỳ vọng và nguồn lực giới hạn."
+      },
+      {
+          "number": 4,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "FA26 FE 228696 - Câu 4 (Xem ảnh gốc để đọc đầy đủ đề bài)",
+          "options": {
+              "A": "Option A",
+              "B": "Option B",
+              "C": "Option C",
+              "D": "Option D"
+          },
+          "answer": [
+              "C"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Project management plan gồm các kế hoạch thành phần (scope, risk, resource...)."
+      },
+      {
+          "number": 5,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "FA26 FE 228696 - Câu 5 (Xem ảnh gốc để đọc đầy đủ đề bài)",
+          "options": {
+              "A": "Option A",
+              "B": "Option B",
+              "C": "Option C",
+              "D": "Option D"
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Triple constraints gồm Scope, Time, Cost (không nêu trực tiếp Quality)."
+      },
+      {
+          "number": 6,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "FA26 FE 228696 - Câu 6 (Xem ảnh gốc để đọc đầy đủ đề bài)",
+          "options": {
+              "A": "Option A",
+              "B": "Option B",
+              "C": "Option C",
+              "D": "Option D"
+          },
+          "answer": [
+              "C"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Trong tổ chức ma trận (matrix), giao tiếp thường phức tạp (complex)."
+      },
+      {
+          "number": 7,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "FA26 FE 228696 - Câu 7 (Xem ảnh gốc để đọc đầy đủ đề bài)",
+          "options": {
+              "A": "Option A",
+              "B": "Option B",
+              "C": "Option C"
+          },
+          "answer": [
+              "C"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: SPI > 1 nghĩa là tiến độ nhanh hơn kế hoạch (ahead of schedule)."
+      },
+      {
+          "number": 8,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "FA26 FE 228696 - Câu 8 (Xem ảnh gốc để đọc đầy đủ đề bài)",
+          "options": {
+              "A": "Option A",
+              "B": "Option B",
+              "C": "Option C",
+              "D": "Option D"
+          },
+          "answer": [
+              "D"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Sau khi ký Project Charter (Initiating), bước tiếp theo là lập các kế hoạch quản lý (Planning)."
+      },
+      {
+          "number": 9,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "True or False: The Fast Tracking is the approach to re-plan the work and try to perform more overlapping sequential activities to be in parallel",
+          "options": {
+              "A": "True",
+              "B": "False"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Fast Tracking là thực hiện song song các công việc vốn làm tuần tự."
+      },
+      {
+          "number": 10,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "True or False: Your role as the project manager during quality control is to implement the quality management plan using the appropriate tools and techniques, in order to ensure that work is being performed according to required quality standards.",
+          "options": {
+              "A": "False",
+              "B": "True"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: SỬA KEY (ảnh FUExam ghi nhầm B): Triển khai Quality Management Plan để đảm bảo quy trình/tiêu chuẩn là Quality Assurance (QA), không phải QC -> False (A)."
+      },
+      {
+          "number": 11,
+          "type": "multi",
+          "instruction": "(Choose 2 answers)",
+          "question": "FA26 FE 228696 - Câu 11 (Xem ảnh gốc để đọc đầy đủ đề bài)",
+          "options": {
+              "A": "Option A",
+              "B": "Option B",
+              "C": "Option C",
+              "D": "Option D"
+          },
+          "answer": [
+              "A",
+              "B"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Direct costs gắn trực tiếp với dự án (lương nhóm, vật tư); Indirect costs là chi phí chung (thuế, phúc lợi, tạp vụ)."
+      },
+      {
+          "number": 12,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "FA26 FE 228696 - Câu 12 (Xem ảnh gốc để đọc đầy đủ đề bài)",
+          "options": {
+              "A": "Option A",
+              "B": "Option B",
+              "C": "Option C",
+              "D": "Option D"
+          },
+          "answer": [
+              "D"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Ngưỡng sai lệch (variance thresholds) được quy định trong Project Management Plan."
+      },
+      {
+          "number": 13,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "Given Cm is the most likely of the estimated cost, Co is the optimistic value and Cp is the pessimistic one. The PERT (Program Evaluation and Review Technique) analysis calculates the expected cost (Ce) using which of the weighted average of these three estimates?",
+          "options": {
+              "A": "Ce = (Co + 4*Cm + Cp)/6",
+              "B": "Ce = (Cm + 4*Cp + Co)/6",
+              "C": "Ce = (Cp + 4*Co + Cm)/6",
+              "D": "Ce = (Co + Cm + Cp)/3"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Công thức PERT chuẩn: Ce = (Co + 4*Cm + Cp) / 6."
+      },
+      {
+          "number": 14,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "FA26 FE 228696 - Câu 14 (Xem ảnh gốc để đọc đầy đủ đề bài)",
+          "options": {
+              "A": "Option A",
+              "B": "Option B",
+              "C": "Option C",
+              "D": "Option D"
+          },
+          "answer": [
+              "C"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Quan điểm hiện đại về xung đột: là hệ quả tự nhiên của sự thay đổi (Natural result of change)."
+      },
+      {
+          "number": 15,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "True or False: Product quality focuses on the goods and services.",
+          "options": {
+              "A": "False",
+              "B": "True"
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Product quality tập trung vào hàng hóa và dịch vụ (goods and services)."
+      },
+      {
+          "number": 16,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "FA26 FE 228696 - Câu 16 (Xem ảnh gốc để đọc đầy đủ đề bài)",
+          "options": {
+              "A": "Option A",
+              "B": "Option B",
+              "C": "Option C",
+              "D": "Option D"
+          },
+          "answer": [
+              "C"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Tranh luận chuyên môn để giải quyết vấn đề là xung đột lành mạnh (Healthy conflict)."
+      },
+      {
+          "number": 17,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "True or False: The Process Improvement Plan is a component of the project management plan that details how project management and development processes are to be analyzed in order to identify how to reduce their value.",
+          "options": {
+              "A": "False",
+              "B": "True"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Process Improvement Plan nhằm tăng giá trị quy trình, không phải giảm (reduce their value) -> False."
+      },
+      {
+          "number": 18,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "FA26 FE 228696 - Câu 18 (Xem ảnh gốc để đọc đầy đủ đề bài)",
+          "options": {
+              "A": "Option A",
+              "B": "Option B",
+              "C": "Option C",
+              "D": "Option D"
+          },
+          "answer": [
+              "C"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Project charter không phải nguồn gây xung đột chính mà PM tác động."
+      },
+      {
+          "number": 19,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "FA26 FE 228696 - Câu 19 (Xem ảnh gốc để đọc đầy đủ đề bài)",
+          "options": {
+              "A": "Option A",
+              "B": "Option B",
+              "C": "Option C",
+              "D": "Option D",
+              "E": "Option E",
+              "F": "Option F"
+          },
+          "answer": [
+              "F"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Uninteresting không phải phương pháp xử lý xung đột."
+      },
+      {
+          "number": 20,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "FA26 FE 228696 - Câu 20 (Xem ảnh gốc để đọc đầy đủ đề bài)",
+          "options": {
+              "A": "Option A",
+              "B": "Option B",
+              "C": "Option C",
+              "D": "Option D"
+          },
+          "answer": [
+              "D"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Trong RACI, Responsible (R) là người trực tiếp thực hiện công việc (Completing the work)."
+      },
+      {
+          "number": 21,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "In Earned Value Management Technique, you can compute the Schedule Performance Index (SPI) by applying which of following formula?",
+          "options": {
+              "A": "SPI = EV / PV",
+              "B": "SPI = SV / PV",
+              "C": "SPI = CV / PV",
+              "D": "SPI = AC / PV"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Công thức EVM chuẩn: SPI = EV / PV."
+      },
+      {
+          "number": 22,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "FA26 FE 228696 - Câu 22 (Xem ảnh gốc để đọc đầy đủ đề bài)",
+          "options": {
+              "A": "Option A",
+              "B": "Option B",
+              "C": "Option C",
+              "D": "Option D"
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Pareto chart dùng để phân tích nguyên nhân lỗi (chất lượng), không dùng để phân công vai trò/trách nhiệm."
+      },
+      {
+          "number": 23,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "FA26 FE 228696 - Câu 23 (Xem ảnh gốc để đọc đầy đủ đề bài)",
+          "options": {
+              "A": "Option A",
+              "B": "Option B",
+              "C": "Option C",
+              "D": "Option D"
+          },
+          "answer": [
+              "D"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Scope creep gây trễ hạn, tăng chi phí, tăng độ phức tạp (không làm giảm độ phức tạp)."
+      },
+      {
+          "number": 24,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "Your project had a team of which consists of yourself, a tester, five developers and a communicator. As the project is behind schedule so one more developer has been assigned to your team. How many communication channels increased on your team?",
+          "options": {
+              "A": "8",
+              "B": "9",
+              "C": "28",
+              "D": "36"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Từ 8 người (28 kênh) lên 9 người (36 kênh) -> tăng thêm 36 - 28 = 8 kênh."
+      },
+      {
+          "number": 25,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "True or False: Authority means you have the right to apply resources, make decisions and give approvals",
+          "options": {
+              "A": "False",
+              "B": "True wo Em"
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Authority là quyền sử dụng nguồn lực, ra quyết định và phê duyệt."
+      },
+      {
+          "number": 26,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "True or False: Effective project communication management creates a bridge between stakeholders based on a shared understanding of the project and the ongoing sharing of information needed for its success.",
+          "options": {
+              "A": "True",
+              "B": "False"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Quản lý giao tiếp hiệu quả tạo cầu nối giữa các bên liên quan dựa trên sự thấu hiểu chung."
+      },
+      {
+          "number": 27,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "FA26 FE 228696 - Câu 27 (Xem ảnh gốc để đọc đầy đủ đề bài)",
+          "options": {
+              "A": "Option A",
+              "B": "Option B",
+              "C": "Option C",
+              "D": "Option D",
+              "E": "Option E"
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Project Scope Statement được tạo trong giai đoạn Planning."
+      },
+      {
+          "number": 28,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "FA26 FE 228696 - Câu 28 (Xem ảnh gốc để đọc đầy đủ đề bài)",
+          "options": {
+              "A": "Option A",
+              "B": "Option B",
+              "C": "Option C",
+              "D": "Option D"
+          },
+          "answer": [
+              "C"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Stakeholder gồm cá nhân hoặc tổ chức bị ảnh hưởng tích cực hoặc tiêu cực bởi dự án."
+      },
+      {
+          "number": 29,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "True or False: If \"develop online modules\" must be 100% completed before \"review online modules” can begin, that is called a finish to start relationship.",
+          "options": {
+              "A": "True",
+              "B": "False"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Develop phải xong 100% trước khi Review bắt đầu -> Finish to Start (FS)."
+      },
+      {
+          "number": 30,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "FA26 FE 228696 - Câu 30 (Xem ảnh gốc để đọc đầy đủ đề bài)",
+          "options": {
+              "A": "Option A",
+              "B": "Option B",
+              "C": "Option C",
+              "D": "Option D"
+          },
+          "answer": [
+              "C"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: High interest & High power -> Manage Closely (tập trung thời gian và sự chú ý)."
+      },
+      {
+          "number": 31,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "FA26 FE 228696 - Câu 31 (Xem ảnh gốc để đọc đầy đủ đề bài)",
+          "options": {
+              "A": "Option A",
+              "B": "Option B",
+              "C": "Option C",
+              "D": "Option D"
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: 5 mức độ gắn kết của stakeholder: Unaware, resistant, neutral, supportive, leading."
+      },
+      {
+          "number": 32,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "FA26 FE 228696 - Câu 32 (Xem ảnh gốc để đọc đầy đủ đề bài)",
+          "options": {
+              "A": "Option A",
+              "B": "Option B",
+              "C": "Option C",
+              "D": "Option D"
+          },
+          "answer": [
+              "C"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Không bắt buộc chia nhỏ công việc đến mức chỉ do 1 người làm."
+      },
+      {
+          "number": 33,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "FA26 FE 228696 - Câu 33 (Xem ảnh gốc để đọc đầy đủ đề bài)",
+          "options": {
+              "A": "Option A",
+              "B": "Option B",
+              "C": "Option C",
+              "D": "Option D"
+          },
+          "answer": [
+              "D"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Stakeholder register không chứa thông tin phạm vi (Scope information)."
+      },
+      {
+          "number": 34,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "FA26 FE 228696 - Câu 34 (Xem ảnh gốc để đọc đầy đủ đề bài)",
+          "options": {
+              "A": "Option A",
+              "B": "Option B",
+              "C": "Option C",
+              "D": "Option D"
+          },
+          "answer": [
+              "D"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Test report không phải báo cáo ưu tiên trong status review meetings."
+      },
+      {
+          "number": 35,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "FA26 FE 228696 - Câu 35 (Xem ảnh gốc để đọc đầy đủ đề bài)",
+          "options": {
+              "A": "Option A",
+              "B": "Option B",
+              "C": "Option C",
+              "D": "Option D"
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Tính Late Finish (LF) và Late Start (LS) dùng Backward pass."
+      },
+      {
+          "number": 36,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "True or False: Once you plan for managing risks, you are not finished. Risk management is an ongoing process.",
+          "options": {
+              "A": "False",
+              "B": "True"
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Quản lý rủi ro là một quá trình liên tục trong suốt dự án."
+      },
+      {
+          "number": 37,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "If the response you choose is to share a risk this means that:",
+          "options": {
+              "A": "You actively do not consider the risk but establish contingency plan.",
+              "B": "You add steps to your plans to make certain the opportunity is captured.",
+              "C": "You change your plan so that another party will be responsible for a partial amount of ownership of the opportunity.",
+              "D": "You create your plan to increase the probability and/or the impact of the opportunity."
+          },
+          "answer": [
+              "C"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Share (cơ hội): chuyển một phần quyền sở hữu cơ hội cho bên thứ ba."
+      },
+      {
+          "number": 38,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "FA26 FE 228696 - Câu 38 (Xem ảnh gốc để đọc đầy đủ đề bài)",
+          "options": {
+              "A": "Option A",
+              "B": "Option B",
+              "C": "Option C",
+              "D": "Option D",
+              "E": "Option E"
+          },
+          "answer": [
+              "D"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Network diagram giúp nhận diện các hoạt động có rủi ro cao hơn."
+      },
+      {
+          "number": 39,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "FA26 FE 228696 - Câu 39 (Xem ảnh gốc để đọc đầy đủ đề bài)",
+          "options": {
+              "A": "Option A",
+              "B": "Option B",
+              "C": "Option C",
+              "D": "Option D"
+          },
+          "answer": [
+              "D"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Lateral communication là giao tiếp ngang hàng với đồng nghiệp (Your peers)."
+      },
+      {
+          "number": 40,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "FA26 FE 228696 - Câu 40 (Xem ảnh gốc để đọc đầy đủ đề bài)",
+          "options": {
+              "A": "Option A",
+              "B": "Option B",
+              "C": "Option C",
+              "D": "Option D"
+          },
+          "answer": [
+              "D"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Contingency reserve nằm trong Cost Baseline; Management reserve nằm ngoài Cost Baseline."
+      },
+      {
+          "number": 41,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "True or False: A positive risk is an opportunity; a negative risk is a threat",
+          "options": {
+              "A": "False",
+              "B": "True"
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Rủi ro tích cực là cơ hội (opportunity); rủi ro tiêu cực là mối đe dọa (threat)."
+      },
+      {
+          "number": 42,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "FA26 FE 228696 - Câu 42 (Xem ảnh gốc để đọc đầy đủ đề bài)",
+          "options": {
+              "A": "Option A",
+              "B": "Option B",
+              "C": "Option C",
+              "D": "Option D"
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Rủi ro tiêu cực có xác suất cao và tác động lớn -> cần lập kế hoạch ứng phó (develop a response)."
+      },
+      {
+          "number": 43,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "FA26 FE 228696 - Câu 43 (Xem ảnh gốc để đọc đầy đủ đề bài)",
+          "options": {
+              "A": "Option A",
+              "B": "Option B",
+              "C": "Option C",
+              "D": "Option D"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Dựa vào dự án tương tự trước đây để ước tính nhanh -> Analogous estimating."
+      },
+      {
+          "number": 44,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "FA26 FE 228696 - Câu 44 (Xem ảnh gốc để đọc đầy đủ đề bài)",
+          "options": {
+              "A": "Option A",
+              "B": "Option B",
+              "C": "Option C",
+              "D": "Option D",
+              "E": "Option E"
+          },
+          "answer": [
+              "E"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Scope Management Plan không bao gồm việc xác định và quản lý triple constraints."
+      },
+      {
+          "number": 45,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "True or False: Performing quality assurance within the context of a project involves applying the planned, systematic quality activities to ensure that the project correctly employs all processes needed to meet project objectives and product requirements.",
+          "options": {
+              "A": "False",
+              "B": "True Br i(EXaln"
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Quality Assurance đảm bảo dự án áp dụng đúng các quy trình cần thiết."
+      },
+      {
+          "number": 46,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "FA26 FE 228696 - Câu 46 (Xem ảnh gốc để đọc đầy đủ đề bài)",
+          "options": {
+              "A": "Option A",
+              "B": "Option B",
+              "C": "Option C",
+              "D": "Option D"
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Business need là đầu vào tạo Project Charter, không phải thứ được suy ra từ WBS."
+      },
+      {
+          "number": 47,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "FA26 FE 228696 - Câu 47 (Xem ảnh gốc để đọc đầy đủ đề bài)",
+          "options": {
+              "A": "Option A",
+              "B": "Option B",
+              "C": "Option C",
+              "D": "Option D"
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Biết về dự án, không phản đối nhưng cũng không quan tâm -> Neutral."
+      },
+      {
+          "number": 48,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "FA26 FE 228696 - Câu 48 (Xem ảnh gốc để đọc đầy đủ đề bài)",
+          "options": {
+              "A": "Option A",
+              "B": "Option B",
+              "C": "Option C",
+              "D": "Option D",
+              "E": "Option E",
+              "F": "Option F"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Quản lý chất lượng & QLDA đều coi trọng: Customer satisfaction, prevention over inspection, continuous improvement, management responsibility."
+      },
+      {
+          "number": 49,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "You have a project to build a new fence. The fence will form a square. Each side is to take one day to build, and $1,000 has been budgeted per side. The sides are planned to be completed one after the other. Today is the end of day 3. Using the following project status chart to calculate project current PV.",
+          "options": {
+              "A": "PV = $3,000",
+              "B": "PV = $3,100",
+              "C": "PV = $2,500",
+              "D": "PV = $3,250",
+              "E": "PV = $2,650",
+              "F": "PV = $2,200"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Cuối ngày 3 theo kế hoạch hoàn thành 3 cạnh x ,000 = ,000."
+      },
+      {
+          "number": 50,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "True or False: The term resources only refers to people, it does not include money or materials or equipment.",
+          "options": {
+              "A": "True",
+              "B": "False"
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "✅ Đã verify chuẩn PMBOK: Resources bao gồm cả con người, tiền bạc, vật tư, thiết bị (không chỉ con người) -> False."
+      }
+  ]
 };
 
 function getFEQuestionText(examId, index) {
