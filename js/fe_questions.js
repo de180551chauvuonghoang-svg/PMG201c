@@ -12210,9 +12210,9 @@ const FE_QUESTIONS_TEXT = {
         "D": "Three-point estimating"
       },
       "answer": [
-        "B"
+        "A"
       ],
-      "explanation": "Starting from a past similar project (20,000 hrs) and adjusting for scope and rate differences is analogous estimating."
+      "explanation": "Uses historical parameters and unit-rate calculation (25,000 hrs x .50/hr = ,500) -> Parametric estimating (khop de SU26 FEHCM 7269)."
     },
     {
       "number": 24,
@@ -16906,9 +16906,9 @@ const FE_QUESTIONS_TEXT = {
             "D": "Three-point estimating"
         },
         "answer": [
-            "B"
+            "A"
         ],
-        "explanation": "Using actual historical data from a past similar project as the basis and adjusting for differences in scope and rate is analogous estimating."
+        "explanation": "Uses historical parameters and unit-rate calculation (25,000 hrs x .50/hr = ,500) -> Parametric estimating (khop de SU26 FEHCM 7269)."
     },
     {
         "number": 28,
@@ -30165,9 +30165,9 @@ const FE_QUESTIONS_TEXT = {
               "D": "Three-point estimating"
           },
           "answer": [
-              "B"
+              "A"
           ],
-          "explanation": "🔁 [Lặp 3/23 đề thi thật]\nStarting from a past similar project (20,000 hrs) and adjusting for scope and rate differences is analogous estimating.\n• Xuất hiện ở: FE FA2023 1189, SP2025 RE 3866, SU26 FEHCM 7269",
+          "explanation": "🔁 [Lặp 3/23 đề thi thật]\nUses historical parameters and unit-rate calculation (25,000 hrs x .50/hr = ,500) -> Parametric estimating (khop de SU26 FEHCM 7269).\n• Xuất hiện ở: FE FA2023 1189, SP2025 RE 3866, SU26 FEHCM 7269",
           "imagePath": "PMG201c_SP2025_RE_3866/Cau_23.webp",
           "sourceExam": "PMG201c_SP2025_RE_3866",
           "sourceIndex": 23
