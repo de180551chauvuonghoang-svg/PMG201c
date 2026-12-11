@@ -30903,6 +30903,1612 @@ const FE_QUESTIONS_TEXT = {
           "imagePath": "PMG201c_SU26_FE_7251/Cau_44.webp",
           "sourceExam": "PMG201c_SU26_FE_7251",
           "sourceIndex": 44
+      },
+      {
+          "number": 201,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "You have a project to build a new fence. The fence will form a square. Each side is to take one day to build, and $1,000 has been budgeted per side. The sides are planned to be completed one after the other. Today is the end of day 3. Using the following project status chart to calculate project current CV:",
+          "options": {
+              "A": "CV = $50",
+              "B": "CV = $200",
+              "C": "CV = $100",
+              "D": "CV = $150",
+              "E": "CV = $300",
+              "F": "CV = $250"
+          },
+          "answer": [
+              "D"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật • 🔥 Có trong FA26]\nBy end of day 3: Side 1: EV=$1000, AC=$1000. Side 2: EV=$1000, AC=$900. Side 3: 50% of $1000 = $500, AC=$600. Side 4: 75% of $1000 = $750, AC=$600. Total EV = $3250. Total AC = $3100. Cost Variance CV = EV - AC = $3250 - $3100 = $150.\n• Xuất hiện ở: FE SU2023 646, FA26 FE 228696",
+          "imagePath": "PMG201c_FE_SU2023_646/Cau_45.webp",
+          "sourceExam": "PMG201c_FE_SU2023_646",
+          "sourceIndex": 45
+      },
+      {
+          "number": 202,
+          "type": "multi",
+          "instruction": "(Choose 2 answers)",
+          "question": "A cost can be either direct or indirect. Which of the following statements are correct (choose 2 answers)?",
+          "options": {
+              "A": "Direct costs: These costs are overhead items or costs incurred for the benefit of more than one project. Examples include taxes, fringe benefits, and janitorial services.",
+              "B": "Direct costs: These costs are directly attributable to the work on the project. Examples are team wages, team travel and recognition expenses, and costs of material used on the project.",
+              "C": "Indirect costs: These costs are overhead items or costs incurred for the benefit of more than one project. Examples include taxes, fringe benefits, and janitorial services.",
+              "D": "Indirect costs: These costs are directly attributable to the work on the project. Examples are team wages, team travel and recognition expenses, and costs of material used on the project."
+          },
+          "answer": [
+              "B",
+              "C"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật • 🔥 Có trong FA26]\nDirect costs are directly attributable to a specific project (e.g. wages, project materials). Indirect costs (overhead) are shared across multiple projects (e.g. rent, janitorial, taxes).\n• Xuất hiện ở: FE SU2023 646, FA26 FE 228696",
+          "imagePath": "PMG201c_FE_SU2023_646/Cau_49.webp",
+          "sourceExam": "PMG201c_FE_SU2023_646",
+          "sourceIndex": 49
+      },
+      {
+          "number": 203,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "You have a project to build a new fence. The fence will form a square. Each side is to take one day to build, and $1,000 has been budgeted per side. The sides are planned to be completed one after the other. Today is the end of day 3. Using the following project status chart to calculate project current SV:\n(Side 1: Complete, spent $1,000; Side 2: Complete, spent $900; Side 3: 50% done, spent $600; Side 4: 75% done, spent $600)",
+          "options": {
+              "A": "SV = $250",
+              "B": "SV = $300",
+              "C": "SV = $150",
+              "D": "SV = $200",
+              "E": "SV = $50",
+              "F": "SV = $100"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật • 🔥 Có trong FA26]\nAt end of Day 3: PV = $3,000 (Sides 1, 2, 3 planned). EV = $1,000 + $1,000 + $500 + $750 = $3,250. SV = EV - PV = $3,250 - $3,000 = $250.\n• Xuất hiện ở: FESP24 1814, FA26 FE 228696",
+          "imagePath": "PMG201c_FESP24_1814/Cau_35.webp",
+          "sourceExam": "PMG201c_FESP24_1814",
+          "sourceIndex": 35
+      },
+      {
+          "number": 204,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "Which of the following action should not include in the Scope Management Plan?",
+          "options": {
+              "A": "Prepare a project scope statement based upon the project charter.",
+              "B": "Enable the creation and maintenance of the project work breakdown structure (WBS).",
+              "C": "Define how formal verification and acceptance of the completed project deliverables will be accomplished.",
+              "D": "Control how requests for changes to the project scope will be processed.",
+              "E": "Define how to identify and manage triple constraints."
+          },
+          "answer": [
+              "E"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật • 🔥 Có trong FA26]\nManaging triple constraints (cost/schedule/scope together) is part of overall project integration, not the Scope Management Plan.\n• Xuất hiện ở: FESP24 1814, FA26 FE 228696",
+          "imagePath": "PMG201c_FESP24_1814/Cau_44.webp",
+          "sourceExam": "PMG201c_FESP24_1814",
+          "sourceIndex": 44
+      },
+      {
+          "number": 205,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "You have a project to build a new fence. The fence will form a square. Each side is to take one day to build, and $1,000 has been budgeted per side. The sides are planned to be completed one after the other. Today is the end of day 3. Using the following project status chart to calculate project current PV.",
+          "options": {
+              "A": "PV = $3,000",
+              "B": "PV = $3,100",
+              "C": "PV = $2,500",
+              "D": "PV = $3,250",
+              "E": "PV = $2,650",
+              "F": "PV = $2,200"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật • 🔥 Có trong FA26]\nAt the end of day 3, three sides (Day 1, Day 2, Day 3) were planned to be completed at $1,000 per side. Planned Value (PV) = 3 * $1,000 = $3,000.\n• Xuất hiện ở: RESP24 1862, FA26 FE 228696",
+          "imagePath": "PMG201c_RESP24_1862/Cau_25.webp",
+          "sourceExam": "PMG201c_RESP24_1862",
+          "sourceIndex": 25
+      },
+      {
+          "number": 206,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "The discipline of quality management complements the discipline of project management. Both recognize the importance of:",
+          "options": {
+              "A": "Customer satisfaction, prevention over inspection, continuous improvement, and management responsibility",
+              "B": "Company satisfaction, prevention over inspection, continuous improvement, and management responsibility",
+              "C": "Customer satisfaction, prevention over inspection, continuous improvement, and project manager's responsibility",
+              "D": "Customer satisfaction, inspection over prevention, continuous improvement, and management responsibility",
+              "E": "Customer satisfaction, prevention over inspection, continuous improvement, and project team responsibility",
+              "F": "Customer satisfaction, inspection over prevention, continuous improvement, and project team responsibility"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật • 🔥 Có trong FA26]\nBoth disciplines emphasize customer satisfaction, prevention over inspection, continuous improvement, and management responsibility.\n• Xuất hiện ở: SU2024 1 2527, FA26 FE 228696",
+          "imagePath": "PMG201c_SU2024_1_2527/Cau_28.webp",
+          "sourceExam": "PMG201c_SU2024_1_2527",
+          "sourceIndex": 28
+      },
+      {
+          "number": 207,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "We discussed three types of matrix organizations, the not mentioned one is:",
+          "options": {
+              "A": "Medium Matrix",
+              "B": "Weak Matrix",
+              "C": "Balanced Matrix",
+              "D": "Strong Matrix"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật • 🔥 Có trong FA26]\nThe three types of matrix organizations in PMBOK are Weak, Balanced, and Strong Matrix (Medium Matrix does not exist).\n• Xuất hiện ở: FA2024 FE 3127, FA26 FE 228696",
+          "imagePath": "PMG201c_FA2024_FE_3127/Cau_02.webp",
+          "sourceExam": "PMG201c_FA2024_FE_3127",
+          "sourceIndex": 2
+      },
+      {
+          "number": 208,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "When you and your team know that a negative risk has a high likelihood of occurring and it will be very impactful if it does",
+          "options": {
+              "A": "You should not document the risk; it will upset your stakeholders.",
+              "B": "You should develop a response to handle this risk.",
+              "C": "You should all hope this risk does not occur.",
+              "D": "You should wait a few weeks and see what changes."
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật • 🔥 Có trong FA26]\nHigh-probability, high-impact negative risks require proactive risk response planning.\n• Xuất hiện ở: SU25 FE 4759, FA26 FE 228696",
+          "imagePath": "PMG201c_SU25_FE_4759/Cau_42.webp",
+          "sourceExam": "PMG201c_SU25_FE_4759",
+          "sourceIndex": 42
+      },
+      {
+          "number": 209,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "You have a project to build a new fence. The fence will form a square. Each side is to take one day to build, and $1,000 has been budgeted per side. The sides are planned to be completed one after the other. Today is the end of day 3.\nUsing the following project status chart to calculate project current CV:\n(Table: Side 1: Complete, spent $1,000; Side 2: Complete, spent $900; Side 3: 50% done, spent $600; Side 4: 75% done, spent $600)",
+          "options": {
+              "A": "CV = $150",
+              "B": "CV = $250",
+              "C": "CV = $100",
+              "D": "CV = $200",
+              "E": "CV = $50",
+              "F": "CV = $300"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật • 🔥 Có trong FA26]\nEV = $1,000 + $1,000 + $500 (50%) + $750 (75%) = $3,250. AC = $1,000 + $900 + $600 + $600 = $3,100. CV = EV - AC = $3,250 - $3,100 = $150.\n• Xuất hiện ở: SU25 FE 4759, FA26 FE 228696",
+          "imagePath": "PMG201c_SU25_FE_4759/Cau_49.webp",
+          "sourceExam": "PMG201c_SU25_FE_4759",
+          "sourceIndex": 49
+      },
+      {
+          "number": 210,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "In Earned Value Management Technique, you can compute the Schedule Performance Index (SPI) by applying which of following formula?",
+          "options": {
+              "A": "SPI = EV / PV",
+              "B": "SPI = SV / PV",
+              "C": "SPI = CV / PV",
+              "D": "SPI = AC / PV"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật • 🔥 Có trong FA26]\nSchedule Performance Index (SPI) is defined as Earned Value divided by Planned Value: SPI = EV / PV.\n• Xuất hiện ở: SU25 FE 4759, FA26 FE 228696",
+          "imagePath": "PMG201c_SU25_FE_4759/Cau_50.webp",
+          "sourceExam": "PMG201c_SU25_FE_4759",
+          "sourceIndex": 50
+      },
+      {
+          "number": 211,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "You have a project to build a new fence. The fence will form a square. Each side is to take one day to build, and $1,000 has been budgeted per side. The sides are planned to be completed one after the other. Today is the end of day 3.\nUsing the following project status chart to calculate project current BAC:\n(Table: 4 sides, $1,000 budgeted per side)",
+          "options": {
+              "A": "BAC = $2,500",
+              "B": "BAC = $3,100",
+              "C": "BAC = $3,250",
+              "D": "BAC = $4,000",
+              "E": "BAC = $3,000",
+              "F": "BAC = $2,200"
+          },
+          "answer": [
+              "D"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật • 🔥 Có trong FA26]\nBudget at Completion (BAC) is the total planned budget for all 4 sides: 4 × $1,000 = $4,000.\n• Xuất hiện ở: SU25 RE 4834, FA26 FE 228696",
+          "imagePath": "PMG201c_SU25_RE_4834/Cau_45.webp",
+          "sourceExam": "PMG201c_SU25_RE_4834",
+          "sourceIndex": 45
+      },
+      {
+          "number": 212,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "During status review meetings to evaluate project performance and progress, which report is NOT preferred to use?",
+          "options": {
+              "A": "Status report",
+              "B": "Progress report",
+              "C": "Forecasting report",
+              "D": "Test report"
+          },
+          "answer": [
+              "D"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật • 🔥 Có trong FA26]\nStatus, progress, and forecasting reports are standard performance reports used in status review meetings; test report is not.\n• Xuất hiện ở: FA25 RE 5711, FA26 FE 228696",
+          "imagePath": "PMG201c_FA25_RE_5711/Cau_38.webp",
+          "sourceExam": "PMG201c_FA25_RE_5711",
+          "sourceIndex": 38
+      },
+      {
+          "number": 213,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "If a stakeholder has high interest and high power then as the project manager you:",
+          "options": {
+              "A": "Can try to move them to be low interest and low power so that they do not take up too much of your time.",
+              "B": "Can try to move them to be high interest and low power so they do not get in your way.",
+              "C": "Focus your time and attention on them, they are very impactful to your project and you want to keep them engaged and positive.",
+              "D": "Can ignore them, they are as you need them to be."
+          },
+          "answer": [
+              "C"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật • 🔥 Có trong FA26]\nVerified from image Đáp án: C\n• Xuất hiện ở: FA25 RE 5711, FA26 FE 228696",
+          "imagePath": "PMG201c_FA25_RE_5711/Cau_44.webp",
+          "sourceExam": "PMG201c_FA25_RE_5711",
+          "sourceIndex": 44
+      },
+      {
+          "number": 214,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "When you use the RACI or Responsible, Accountable, Consult, Inform version of the RAM, those consulted persons are:",
+          "options": {
+              "A": "Providing subject matter expertise",
+              "B": "Making the final decision",
+              "C": "Being kept updated about project progress",
+              "D": "Completing the work"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật • 🔥 Có trong FA26]\nIn RACI, Consulted (C) persons provide subject matter expertise (two-way communication).\n• Xuất hiện ở: SP26 FE 6358, FA26 FE 228696",
+          "imagePath": "PMG201c_SP26_FE_6358/Cau_02.webp",
+          "sourceExam": "PMG201c_SP26_FE_6358",
+          "sourceIndex": 2
+      },
+      {
+          "number": 215,
+          "type": "multi",
+          "instruction": "(Choose 2 answers)",
+          "question": "A cost can be either direct or indirect. Which of the following statements are correct ?",
+          "options": {
+              "A": "Direct costs: These costs are directly attributable to the work on the project. Examples are team wages, team travel and recognition expenses, and costs of material used on the project.",
+              "B": "Indirect costs: These costs are overhead items or costs incurred for the benefit of more than one project. Examples include taxes, fringe benefits, and janitorial services",
+              "C": "Indirect costs: These costs are directly attributable to the work on the project. Examples are team wages, team travel and recognition expenses, and costs of material used on the project.",
+              "D": "Direct costs: These costs are overhead items or costs incurred for the benefit of more than one project. Examples include taxes, fringe benefits, and janitorial services"
+          },
+          "answer": [
+              "A",
+              "B"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật • 🔥 Có trong FA26]\nDirect costs are directly attributable to project work; indirect costs are overhead items shared across multiple projects.\n• Xuất hiện ở: SP26 FE 6358, FA26 FE 228696",
+          "imagePath": "PMG201c_SP26_FE_6358/Cau_03.webp",
+          "sourceExam": "PMG201c_SP26_FE_6358",
+          "sourceIndex": 3
+      },
+      {
+          "number": 216,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "You have a project to build a new fence. The fence will form a square. Each side is to take one day to build, and $1,000 has been budgeted per side. The sides are planned to be completed one after the other. Today is the end of day 3. Using the following project status chart to calculate project current BAC:",
+          "options": {
+              "A": "BAC = $2,500",
+              "B": "BAC = $2,200",
+              "C": "BAC = $3,100",
+              "D": "BAC = $4,000",
+              "E": "BAC = $3,250",
+              "F": "BAC = $3,000"
+          },
+          "answer": [
+              "D"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật • 🔥 Có trong FA26]\nFour sides at $1,000 budgeted per side gives Budget at Completion (BAC) = $4,000.\n• Xuất hiện ở: SP26 FE 6358, FA26 FE 228696",
+          "imagePath": "PMG201c_SP26_FE_6358/Cau_04.webp",
+          "sourceExam": "PMG201c_SP26_FE_6358",
+          "sourceIndex": 4
+      },
+      {
+          "number": 217,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "During which part of the project management process is the Project Scope Statement created?",
+          "options": {
+              "A": "Initiating",
+              "B": "Planning",
+              "C": "Executing",
+              "D": "Monitoring and Controlling",
+              "E": "Closing"
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật • 🔥 Có trong FA26]\nThe Project Scope Statement is created during the Planning process group (Define Scope).\n• Xuất hiện ở: SP26 FE 6358, FA26 FE 228696",
+          "imagePath": "PMG201c_SP26_FE_6358/Cau_24.webp",
+          "sourceExam": "PMG201c_SP26_FE_6358",
+          "sourceIndex": 24
+      },
+      {
+          "number": 218,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "Which one is not mentioned explicitly in the three components of the triple constraints.",
+          "options": {
+              "A": "Scope",
+              "B": "Quality",
+              "C": "Cost",
+              "D": "Time"
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật • 🔥 Có trong FA26]\nThe traditional triple constraint consists of Scope, Time, and Cost (Quality is not one of the three).\n• Xuất hiện ở: SP26 FE 6358, FA26 FE 228696",
+          "imagePath": "PMG201c_SP26_FE_6358/Cau_31.webp",
+          "sourceExam": "PMG201c_SP26_FE_6358",
+          "sourceIndex": 31
+      },
+      {
+          "number": 219,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "True or False: Once you plan for managing risks, you are not finished. Risk management is an ongoing process.",
+          "options": {
+              "A": "False",
+              "B": "True"
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật • 🔥 Có trong FA26]\nRisk management is iterative and continues throughout the entire project lifecycle.\n• Xuất hiện ở: SP26 RE 6506, FA26 FE 228696",
+          "imagePath": "PMG201c_SP26_RE_6506/Cau_40.webp",
+          "sourceExam": "PMG201c_SP26_RE_6506",
+          "sourceIndex": 40
+      },
+      {
+          "number": 220,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "True or False: Project quality focuses on the goods and services",
+          "options": {
+              "A": "False",
+              "B": "True"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nProduct quality focuses on goods and services; project quality focuses on project management processes.\n• Xuất hiện ở: FE SU2023 646, SP26 FE 6358",
+          "imagePath": "PMG201c_SP26_FE_6358/Cau_08.webp",
+          "sourceExam": "PMG201c_SP26_FE_6358",
+          "sourceIndex": 8
+      },
+      {
+          "number": 221,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "To calculate early start (ES) of an activity which has more than one immediate predecessors, you will",
+          "options": {
+              "A": "Take the latest early finish of its immediate predecessors.",
+              "B": "Take the latest early start of its immediate predecessors",
+              "C": "Take the latest late finish of its immediate predecessors",
+              "D": "Take the latest late start of its immediate predecessors"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nIn a forward pass, Early Start (ES) equals the latest Early Finish (EF) among all immediate predecessors.\n• Xuất hiện ở: FE SU2023 646, SP26 FE 6358",
+          "imagePath": "PMG201c_SP26_FE_6358/Cau_19.webp",
+          "sourceExam": "PMG201c_SP26_FE_6358",
+          "sourceIndex": 19
+      },
+      {
+          "number": 222,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "True or False: A Work Breakdown Structure (WBS) is a deliverable-oriented hierarchical decomposition of the work to be executed by the project team.",
+          "options": {
+              "A": "True",
+              "B": "False"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nBy PMBOK definition, a WBS is a deliverable-oriented hierarchical decomposition of the total scope of work to be carried out by the project team.\n• Xuất hiện ở: FE SU2023 646, FE FA2023 1189",
+          "imagePath": "PMG201c_FE_SU2023_646/Cau_37.webp",
+          "sourceExam": "PMG201c_FE_SU2023_646",
+          "sourceIndex": 37
+      },
+      {
+          "number": 223,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "Which project management process group generally takes the most project time and resources?",
+          "options": {
+              "A": "Executing",
+              "B": "Initiating",
+              "C": "Monitoring and controlling",
+              "D": "Closing",
+              "E": "Planning"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nThe Executing Process Group typically consumes the vast majority of the project budget, resources, and time, as this is where the physical deliverables are created.\n• Xuất hiện ở: FE SU2023 646, FESP24 1814",
+          "imagePath": "PMG201c_FE_SU2023_646/Cau_47.webp",
+          "sourceExam": "PMG201c_FE_SU2023_646",
+          "sourceIndex": 47
+      },
+      {
+          "number": 224,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "All of the following is responsible for documenting lessons learned, except:",
+          "options": {
+              "A": "Project manager",
+              "B": "Project team",
+              "C": "Key stakeholders",
+              "D": "Key competitors"
+          },
+          "answer": [
+              "D"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nLessons learned are compiled by the project team, project manager, and key stakeholders. Competitors are external third parties not involved in project lessons learned.\n• Xuất hiện ở: TE2 SU2023 676, RESP24 1862",
+          "imagePath": "PMG201_TE2_SU2023_676/Cau_01.webp",
+          "sourceExam": "PMG201_TE2_SU2023_676",
+          "sourceIndex": 1
+      },
+      {
+          "number": 225,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "Project scope differs from product scope in that:",
+          "options": {
+              "A": "Project scope is the work that needs to be accomplished to deliver a product, service, or result.",
+              "B": "Project scope completion is measured against the features, functions, and product requirements. ac",
+              "C": "Product scope completion is measured against the project management plan including all subsidiary plans.",
+              "D": "Product scope is the work that needs to be accomplished to complete a project Back"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nProject scope is the work performed to deliver a product, service, or result (measured against the project management plan); product scope refers to the features and functions of the product (measured against product requirements).\n• Xuất hiện ở: TE2 SU2023 676, FESP24 1814",
+          "imagePath": "PMG201_TE2_SU2023_676/Cau_02.webp",
+          "sourceExam": "PMG201_TE2_SU2023_676",
+          "sourceIndex": 2
+      },
+      {
+          "number": 226,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "You are assigned as the project manager in the middle of the project. The project is within the baselines, but the customer is not happy with the performance of the project. What is the first thing you should do?",
+          "options": {
+              "A": "Discuss it with the project team",
+              "B": "Recalculate baselines oc go",
+              "C": "Renegotiate the contract",
+              "D": "Meet with the customer Bt"
+          },
+          "answer": [
+              "D"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nMeet with the customer directly to understand the root cause of their dissatisfaction.\n• Xuất hiện ở: TE2 SU2023 676, FESP24 1814",
+          "imagePath": "PMG201_TE2_SU2023_676/Cau_05.webp",
+          "sourceExam": "PMG201_TE2_SU2023_676",
+          "sourceIndex": 5
+      },
+      {
+          "number": 227,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "Which of the items below do you think belong in the cost management plan?",
+          "options": {
+              "A": "Resource Allocation Guidelines",
+              "B": "Performance Appraisal Guidelines",
+              "C": "Project Budget Reporting Guidelines",
+              "D": "Procedures for Determining Quality Costs Bock"
+          },
+          "answer": [
+              "C"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nThe Cost Management Plan establishes the format and guidelines for planning, structuring, and reporting project budget and cost variances.\n• Xuất hiện ở: TE2 SU2023 676, FE FA2023 1189",
+          "imagePath": "PMG201_TE2_SU2023_676/Cau_11.webp",
+          "sourceExam": "PMG201_TE2_SU2023_676",
+          "sourceIndex": 11
+      },
+      {
+          "number": 228,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "Which process groups must be included in every project?",
+          "options": {
+              "A": "Planning, executing, monitoring and controlling, and closing",
+              "B": "Initiating, planning, executing, and closing",
+              "C": "Initiating, planning, executing, monitoring and controlling, and closing",
+              "D": "Planning, executing, monitoring and controlling, and closing"
+          },
+          "answer": [
+              "C"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nVerified from image Đáp án: C\n• Xuất hiện ở: TE2 SU2023 676, SU26 RE 7305",
+          "imagePath": "PMG201c_SU26_RE_7305/Cau_03.webp",
+          "sourceExam": "PMG201c_SU26_RE_7305",
+          "sourceIndex": 3
+      },
+      {
+          "number": 229,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "A Communications Management Plan does the following:",
+          "options": {
+              "A": "Coordinates an effort to communicate in meetings effectively",
+              "B": "Lays out the approach and method for delivering information effectively and efficiently.",
+              "C": "Lays out a plan on how to communicate with your Project Sponsor and other organizations",
+              "D": "Coordinates the communication between project leaders and uninterested project members"
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nThe Communications Management Plan lays out the approach and methods for delivering information effectively and efficiently.\n• Xuất hiện ở: TE2 SU2023 676, SU26 FE 7251",
+          "imagePath": "PMG201c_SU26_FE_7251/Cau_35.webp",
+          "sourceExam": "PMG201c_SU26_FE_7251",
+          "sourceIndex": 35
+      },
+      {
+          "number": 230,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "A project manager is currently managing a manufacturing process improvement project that will be completed in five phases. The project manager has prepared the following status chart of the project by the end of 10/31. Based on the information provided, what is the planned value of the project?",
+          "options": {
+              "A": "PV = $7,750",
+              "B": "PV= $9,000",
+              "C": "PV = $7,025",
+              "D": "PV= $8,000"
+          },
+          "answer": [
+              "D"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nBy the end of 10/31, the first three phases (Define: $2,000, Measure: $3,000, Analyze: $3,000) are scheduled to be complete, giving PV = $8,000.\n• Xuất hiện ở: TE2 SU2023 676, SU26 RE 7305",
+          "imagePath": "PMG201c_SU26_RE_7305/Cau_49.webp",
+          "sourceExam": "PMG201c_SU26_RE_7305",
+          "sourceIndex": 49
+      },
+      {
+          "number": 231,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "True or False: The Cost Baseline is equal to the total of Activity Cost Estimates.",
+          "options": {
+              "A": "True",
+              "B": "False"
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nFalse. The Cost Baseline equals Activity Cost Estimates plus Contingency Reserves.\n• Xuất hiện ở: TE2 SU2023 676, FA2024 FE 3127",
+          "imagePath": "PMG201c_FA2024_FE_3127/Cau_26.webp",
+          "sourceExam": "PMG201c_FA2024_FE_3127",
+          "sourceIndex": 26
+      },
+      {
+          "number": 232,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "The work breakdown structure can best be thought of as an effective aid for communications.",
+          "options": {
+              "A": "Team",
+              "B": "Project manager",
+              "C": "Customer",
+              "D": "Stakeholders"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nVerified from image Đáp án: A\n• Xuất hiện ở: TE2 SU2023 676, SU26 RE 7305",
+          "imagePath": "PMG201c_SU26_RE_7305/Cau_13.webp",
+          "sourceExam": "PMG201c_SU26_RE_7305",
+          "sourceIndex": 13
+      },
+      {
+          "number": 233,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "As discussed in the Project Management course, The PMBOK® Guide knowledge area that has processes in all 5 process groups is:",
+          "options": {
+              "A": "Project Integration Management",
+              "B": "Project Cost Management",
+              "C": "Project Scope Management",
+              "D": "Project Time Management",
+              "E": "Project Quality Management"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nProject Integration Management is the only knowledge area with processes in all 5 process groups.\n• Xuất hiện ở: TE2 SU2023 676, SU2024 1 2527",
+          "imagePath": "PMG201c_SU2024_1_2527/Cau_05.webp",
+          "sourceExam": "PMG201c_SU2024_1_2527",
+          "sourceIndex": 5
+      },
+      {
+          "number": 234,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "True or False: If 'develop online modules' needs to begin before 'review online modules' can begin, that is called a start to start relationship.",
+          "options": {
+              "A": "True",
+              "B": "False"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nA Start-to-Start (SS) relationship means that the successor activity cannot start until the predecessor activity has started.\n• Xuất hiện ở: FE FA2023 1189, RESP24 1862",
+          "imagePath": "PMG201c_FE_FA2023_1189/Cau_17.webp",
+          "sourceExam": "PMG201c_FE_FA2023_1189",
+          "sourceIndex": 17
+      },
+      {
+          "number": 235,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "True or False: When you are concerned that your estimates might not be correct, especially if you think they are too low, you should pad the estimate and add extra.",
+          "options": {
+              "A": "True",
+              "B": "False"
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nEstimates should not be arbitrarily padded (\"pad the estimate\"); instead, uncertainty should be handled through documented contingency reserves based on risk analysis. (False - B)\n• Xuất hiện ở: FE FA2023 1189, SP26 RE 6506",
+          "imagePath": "PMG201c_SP26_RE_6506/Cau_18.webp",
+          "sourceExam": "PMG201c_SP26_RE_6506",
+          "sourceIndex": 18
+      },
+      {
+          "number": 236,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "You and another project manager disagree over whether a team member should work on your team or on her team. You decide that the team member can work for the other project manager in the afternoon and the other project manager says it is OK for the team member to work for you in the morning. The truth is you both wanted this person fulltime. The conflict resolution approach you have both used is:",
+          "options": {
+              "A": "Compromising",
+              "B": "Smoothing",
+              "C": "Confronting",
+              "D": "Forcing"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nCompromising involves searching for solutions that bring some degree of satisfaction to all parties, where each gives up something (half-day split).\n• Xuất hiện ở: FE FA2023 1189, SU25 RE 4834",
+          "imagePath": "PMG201c_SU25_RE_4834/Cau_20.webp",
+          "sourceExam": "PMG201c_SU25_RE_4834",
+          "sourceIndex": 20
+      },
+      {
+          "number": 237,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "The primary role of the project manager is:",
+          "options": {
+              "A": "Distributing work packages",
+              "B": "Measuring performance",
+              "C": "Communication",
+              "D": "Project initiation"
+          },
+          "answer": [
+              "C"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nA project manager spends up to 90% of their time communicating with stakeholders, making communication their primary role.\n• Xuất hiện ở: FE FA2023 1189, SP26 RE 6506",
+          "imagePath": "PMG201c_SP26_RE_6506/Cau_04.webp",
+          "sourceExam": "PMG201c_SP26_RE_6506",
+          "sourceIndex": 4
+      },
+      {
+          "number": 238,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "True or False: The Backward Pass is used through the activities to determine the total duration of the project.",
+          "options": {
+              "A": "True",
+              "B": "False"
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nThe Forward Pass determines the total project duration; the Backward Pass determines late dates and float.\n• Xuất hiện ở: FESP24 1814, SU26 FE 7251",
+          "imagePath": "PMG201c_SU26_FE_7251/Cau_16.webp",
+          "sourceExam": "PMG201c_SU26_FE_7251",
+          "sourceIndex": 16
+      },
+      {
+          "number": 239,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "True or False: Each group of persons involved in the project should be assigned, and always needs to know their role and responsibility.",
+          "options": {
+              "A": "True",
+              "B": "False"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nEach person or group involved in the project should be assigned and know their role and responsibility.\n• Xuất hiện ở: FESP24 1814, SU26 FE 7251",
+          "imagePath": "PMG201c_SU26_FE_7251/Cau_30.webp",
+          "sourceExam": "PMG201c_SU26_FE_7251",
+          "sourceIndex": 30
+      },
+      {
+          "number": 240,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "True or False: The Cost Baseline is equal to the total of Activity Cost Estimates plus Contingency Reserves.",
+          "options": {
+              "A": "True",
+              "B": "False"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nTrue.\n• Xuất hiện ở: FESP24 1814, SU2024 1 2527",
+          "imagePath": "PMG201c_SU2024_1_2527/Cau_26.webp",
+          "sourceExam": "PMG201c_SU2024_1_2527",
+          "sourceIndex": 26
+      },
+      {
+          "number": 241,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "A project manager can defend against scope creep with a good:",
+          "options": {
+              "A": "Procurement process",
+              "B": "Change control process",
+              "C": "Risk management plan",
+              "D": "Project management plan"
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nA formal change control process prevents unauthorized scope changes (scope creep).\n• Xuất hiện ở: FESP24 1814, SU2024 1 2527",
+          "imagePath": "PMG201c_SU2024_1_2527/Cau_09.webp",
+          "sourceExam": "PMG201c_SU2024_1_2527",
+          "sourceIndex": 9
+      },
+      {
+          "number": 242,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "What description defines Bottoms Up Estimating?",
+          "options": {
+              "A": "A technique that analyzes activities on past projects and using them as a basis for estimating costs.",
+              "B": "A technique that uses a mathematical model to estimate costs.",
+              "C": "A technique that involves estimating the cost of individual work packages or individual schedule activities with the lowest level of detail."
+          },
+          "answer": [
+              "C"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nBottom-up estimating estimates individual work packages or activities at the lowest level of detail and rolls them up.\n• Xuất hiện ở: FESP24 1814, FA2024 RE 3167",
+          "imagePath": "PMG201c_FA2024_RE_3167/Cau_22.webp",
+          "sourceExam": "PMG201c_FA2024_RE_3167",
+          "sourceIndex": 22
+      },
+      {
+          "number": 243,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "An estimate created by looking at a similar project or activity and then adding or subtracting to or from the estimate based on the differences between the two is called:",
+          "options": {
+              "A": "Parametric estimating",
+              "B": "Analogous estimating",
+              "C": "Bottom-up estimating",
+              "D": "Exact estimating"
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nAnalogous estimating uses historical data from a similar activity or project and adjusts for known differences.\n• Xuất hiện ở: FESP24 1814, SU25 RE 4834",
+          "imagePath": "PMG201c_SU25_RE_4834/Cau_27.webp",
+          "sourceExam": "PMG201c_SU25_RE_4834",
+          "sourceIndex": 27
+      },
+      {
+          "number": 244,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "The best time to assign a project manager to a project is during:",
+          "options": {
+              "A": "Initiating",
+              "B": "Planning",
+              "C": "Executing",
+              "D": "Integration",
+              "E": "Project selection"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nA project manager should be assigned as early in the project as feasible, preferably during project initiating while the project charter is being developed.\n• Xuất hiện ở: RESP24 1862, FA25 RE 5711",
+          "imagePath": "PMG201c_FA25_RE_5711/Cau_04.webp",
+          "sourceExam": "PMG201c_FA25_RE_5711",
+          "sourceIndex": 4
+      },
+      {
+          "number": 245,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "Which statement is not correct?",
+          "options": {
+              "A": "Project scope is the work that needs to be accomplished to deliver a product, service, or result.",
+              "B": "Product scope completion is measured against the product requirement.",
+              "C": "Project scope completion is measured against the project management plan and specially the project scope statement, the work breakdown structure (WBS), and the WBS dictionary.",
+              "D": "Product scope is the work that needs to be accomplished to complete a project"
+          },
+          "answer": [
+              "D"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nProduct scope refers to the features and functions that characterize a product, service, or result—not the work needed to complete the project (which is project scope).\n• Xuất hiện ở: RESP24 1862, SU25 RE 4834",
+          "imagePath": "PMG201c_SU25_RE_4834/Cau_15.webp",
+          "sourceExam": "PMG201c_SU25_RE_4834",
+          "sourceIndex": 15
+      },
+      {
+          "number": 246,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "When you and your team know that a positive risk has a high likelihood of occurring and it will be very beneficial if it does:",
+          "options": {
+              "A": "You should not document the risk as it will not impact badly to your project.",
+              "B": "You should develop a contingency plan and ask your management for contingency reserve.",
+              "C": "You should transfer the risk to the vendor owned by your friend so he/she can earn the benefit.",
+              "D": "You should develop the mitigation plan to reduce the probability of the risk happen."
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nPositive risks should be documented and planned for; among the options, developing a contingency plan/reserve is the only valid project management action (mitigation and hiding/improperly transferring are wrong).\n• Xuất hiện ở: RESP24 1862, SP2025 FE 3814",
+          "imagePath": "PMG201c_SP2025_FE_3814/Cau_46.webp",
+          "sourceExam": "PMG201c_SP2025_FE_3814",
+          "sourceIndex": 46
+      },
+      {
+          "number": 247,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "True or False: Risk management is one-time process. You need to plan for all possible risks at the project beginning and then follow defined actions to control those risks until they are closed or cancelled.",
+          "options": {
+              "A": "False",
+              "B": "True"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nRisk management is an ongoing, iterative process throughout the entire project life cycle, not a one-time activity.\n• Xuất hiện ở: RESP24 1862, SU25 FE 4759",
+          "imagePath": "PMG201c_SU25_FE_4759/Cau_40.webp",
+          "sourceExam": "PMG201c_SU25_FE_4759",
+          "sourceIndex": 40
+      },
+      {
+          "number": 248,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "To calculate late finish (LF) of an activity which has only one successor, you will",
+          "options": {
+              "A": "Take the late start of its immediate successor.",
+              "B": "Take the early start of its immediate successor.",
+              "C": "Take the late finish of its immediate successor.",
+              "D": "Take the early finish of its immediate successor."
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nIn a backward pass, the Late Finish (LF) of an activity with one successor equals the Late Start (LS) of its immediate successor.\n• Xuất hiện ở: RESP24 1862, SU26 FE 7251",
+          "imagePath": "PMG201c_SU26_FE_7251/Cau_15.webp",
+          "sourceExam": "PMG201c_SU26_FE_7251",
+          "sourceIndex": 15
+      },
+      {
+          "number": 249,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "True or False: Project Cost Management processes aim to help the project can be completed within the approved budget.",
+          "options": {
+              "A": "True",
+              "B": "False"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nVerified from image Đáp án: A\n• Xuất hiện ở: RESP24 1862, SU26 RE 7305",
+          "imagePath": "PMG201c_SU26_RE_7305/Cau_21.webp",
+          "sourceExam": "PMG201c_SU26_RE_7305",
+          "sourceIndex": 21
+      },
+      {
+          "number": 250,
+          "type": "multi",
+          "instruction": "(Choose 2 answers)",
+          "question": "Different estimating techniques serve different purpose, which of the following statements are correct ?",
+          "options": {
+              "A": "When activity duration or resource quantities are uncertain, use top-down estimating techniques.",
+              "B": "When detail is available and accuracy is needed, use bottom-up estimating techniques.",
+              "C": "When activity duration or resource quantities are uncertain, use bottom-up estimating techniques.",
+              "D": "When detail is available and accuracy is needed, use top-down estimating techniques."
+          },
+          "answer": [
+              "A",
+              "B"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nTop-down estimating is used when details are uncertain; bottom-up estimating is used when detail is available and accuracy is needed.\n• Xuất hiện ở: RESP24 1862, SU26 FE 7251",
+          "imagePath": "PMG201c_SU26_FE_7251/Cau_18.webp",
+          "sourceExam": "PMG201c_SU26_FE_7251",
+          "sourceIndex": 18
+      },
+      {
+          "number": 251,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "True or False: Scope creep represents the situation that the changes are made with the proper process and authority.",
+          "options": {
+              "A": "True",
+              "B": "False"
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nScope creep refers to uncontrolled changes made without proper process and authority.\n• Xuất hiện ở: SU2024 1 2527, SU26 FE 7251",
+          "imagePath": "PMG201c_SU26_FE_7251/Cau_07.webp",
+          "sourceExam": "PMG201c_SU26_FE_7251",
+          "sourceIndex": 7
+      },
+      {
+          "number": 252,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "True or False: Unregulated changes allow for innovation and flexibility. Regulating changes causes a lack of creativity.",
+          "options": {
+              "A": "True",
+              "B": "False"
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nFalse.\n• Xuất hiện ở: SU2024 1 2527, FA2024 FE 3127",
+          "imagePath": "PMG201c_SU2024_1_2527/Cau_08.webp",
+          "sourceExam": "PMG201c_SU2024_1_2527",
+          "sourceIndex": 8
+      },
+      {
+          "number": 253,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "To calculate early finish (EF) of an activity, you will:",
+          "options": {
+              "A": "Take its early start plus its estimated duration.",
+              "B": "Take its late start plus its estimated duration.",
+              "C": "Take its late finish minus its estimated duration.",
+              "D": "Take its late finish."
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nDuring the forward pass, Early Finish (EF) = Early Start (ES) + Duration.\n• Xuất hiện ở: SU2024 1 2527, SP26 RE 6506",
+          "imagePath": "PMG201c_SP26_RE_6506/Cau_15.webp",
+          "sourceExam": "PMG201c_SP26_RE_6506",
+          "sourceIndex": 15
+      },
+      {
+          "number": 254,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "Which of the following is NOT the disadvantage of bottom-up estimating?",
+          "options": {
+              "A": "Takes time and money to use this estimating technique",
+              "B": "Requires time to break the project down into smaller pieces",
+              "C": "Requires that the project be defined and well understood before estimating begins",
+              "D": "Less accurate"
+          },
+          "answer": [
+              "D"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nBottom-up estimating is more accurate, not less accurate.\n• Xuất hiện ở: SU2024 1 2527, SU26 RE 7305",
+          "imagePath": "PMG201c_SU2024_1_2527/Cau_25.webp",
+          "sourceExam": "PMG201c_SU2024_1_2527",
+          "sourceIndex": 25
+      },
+      {
+          "number": 255,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "Earned value management integrates scope, cost, and schedule measures to:",
+          "options": {
+              "A": "assess communication effectiveness among project team members.",
+              "B": "assess whether all requirements were met.",
+              "C": "develop a preliminary budget",
+              "D": "assess project performance and progress"
+          },
+          "answer": [
+              "D"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nEarned Value Management (EVM) integrates scope, schedule, and cost baselines to objectively assess project performance and progress.\n• Xuất hiện ở: SU2024 1 2527, SU25 FE 4759",
+          "imagePath": "PMG201c_SU25_FE_4759/Cau_21.webp",
+          "sourceExam": "PMG201c_SU25_FE_4759",
+          "sourceIndex": 21
+      },
+      {
+          "number": 256,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "True or False: When you choose to transfer your project risk to a third party, it will definitely rise to secondary risk.",
+          "options": {
+              "A": "True",
+              "B": "False"
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nFalse. It may create secondary risk, but not definitely.\n• Xuất hiện ở: SU2024 1 2527, FA2024 FE 3127",
+          "imagePath": "PMG201c_SU2024_1_2527/Cau_46.webp",
+          "sourceExam": "PMG201c_SU2024_1_2527",
+          "sourceIndex": 46
+      },
+      {
+          "number": 257,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "True or False: The Project Charter is a document issued by the project initiator or sponsor that formally authorizes the existence of a project. It provides the project manager with the authority to apply organizational resources to project activities",
+          "options": {
+              "A": "False",
+              "B": "True"
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nThe Project Charter formally authorizes the project and gives the PM authority to apply organizational resources.\n• Xuất hiện ở: SU2024 2 2575, SP2025 C2FE 3821",
+          "imagePath": "PMG201c_SP2025_C2FE_3821/Cau_06.webp",
+          "sourceExam": "PMG201c_SP2025_C2FE_3821",
+          "sourceIndex": 6
+      },
+      {
+          "number": 258,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "A new project manager has asked you for advice on creating a work breakdown structure. After you explain the process to her, she asks you what software she should use to create the WBS and what she should do with it when it is completed. You might respond that the picture is not the most valuable result of creating a WBS. The most valuable result of a WBS is:",
+          "options": {
+              "A": "A Gantt chart",
+              "B": "Team buy-in",
+              "C": "Activities",
+              "D": "A list of risks"
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nCreating the WBS collaboratively builds shared understanding and team buy-in, which is its most valuable result.\n• Xuất hiện ở: SU2024 2 2575, SP2025 C2FE 3821",
+          "imagePath": "PMG201c_SP2025_C2FE_3821/Cau_13.webp",
+          "sourceExam": "PMG201c_SP2025_C2FE_3821",
+          "sourceIndex": 13
+      },
+      {
+          "number": 259,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "To calculate late finish (LF) of an activity which has more than one successor, you will",
+          "options": {
+              "A": "Take the earliest late start of its immediate successors",
+              "B": "Take the earliest early start of its immediate successors",
+              "C": "Take the earliest late finish of its immediate successors",
+              "D": "Take the earliest early finish of its immediate successors"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nDuring the backward pass, an activity's Late Finish (LF) is the minimum (earliest) Late Start (LS) of all its immediate successors.\n• Xuất hiện ở: SU2024 2 2575, SP2025 C2FE 3821",
+          "imagePath": "PMG201c_SP2025_C2FE_3821/Cau_19.webp",
+          "sourceExam": "PMG201c_SP2025_C2FE_3821",
+          "sourceIndex": 19
+      },
+      {
+          "number": 260,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "A team member tells you that her work is too creative to provide you with a fixed single estimate for the activity. You both decide to use the average labor hours (from past, similar projects) to develop a prototype. This is an example of which of the following?",
+          "options": {
+              "A": "Parametric estimating",
+              "B": "Three-point estimating",
+              "C": "Analogous estimating",
+              "D": "One-point estimating"
+          },
+          "answer": [
+              "C"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nUsing historical data from past, similar projects to estimate the current activity is analogous estimating.\n• Xuất hiện ở: SU2024 2 2575, SP2025 C2FE 3821",
+          "imagePath": "PMG201c_SP2025_C2FE_3821/Cau_24.webp",
+          "sourceExam": "PMG201c_SP2025_C2FE_3821",
+          "sourceIndex": 24
+      },
+      {
+          "number": 261,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "During a risk brainstorming session, a team member identifies a risk. This particular risk does not seem to belong to any of the categories in your Risk Breakdown Structure (RBS). How should you respond?",
+          "options": {
+              "A": "Chastise him for making up risks which cannot exist because there is not a category for such risks",
+              "B": "Ignore him and move on to another risk identified by a different team member.",
+              "C": "Thank him for his work, but inform him that the risk cannot be included because it does not fit any of the categories defined in the RBS",
+              "D": "Record the list in the risk register, discuss potential responses and make a note to update the RBS."
+          },
+          "answer": [
+              "D"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nValid risks should always be recorded in the risk register, and the RBS should be updated if a new category is needed.\n• Xuất hiện ở: SU2024 2 2575, SP2025 C2FE 3821",
+          "imagePath": "PMG201c_SP2025_C2FE_3821/Cau_46.webp",
+          "sourceExam": "PMG201c_SP2025_C2FE_3821",
+          "sourceIndex": 46
+      },
+      {
+          "number": 262,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "True or False: When creating the WBS of the project, Project Manager decided to not include his management tasks into WBS as those tasks will be done by him and he knows well what he has to do in the project.",
+          "options": {
+              "A": "False",
+              "B": "True"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nPer the 100% rule, the WBS must include all project work, including project management tasks.\n• Xuất hiện ở: FA2024 FE 3127, SU26 FE 7251",
+          "imagePath": "PMG201c_SU26_FE_7251/Cau_11.webp",
+          "sourceExam": "PMG201c_SU26_FE_7251",
+          "sourceIndex": 11
+      },
+      {
+          "number": 263,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "The following table is an activity list that includes the duration and predecessor for a series of project activities. What is the duration of the critical path? (A=2 [Start], B=4 [A,E], C=6 [A], D=3 [B,C], E=7 [Start], F=2 [E], End=- [D,F])",
+          "options": {
+              "A": "13",
+              "B": "9",
+              "C": "11",
+              "D": "14"
+          },
+          "answer": [
+              "D"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nPaths: A-C-D = 2+6+3 = 11; A-B-D = 2+4+3 = 9; E-B-D = 7+4+3 = 14; E-F = 7+2 = 9. The longest (critical) path is E-B-D = 14.\n• Xuất hiện ở: FA2024 FE 3127, FA2024 RE 3167",
+          "imagePath": "PMG201c_FA2024_FE_3127/Cau_20.webp",
+          "sourceExam": "PMG201c_FA2024_FE_3127",
+          "sourceIndex": 20
+      },
+      {
+          "number": 264,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "True or False: Using top-down estimating techniques when activity durations or resource quantities are uncertain.",
+          "options": {
+              "A": "True",
+              "B": "False"
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nWhen activity durations or resource quantities are uncertain, three-point estimating (PERT) is used, not top-down estimating.\n• Xuất hiện ở: FA2024 FE 3127, SP2025 FE 3814",
+          "imagePath": "PMG201c_SP2025_FE_3814/Cau_26.webp",
+          "sourceExam": "PMG201c_SP2025_FE_3814",
+          "sourceIndex": 26
+      },
+      {
+          "number": 265,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "True or False: Earned value integrates quality, scope and schedule and uses monetary values to assess project status.",
+          "options": {
+              "A": "False",
+              "B": "True"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nEarned Value integrates scope, schedule, and cost/budget—not quality.\n• Xuất hiện ở: FA2024 FE 3127, SP26 FE 6358",
+          "imagePath": "PMG201c_SP26_FE_6358/Cau_22.webp",
+          "sourceExam": "PMG201c_SP26_FE_6358",
+          "sourceIndex": 22
+      },
+      {
+          "number": 266,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "True or False: The sender is responsible to provide feedback to acknowledge that the sent message has been received and understood. The receiver is responsible to make sure the sent message is clear, complete, and appropriate.",
+          "options": {
+              "A": "True",
+              "B": "False"
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nThe roles are reversed: the SENDER is responsible for making the message clear, complete, and appropriate, while the RECEIVER is responsible for providing feedback.\n• Xuất hiện ở: FA2024 FE 3127, SP2025 FE 3814",
+          "imagePath": "PMG201c_SP2025_FE_3814/Cau_41.webp",
+          "sourceExam": "PMG201c_SP2025_FE_3814",
+          "sourceIndex": 41
+      },
+      {
+          "number": 267,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "Who is the stakeholder that has the most influence on your current running project?",
+          "options": {
+              "A": "Project Team",
+              "B": "Investors",
+              "C": "Competitors",
+              "D": "Sponsor"
+          },
+          "answer": [
+              "D"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nThe project sponsor provides financial and organizational resources, champions the project, and typically holds the highest level of influence.\n• Xuất hiện ở: FA2024 FE 3127, SU25 FE 4759",
+          "imagePath": "PMG201c_SU25_FE_4759/Cau_43.webp",
+          "sourceExam": "PMG201c_SU25_FE_4759",
+          "sourceIndex": 43
+      },
+      {
+          "number": 268,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "True or False: The Project Budget is equal to only the Cost Baseline budget",
+          "options": {
+              "A": "True",
+              "B": "False"
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nThe Project Budget equals the Cost Baseline PLUS Management Reserve.\n• Xuất hiện ở: FA2024 RE 3167, SP2025 FE 3814",
+          "imagePath": "PMG201c_SP2025_FE_3814/Cau_27.webp",
+          "sourceExam": "PMG201c_SP2025_FE_3814",
+          "sourceIndex": 27
+      },
+      {
+          "number": 269,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "True or False: The primary output from the identification of risks is the stakeholder register.",
+          "options": {
+              "A": "False",
+              "B": "True"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nFalse. The primary output of Identify Risks is the risk register.\n• Xuất hiện ở: FA2024 RE 3167, FA25 RE 5711",
+          "imagePath": "PMG201c_FA25_RE_5711/Cau_40.webp",
+          "sourceExam": "PMG201c_FA25_RE_5711",
+          "sourceIndex": 40
+      },
+      {
+          "number": 270,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "True or False: Your project might pay more in order to reduce the schedule when using Crashing approach, but that is not often true if using Fast Tracking approach.",
+          "options": {
+              "A": "True",
+              "B": "False"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nCrashing adds resources and almost always increases cost, whereas fast tracking overlaps sequential activities and typically increases risk/rework rather than direct resource cost.\n• Xuất hiện ở: FA2024 RE 3167, SU25 RE 4834",
+          "imagePath": "PMG201c_SU25_RE_4834/Cau_25.webp",
+          "sourceExam": "PMG201c_SU25_RE_4834",
+          "sourceIndex": 25
+      },
+      {
+          "number": 271,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "Your Cost Performance Index (CPI) is lesser than 1 means you are:",
+          "options": {
+              "A": "on budget.",
+              "B": "under budget.",
+              "C": "over budget."
+          },
+          "answer": [
+              "C"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nCPI = EV / AC < 1 means actual cost exceeds earned value, so the project is over budget.\n• Xuất hiện ở: FA2024 RE 3167, SU26 RE 7305",
+          "imagePath": "PMG201c_FA2024_RE_3167/Cau_49.webp",
+          "sourceExam": "PMG201c_FA2024_RE_3167",
+          "sourceIndex": 49
+      },
+      {
+          "number": 272,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "True or False: When it comes to projects, the emphasis is on strategic quality management. Quality is not an accident, quality is part of the plan, and quality is everyone's job.",
+          "options": {
+              "A": "False",
+              "B": "True Br ilEXan"
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nModern quality management emphasizes that quality is planned in, not inspected in, and is everyone's responsibility.\n• Xuất hiện ở: SP2025 FE 3814, SP26 RE 6506",
+          "imagePath": "PMG201c_SP26_RE_6506/Cau_22.webp",
+          "sourceExam": "PMG201c_SP26_RE_6506",
+          "sourceIndex": 22
+      },
+      {
+          "number": 273,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "Which one of these situations most closely represents scope creep:",
+          "options": {
+              "A": "The project scope changes through the use of a formal change control process.",
+              "B": "The project scope was used to create a WBS that was used to create estimates and a schedule.",
+              "C": "The project scope keeps changing and team members are not sure why and the project seems like it will never end",
+              "D": "The scope of the project is clearly agreed upon by the key project stakeholders."
+          },
+          "answer": [
+              "C"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nScope creep is the uncontrolled expansion of product or project scope without adjustments to time, cost, and resources.\n• Xuất hiện ở: SP2025 RE 3866, SU26 FEHCM 7269",
+          "imagePath": "PMG201c_SP2025_RE_3866/Cau_07.webp",
+          "sourceExam": "PMG201c_SP2025_RE_3866",
+          "sourceIndex": 7
+      },
+      {
+          "number": 274,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "If \"review online modules\" needs to begin before \"develop online modules\" can finish, that is called a:",
+          "options": {
+              "A": "Finish to start relationship.",
+              "B": "Start to finish relationship.",
+              "C": "Finish to finish relationship.",
+              "D": "Start to start relationship."
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nIn a Start-to-Finish (SF) relationship, the successor ('develop online modules') cannot finish until the predecessor ('review online modules') has started.\n• Xuất hiện ở: SP2025 RE 3866, SU26 FEHCM 7269",
+          "imagePath": "PMG201c_SP2025_RE_3866/Cau_18.webp",
+          "sourceExam": "PMG201c_SP2025_RE_3866",
+          "sourceIndex": 18
+      },
+      {
+          "number": 275,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "True or False: The Project Budget is equal to the Cost Baseline budget plus Management Reserve.",
+          "options": {
+              "A": "True",
+              "B": "False"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nProject Budget = Cost Baseline + Management Reserve.\n• Xuất hiện ở: SP2025 RE 3866, SU26 FEHCM 7269",
+          "imagePath": "PMG201c_SP2025_RE_3866/Cau_26.webp",
+          "sourceExam": "PMG201c_SP2025_RE_3866",
+          "sourceIndex": 26
+      },
+      {
+          "number": 276,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "In a matrix-based organization:",
+          "options": {
+              "A": "Team members are always assigned to the project full time.",
+              "B": "A project manager is not assigned to the team",
+              "C": "The project manager acts as manager of the team.",
+              "D": "The functional manager has stronger power than the project manager's power.",
+              "E": "The power of project manager and the power of managers of teams are depending on the organization's specific matrix type."
+          },
+          "answer": [
+              "E"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nIn a matrix organization, the balance of power between the project manager and functional manager depends on whether it is a weak, balanced, or strong matrix.\n• Xuất hiện ở: SU25 FE 4759, FA25 RE 5711",
+          "imagePath": "PMG201c_SU25_FE_4759/Cau_02.webp",
+          "sourceExam": "PMG201c_SU25_FE_4759",
+          "sourceIndex": 2
+      },
+      {
+          "number": 277,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "Your project team is customer focused and often agrees to incorporate many small scope changes throughout the project execution. The changes are documented in an issues log. Which of the following is not a potential problem?",
+          "options": {
+              "A": "Changes may not be integrated across the whole project",
+              "B": "Changes with impacts on cost or time will be elevated to the Change Control Board.",
+              "C": "Management of product specifications and configuration become more difficult",
+              "D": "Many small changes may accumulate to create trouble for one of the project objectives."
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nElevating changes with cost or time impacts to the Change Control Board is proper change control, not a problem.\n• Xuất hiện ở: SU25 RE 4834, SU26 RE 7305",
+          "imagePath": "PMG201c_SU25_RE_4834/Cau_10.webp",
+          "sourceExam": "PMG201c_SU25_RE_4834",
+          "sourceIndex": 10
+      },
+      {
+          "number": 278,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "True or False: Earned value integrates scope, schedule and budget and uses monetary values to assess project status.",
+          "options": {
+              "A": "False",
+              "B": "True"
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nEarned Value Management (EVM) integrates scope, schedule, and cost/budget using monetary values.\n• Xuất hiện ở: SU25 RE 4834, SU26 FE 7251",
+          "imagePath": "PMG201c_SU26_FE_7251/Cau_21.webp",
+          "sourceExam": "PMG201c_SU26_FE_7251",
+          "sourceIndex": 21
+      },
+      {
+          "number": 279,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "The person who should be in control of the project during project planning is the:",
+          "options": {
+              "A": "Project manager",
+              "B": "Team member",
+              "C": "Functional manager",
+              "D": "Sponsor"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nThe project manager is in control of the project during project planning.\n• Xuất hiện ở: SU25 RE 4834, SU26 FE 7251",
+          "imagePath": "PMG201c_SU26_FE_7251/Cau_04.webp",
+          "sourceExam": "PMG201c_SU26_FE_7251",
+          "sourceIndex": 4
+      },
+      {
+          "number": 280,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "In Earned Value Management Technique, you can compute the Schedule Variance (SV) by applying which of following formula?",
+          "options": {
+              "A": "SV = EV / PV",
+              "B": "SV = EV - AC",
+              "C": "SV = EV - PV",
+              "D": "SV = EV / AC"
+          },
+          "answer": [
+              "C"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nSchedule Variance (SV) is calculated as Earned Value minus Planned Value: SV = EV - PV.\n• Xuất hiện ở: SU25 RE 4834, FA25 RE 5711",
+          "imagePath": "PMG201c_SU25_RE_4834/Cau_38.webp",
+          "sourceExam": "PMG201c_SU25_RE_4834",
+          "sourceIndex": 38
+      },
+      {
+          "number": 281,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "Who has the most power in a project-oriented organization?",
+          "options": {
+              "A": "The project manager",
+              "B": "The functional manager",
+              "C": "The team",
+              "D": "They all share power"
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nIn a project-oriented (projectized) organization, the project manager has high to total authority over the project and team members.\n• Xuất hiện ở: FA25 FE 5632, FA25 FE 7526",
+          "imagePath": "PMG201c_FA25_FE_5632/Cau_03.webp",
+          "sourceExam": "PMG201c_FA25_FE_5632",
+          "sourceIndex": 3
+      },
+      {
+          "number": 282,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "Scope creep results in",
+          "options": {
+              "A": "Completion delays, escalation of costs, and increase in project complexity.",
+              "B": "On-time deliverables, escalation of costs, and increase in project complexity.",
+              "C": "Completion delays, decrease in costs, and increase in project complexity.",
+              "D": "Completion delays, escalation of costs, and decrease in project complexity."
+          },
+          "answer": [
+              "A"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nScope creep is uncontrolled expansion to product or project scope without adjustments to time, cost, and resources, resulting in project delays, increased costs, and added complexity.\n• Xuất hiện ở: FA25 FE 5632, FA25 FE 7526",
+          "imagePath": "PMG201c_FA25_FE_5632/Cau_08.webp",
+          "sourceExam": "PMG201c_FA25_FE_5632",
+          "sourceIndex": 8
+      },
+      {
+          "number": 283,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "Which one is the correct matching of communication methods and the scenarios? Communication methods: (1) Interactive (2) Push (3) Pull Scenarios: (a) A performance appraisal that you give to a team member. (b) A project document that will be read and accessed by many team members. (c) An invitation to a project milestone celebration.",
+          "options": {
+              "A": "(1)&(a), (2)&(b), (3)&(c)",
+              "B": "(1)&(a), (2)&(c), (3)&(b)",
+              "C": "(1)&(b), (2)&(c), (3)&(a)",
+              "D": "(1)&(b), (2)&(a), (3)&(c)",
+              "E": "(1)&(c), (2)&(a), (3)&(b)",
+              "F": "(1)&(c), (2)&(b), (3)&(a)"
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nInteractive communication is two-way real-time (performance appraisal, a). Push communication is sent to specific recipients (invitation, c). Pull communication is stored for access by a large audience (project document repository, b).\n• Xuất hiện ở: FA25 FE 5632, FA25 FE 7526",
+          "imagePath": "PMG201c_FA25_FE_5632/Cau_37.webp",
+          "sourceExam": "PMG201c_FA25_FE_5632",
+          "sourceIndex": 37
+      },
+      {
+          "number": 284,
+          "type": "multi",
+          "instruction": "(Choose 2 answers)",
+          "question": "A cost can be either variable or fixed. Which of the following statements are correct ?",
+          "options": {
+              "A": "Variable costs: These costs change with the amount of production. Examples include the cost of material, supplies, and wages.",
+              "B": "Fixed costs: These costs do not change as production changes. Examples include the cost of setup, rent, utilities, etc.",
+              "C": "Fixed costs: These costs change with the amount of production. Examples include the cost of material, supplies, and wages.",
+              "D": "Variable costs: These costs do not change as production changes. Examples include the cost of setup, rent, utilities, etc."
+          },
+          "answer": [
+              "A",
+              "B"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nVariable costs change with the amount of production/work (materials, wages). Fixed costs remain constant regardless of production volume (rent, setup costs).\n• Xuất hiện ở: FA25 RE 5711, SU26 RE 7305",
+          "imagePath": "PMG201c_FA25_RE_5711/Cau_18.webp",
+          "sourceExam": "PMG201c_FA25_RE_5711",
+          "sourceIndex": 18
+      },
+      {
+          "number": 285,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "True or False: During a risk brainstorming session, a team member identifies a risk. This particular risk does not seem to belong to any of the categories in your Risk Breakdown Structure (RBS). You thank him for his work, but inform him that the risk cannot be included because it does not fit any of the categories defined in the RBS.",
+          "options": {
+              "A": "True",
+              "B": "False"
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nA valid identified risk should never be rejected simply because it doesn't fit existing RBS categories; the RBS can be updated or categories expanded.\n• Xuất hiện ở: FA25 RE 5711, SP26 RE 6506",
+          "imagePath": "PMG201c_SP26_RE_6506/Cau_42.webp",
+          "sourceExam": "PMG201c_SP26_RE_6506",
+          "sourceIndex": 42
+      },
+      {
+          "number": 286,
+          "type": "single",
+          "instruction": "(Choose 1 answer)",
+          "question": "The team is helping the project manager to estimate activities on their project. There are several activities they need to estimate that have not been previously done by the company. What is the best method of estimating these activities?",
+          "options": {
+              "A": "Top-down estimating",
+              "B": "Three-point estimating",
+              "C": "Parametric estimating",
+              "D": "Bottom-up estimating"
+          },
+          "answer": [
+              "B"
+          ],
+          "explanation": "🔁 [Lặp 2/23 đề thi thật]\nThree-point estimating (PERT) is best when activities have not been done before and uncertainty is high.\n• Xuất hiện ở: FA25 RE 5711, SU26 FE 7251",
+          "imagePath": "PMG201c_SU26_FE_7251/Cau_48.webp",
+          "sourceExam": "PMG201c_SU26_FE_7251",
+          "sourceIndex": 48
       }
   ]
 };
